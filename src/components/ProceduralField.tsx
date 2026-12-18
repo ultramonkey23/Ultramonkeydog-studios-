@@ -11,7 +11,8 @@ export type ProceduralFieldVariant =
   | "muttpit"
   | "ghengis-mon"
   | "fretfang"
-  | "voidwalking";
+  | "voidwalking"
+  | "borrowed-weight";
 
 interface ProceduralFieldProps {
   seed: string;
@@ -92,6 +93,12 @@ const PALETTES: Record<ProceduralFieldVariant, FieldPalette> = {
     deep: "#190b2e",
     structure: "#ffe08a",
     accents: ["#73efff", "#f54b72", "#ffbd4a", "#542c88", "#eae1c8", "#1c6e82"],
+  },
+  "borrowed-weight": {
+    ground: "#0d0507",
+    deep: "#2a0d12",
+    structure: "#f3ddc0",
+    accents: ["#e63b2e", "#ffb45c", "#ffd24a", "#3bc7c6", "#8f2d3a", "#f07a95"],
   },
 };
 

@@ -24,6 +24,57 @@ export interface StudioSignal {
 
 export const STUDIO_SIGNALS: StudioSignal[] = [
   {
+    id: "savage-crown-buildcraft-pillar",
+    project: "Savage Crown",
+    date: "2026-12-18",
+    state: "INTEGRATED",
+    title: "Buildcraft is a pillar, not a pause between fights",
+    summary:
+      "Savage Crown's public record now states its real composition: roughly 45% combat, 30% buildcraft-experimentation, 25% story-adventure. Daily versioned builds reached v0.2.233 on Dec 17, and Deep Roots grafts connected ordered weapon expression to impact, credit, and preview on Dec 18.",
+    sourceLabel: "Private owner commits 5c9d7b8, 220aff3",
+    proofCeiling:
+      "Composition percentages are design goals from the owner README, not shipped-content measurement. Combat feel is the creator's verdict; onboarding remains the named weakness. Exact-current device proof is still open.",
+    action: {
+      label: "View Savage Crown",
+      kind: "section",
+      target: "project-card-savage-crown",
+    },
+  },
+  {
+    id: "ghengis-mon-armies-learn",
+    project: "GHENGIS MON",
+    date: "2026-12-18",
+    state: "TESTED",
+    title: "The rival host learned to read your rescue",
+    summary:
+      "Ghengis Mon's autonomous armies gained counter-adaptation (DIVE READ), adaptive BattleRhythm war-cadence music, Transfigurative Devour Grade Ascension, the War Standard Command Loom, and army-level Kuramoto phase coupling since late November.",
+    sourceLabel: "Private owner commits 1f55ebc, a043506, aa15c5b, ae2204a, 0a7239e",
+    proofCeiling:
+      "Test and headless evidence from the owner repo. Still in development at VERSION 0.1.0; no public build, release date, or final-art claim is established.",
+    action: {
+      label: "View Ghengis Mon",
+      kind: "section",
+      target: "project-card-ghengis-mon",
+    },
+  },
+  {
+    id: "box-arena-vault",
+    project: "Box o' Battles",
+    date: "2026-12-18",
+    state: "INTEGRATED",
+    title: "The Box started keeping its own history",
+    summary:
+      "Saved native battle runs connect to an Arena Vault and Theatre playback; battle-index comparison feeds historical browsing; suppression and recovery are no longer confused with terminal outcomes. The public Studios matrix is still pinned and has not absorbed these owner surfaces yet.",
+    sourceLabel: "Private owner commits 1d2414f, 877b599, f3eaf85",
+    proofCeiling:
+      "Owner-repo integration evidence. Public matrix unchanged; win outlook remains a model estimate labeled NOT CANON, uncalibrated and not independently adjudicated.",
+    action: {
+      label: "Open the Box",
+      kind: "section",
+      target: "box-o-battles",
+    },
+  },
+  {
     id: "monkeys-ear-vocal-release-candidate",
     project: "Monkey's Ear",
     date: "2026-09-16",

@@ -76,7 +76,7 @@ function actionTier(project) {
   if (project.id === "ghengis-mon") {
     return { rank: 0, label: "ACTIVE CREATURE WARFARE — IN DEVELOPMENT", priority: "0.9" };
   }
-  if (["what-we-fed", "savage-crown", "fretfang"].includes(project.id)) {
+  if (["what-we-fed", "savage-crown", "fretfang", "borrowed-weight"].includes(project.id)) {
     return { rank: 1, label: "ACTIVE GAME — IN DEVELOPMENT", priority: "0.8" };
   }
   if (project.id === "voidwalking") {
@@ -335,6 +335,7 @@ function privateEngineDispatch() {
 }
 
 const DISPATCHES = [
+  ["the-reflection-catches-up", "The Reflection Catches Up", "2026-12-18", "Studios is a mirror, not the workshop. The work moved since November 23; here is what the reflection shows now."],
   ["victory-should-open-the-market", "Victory Should Open the Market", "2026-10-30", "Why battle consequences should become the next decision instead of another results-screen gate."],
   ["a-monster-should-not-borrow-a-human-skeleton", "A Monster Should Not Borrow a Human Skeleton", "2026-10-28", "A creature-motion method: body plan, contact, consequence, then surface."],
   ["before-the-first-frame-there-was-a-song", "Before the First Frame, There Was a Song", "2026-10-26", "VOIDWALKING begins with Cody’s original master and lyrics—not a trailer brief looking for music."],
@@ -348,6 +349,27 @@ const DISPATCHES = [
   ["the-machine-stays-private", "The Machine Stays Private. The Work Has to Survive in Public.", "2026-10-10", "Human direction, private machinery, public work."],
   ["the-pit-keeps-receipts", "A Fight Should Keep Its Receipts", "2026-10-08", "The studio’s smaller browser-game sample and its inspectable outcomes."],
 ];
+
+
+function reflectionDispatch() {
+  return page({
+    slug: "dispatches/the-reflection-catches-up",
+    title: "The Reflection Catches Up — Ultramonkeydog Studios",
+    description: "Studios is a mirror, not the workshop. The work moved since November 23; here is what the reflection shows now — Savage Crown, Ghengis Mon, Box o' Battles, and BORROWED WEIGHT.",
+    accent: "#ff5d5d",
+    crumbHref: "/dispatches",
+    crumbLabel: "Dispatches",
+    body: `<article>
+<header><p class="tier">STUDIO DISPATCH / DECEMBER 18, 2026</p><h1>The reflection<br>catches up.</h1><p class="lede">Studios is a mirror, not the workshop. The work moved; here is what the mirror shows now.</p></header>
+<section><p>Ultramonkeydog Studios is a reflection. The games are built elsewhere — in private repos, on real devices, under test batteries — and this page catches up when the reflection is refreshed. It had not been refreshed since November 23. The work did not wait.</p></section>
+<section><h2>Savage Crown states its real shape</h2><p>Roughly 45% combat, 30% buildcraft-experimentation, 25% story-adventure. Buildcraft is not a pause between fights; it is a pillar of play. Daily versioned builds reached v0.2.233, and Deep Roots grafts now connect ordered weapon expression to impact, credit, and preview. The combat already feels excellent by its creator's verdict. Onboarding is the honest weakness, and Quig's living-menu language is the work aimed at it.</p><p><a class="cta cta--ghost" href="/savage-crown">Read the Savage Crown record</a></p></section>
+<section><h2>Ghengis Mon's armies learned</h2><p>A Support dives to body-block a finishing blow — and now the rival host reads the rescue, switches prey, or holds its pounce for the window's edge. BattleRhythm drives adaptive war-cadence music and army-level phase coupling. Devour ascends through grades. The war standard looms. Still in development, still VERSION 0.1.0, no release claim dressed up as one.</p><p><a class="cta cta--ghost" href="/ghengis-mon">Read the Ghengis Mon record</a></p></section>
+<section><h2>The Box started keeping its own history</h2><p>Saved native runs in an Arena Vault, Theatre playback, historical browsing that preserves superseded outcomes instead of quietly rewriting them. The public matrix on this site is still pinned — the owner engine is ahead of the reflection, and the card now says so.</p><p><a class="cta cta--ghost" href="/box-o-battles">Read the Box record</a></p></section>
+<section><h2>A new name joins the record</h2><p><strong>BORROWED WEIGHT.</strong> You never throw the first punch. Three kaiju, one rib-kiln, and every blow you parry becomes Momentum Debt you repay all at once. No public capture yet, no public release — the card claims the systems, not a screenshot.</p><p><a class="cta cta--ghost" href="/borrowed-weight">Read the Borrowed Weight record</a></p></section>
+<section><p class="limit">Boundary: percentages are design goals. Test batteries are not player validation. Captures marked required are required. The mirror shows what the work can prove, and labels the rest.</p></section>
+</article>`,
+  });
+}
 
 function marketFlowDispatch() {
   const response = `mailto:${CONTACT}?subject=${encodeURIComponent("[GHENGIS MON] Recruit or devour")}&body=${encodeURIComponent("The battle just ended. My first War Market instinct is: [recruit / devour]\n\nThe consequence I would want to see carried forward:\n\n")}`;
@@ -898,6 +920,7 @@ function sitemap(projects) {
     DISPATCHES.map(([slug, , date]) => [slug, date]),
   );
   const dispatchPriority = {
+    "the-reflection-catches-up": "0.9",
     "victory-should-open-the-market": "0.9",
     "a-monster-should-not-borrow-a-human-skeleton": "0.9",
     "before-the-first-frame-there-was-a-song": "0.9",
@@ -1264,6 +1287,8 @@ async function main() {
 
   const { PROJECTS_DATA } = await loadProjectData();
   const written = [];
+  writePage("dispatches/the-reflection-catches-up", reflectionDispatch());
+  written.push("/dispatches/the-reflection-catches-up");
   writePage("dispatches/victory-should-open-the-market", marketFlowDispatch());
   written.push("/dispatches/victory-should-open-the-market");
   writePage("dispatches/a-monster-should-not-borrow-a-human-skeleton", bodyPlanDispatch());

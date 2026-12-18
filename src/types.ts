@@ -13,7 +13,8 @@ export type ProjectVisualStyle =
   | "muttpit"
   | "ghengis-mon"
   | "fretfang"
-  | "voidwalking";
+  | "voidwalking"
+  | "borrowed-weight";
 
 export type PublicMediaState =
   | "PLAYABLE_DEMO"

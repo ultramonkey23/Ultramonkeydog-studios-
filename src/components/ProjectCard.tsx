@@ -10,6 +10,7 @@ import {
   Crown,
   ExternalLink,
   FileWarning,
+  Flame,
   Gamepad2,
   Layers3,
   Music,
@@ -55,6 +56,7 @@ const styleTheme: Record<
   "ghengis-mon": { accent: "#f2b74c", signal: "#e65100", secondary: "#9c27b0", pop: "#ffd700", structure: "#f5e6c8", icon: Swords },
   fretfang: { accent: "#ff5d5d", signal: "#ffb45c", secondary: "#c98cff", pop: "#7fd8ff", structure: "#f0dcb2", icon: Music },
   voidwalking: { accent: "#f54b72", signal: "#73efff", secondary: "#542c88", pop: "#ffbd4a", structure: "#ffe08a", icon: Play },
+  "borrowed-weight": { accent: "#e63b2e", signal: "#ffb45c", secondary: "#8f2d3a", pop: "#ffd24a", structure: "#f3ddc0", icon: Flame },
 };
 
 const mediaTone: Record<PublicMediaState, string> = {
@@ -95,7 +97,11 @@ function EvidenceCard({ item }: { item: PublicVisualEvidence }) {
             height={item.height}
             loading="lazy"
             decoding="async"
-            className="aspect-[2/1] w-full object-cover transition-transform duration-150 group-hover/evidence:translate-x-1"
+            className={`w-full transition-transform duration-150 group-hover/evidence:translate-x-1 ${
+              item.height && item.width && item.height > item.width
+                ? "aspect-[4/5] bg-black object-contain"
+                : "aspect-[2/1] object-cover"
+            }`}
           />
         </a>
       ) : (
