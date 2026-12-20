@@ -6,6 +6,7 @@ RESULT: PASS - studios site search/AI discoverability upgrade shipped and live: 
 PROJECT_ID: ultramonkeydog-studios
 MISSION: Audit and upgrade the public studio site for 100% search/AI indexability, rich previews and Core Web Vitals, then evolve it further and ship without manual steps
 ROUTING_DECISION: not-routed-directed-client-mission
+COMMIT: 1da3e6a
 ACTUAL_WORK_REQUIRED: yes
 ACTUAL_WORK_COMPLETED: yes
 WORK_PRODUCT_TYPE: SEO/render-path infrastructure (build-time static generation, crawler files, structured data, deploy verification)
