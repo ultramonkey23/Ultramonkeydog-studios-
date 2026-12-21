@@ -24,6 +24,42 @@ export interface StudioSignal {
 
 export const STUDIO_SIGNALS: StudioSignal[] = [
   {
+    id: "monkeys-ear-sample-deck-recall",
+    project: "Monkey's Ear",
+    date: "2026-12-19",
+    state: "TESTED",
+    title: "The sample deck learned to remember itself",
+    summary:
+      "Monkey's Ear gained a sample/capture deck in December: eight mono slots with 32-slice chop maps, live capture commit, and a complete recall surface — deck behavior and chop maps survive preset and VST3 state save/reopen through fresh-object probes, and a Dec 19 fix unshadowed the deck parameters behind a single parameter owner. Voice/Vocal remains the validation candidate; the deck is a tested engine surface, not a release.",
+    sourceLabel: "Monkey's Ear owner commits 9d8158b, 70eed46, 7cbc110; Wave 4 receipt PASS",
+    sourceUrl:
+      "https://github.com/ultramonkey23/monkeys-ear/blob/master/receipts/receipt_20261205_wave4_sample_deck_params.md",
+    proofCeiling:
+      "Owner receipt and probe evidence on development hosts (14/14 test battery at the Wave 4 head). Windows VST3 host probes, REAPER save/reopen listening, and stable distribution remain open; no commercial release or audio-quality claim is established.",
+    action: {
+      label: "Read the audio boundary",
+      kind: "section",
+      target: "studio-sound",
+    },
+  },
+  {
+    id: "what-we-fed-quig-hears",
+    project: "WHAT WE FED",
+    date: "2026-12-19",
+    state: "INTEGRATED",
+    title: "Quig now hears the bond decisions",
+    summary:
+      "In WHAT WE FED, capture offers and creature level-ups were orphan signals since the June signal map; on Dec 19 they were wired into Quig's narrative system, so the guide marks bond decision points without stopping play. The same pass made profile saves atomic — a torn save is refused instead of trusted.",
+    sourceLabel: "Private owner commits 799390a, d8575e6",
+    proofCeiling:
+      "Owner-repo integration evidence. Showcase capture is still required and no public build, release date, or player-comprehension claim is established.",
+    action: {
+      label: "View WHAT WE FED",
+      kind: "section",
+      target: "project-card-what-we-fed",
+    },
+  },
+  {
     id: "savage-crown-buildcraft-pillar",
     project: "Savage Crown",
     date: "2026-12-18",
