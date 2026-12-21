@@ -39,6 +39,8 @@ export const PROJECTS_DATA: Project[] = [
       "Zone occupancy accounts for strikers and orbiters, reducing spawn and marker conflicts.",
       "The Visual Truth Loop requires screenshots, context metadata, readability notes, and before/after proof for visual promotion.",
       "The active style guide prioritizes creature silhouette, jewel-toned readability, evolution continuity, and corruption as a bounded escalation layer.",
+      "Quig's narrative system now hears capture offers and creature level-ups — bond decision points are marked without stopping play (Dec 19, 2026).",
+      "Profile saves are atomic: a torn save is refused rather than trusted.",
     ],
   },
   {

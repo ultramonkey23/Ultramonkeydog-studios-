@@ -358,12 +358,14 @@ export default function App() {
               <p>
                 Audio modules and plugins for production-first control and
                 optional weirdness. Voice/Vocal is the current validation
-                candidate.
+                candidate, and a sample/capture deck with chop maps and
+                full preset/VST3 recall joined the engine in December.
               </p>
               <p className="bench-boundary">
-                Automated Windows build and state-reconstruction proof exists.
-                Real host workflow, listening and stable distribution remain
-                incomplete. No commercial release or audio-quality claim here.
+                Automated build, state-reconstruction and sample-deck recall
+                proof exists on development hosts. Real host workflow,
+                listening and stable distribution remain incomplete. No
+                commercial release or audio-quality claim here.
               </p>
               <a href="/press#monkeys-ear" className="cover-text-link">
                 Read the current audio boundary <ArrowUpRight size={18} />
