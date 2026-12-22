@@ -12,7 +12,13 @@ Public studio website for **Ultramonkeydog Studios**.
 
 The Itch.io profile is an established public distribution surface and should be treated as a real release/storefront destination rather than a future placeholder. Individual products should only be linked there once their own release gates are satisfied.
 
-## Creator-directed showcase focus (November 13, 2026)
+## Creator-directed showcase focus (December 22, 2026)
+
+Savage Crown is the main game right now and leads the Studios front door — hero, nav, meta/OG, press lead, and the one follow/tester-interest call to action. Still at home making cool shit; right now that's Savage Crown, the weird soul-and-grafts monster game. Guitar and songs below it. Ghengis Mon / BROODRIOT and the other projects are supporting proof and context unless Cody reopens them. This supersedes the November 13, 2026 front-door emphasis below, which is kept as history.
+
+Savage Crown truth for public copy: you are an ethereal soul that gains and changes its body through grafts and absorption. Death starts a new run in a new parallel reality; one graft from the life right before crosses over — not the whole body, and not offspring. No kid/child/bloodline framing for the player. Tester interest goes through the existing mailto machinery with subject `[UMD STUDIO] Savage Crown tester interest`; interest is not a promise of access.
+
+### Superseded: November 13, 2026
 
 Ghengis Mon is approaching release and retains the Studios front-door emphasis. Its public claims and release state must be checked against the current BroodRiot project owner and actual proof before any new promotion.
 

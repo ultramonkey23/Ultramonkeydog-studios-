@@ -1,5 +1,7 @@
 # Studio cover preview — October 4, 2026
 
+> Hierarchy correction — 2026-12-22: Savage Crown is the main game right now and leads hero/nav/meta/press; Ghengis Mon/BROODRIOT and the other worlds are supporting proof/context unless Cody reopens them. Voice: still at home making cool shit, plain-spoken continuity for people who already know Cody, no formal press-kit reintroduction. Savage truth: soul + grafts/absorption, one graft crosses death into a new parallel reality — never kid/bloodline framing. The October strategy below is history where it conflicts.
+
 Status: visual direction approved by Cody on October 4, 2026; canonical deployment wave. Parent: `83862bf3c76b890c47f593022c63e96a73e2a458`.
 
 Cody rejected the generic page and then the field-guide/doodle pass. This preview changes the composition and visitor journey, rather than only palette or copy.

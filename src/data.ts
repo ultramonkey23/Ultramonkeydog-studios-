@@ -126,9 +126,9 @@ export const PROJECTS_DATA: Project[] = [
   {
     id: "savage-crown",
     title: "Savage Crown",
-    tone: "Mobile-first evolutionary monster-lineage RPG",
-    description: "A mobile-first, deterministic evolutionary monster-lineage RPG. Begin as a strange new life, read living creatures, survive dangerous places, and return with earned history: mastery, discovery, lineage, stewardship, or the challenge of a growing rival. Combat, buildcraft-experimentation, and story-adventure are all first-class play.",
-    tags: ["Android Native", "C++ Core", "Kotlin/JNI", "Mutation Draft", "Crownbeast", "Offline-First", "Buildcraft", "Monster Lineage", "Deterministic"],
+    tone: "Mobile-first soul-and-grafts monster RPG",
+    description: "My weird soul-and-grafts monster game, made at home for phones first. You are a soul that builds a body out of grafts and what it absorbs. Die, and the soul wakes in a new parallel reality with one graft from the life right before — not the whole body. Combat, messing with builds, and story are all the game, not side dishes.",
+    tags: ["Android Native", "C++ Core", "Kotlin/JNI", "Soul & Grafts", "Absorption", "Crownbeast", "Offline-First", "Buildcraft", "Deterministic"],
     status: "Active Development / Daily Versioned Builds / Device Proof Ongoing",
     accentColor: "crimson",
     publicVisual: {

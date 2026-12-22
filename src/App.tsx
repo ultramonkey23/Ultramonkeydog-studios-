@@ -14,9 +14,9 @@ const worlds = [
   {
     id: "savage-crown",
     chapter: "01",
-    line: "Become the thing the world fears.",
+    line: "Die. Keep one graft. Wake up somewhere else.",
     promise:
-      "Biological horror. Hostile supernatural systems. A creature identity that grows through mutation, grafts and passive synergy.",
+      "You are a soul building a body out of grafts and what you absorb. Death is not a reset and it is not a fresh start from nothing: one graft from the life right before crosses into the next reality with you.",
     cue: "MUTATION / CONSEQUENCE",
     type: "Flagship · in development",
   },
@@ -48,6 +48,7 @@ const worlds = [
     type: "Creature warfare · in development",
   },
 ];
+const testerUrl = `mailto:${email}?subject=${encodeURIComponent("[UMD STUDIO] Savage Crown tester interest")}&body=${encodeURIComponent("Hi Cody,\n\nI want to hear about testing Savage Crown when there is something to test.\nWhat caught my eye:\nPhone / Android version (optional):\n")}`;
 const contactUrl = `mailto:${email}?subject=${encodeURIComponent("[UMD STUDIO] A specific idea")}&body=${encodeURIComponent("Hi Cody,\n\nI’m interested in:\nMy idea or question:\nRelevant link (optional):\nTiming (if relevant):\n")}`;
 
 function WorldRecord({
@@ -128,8 +129,8 @@ export default function App() {
           <small>STUDIOS / CODY HARING</small>
         </a>
         <nav aria-label="Primary navigation">
-          <a href="/ghengis-mon" className="cover-nav__play">
-            Ghengis Mon
+          <a href="/savage-crown" className="cover-nav__play">
+            Savage Crown
           </a>
           <a href="#worlds">Games</a>
           <a href="#box-o-battles">Box o&rsquo; Battles</a>
@@ -157,12 +158,13 @@ export default function App() {
               <span className="cover-title__bite">that bite back.</span>
             </h1>
             <p className="studio-cover__intro">
-              Games, creature worlds, sound and unusual systems. Created and
-              directed by <a href="#cody">Cody Haring</a>.
+              Still at home making cool shit. Right now that&rsquo;s{" "}
+              <a href="/savage-crown">Savage Crown</a>, my weird soul-and-grafts
+              monster game. Guitar and songs below it, other worlds after that.
             </p>
             <div className="studio-cover__actions" aria-label="Ways to enter the studio">
-              <a href="/ghengis-mon" className="cover-action">
-                Explore Ghengis Mon <ArrowUpRight size={18} />
+              <a href="/savage-crown" className="cover-action">
+                See Savage Crown <ArrowUpRight size={18} />
               </a>
               <a href="#worlds" className="cover-text-link">
                 Explore the worlds <ArrowDown size={18} />
@@ -172,9 +174,9 @@ export default function App() {
               </a>
             </div>
             <p className="studio-cover__note">
-              Creature RPGs, living warbands, original music, animation, and tools.
-              <br />
-              Some projects are playable; the bigger worlds are still taking shape.
+              Same house, same mess — Savage Crown&rsquo;s just the one with its
+              teeth in me right now. It&rsquo;s still being made, so no fake
+              screenshots and no release promises here.
             </p>
           </div>
           <figure className="studio-cover__art">
@@ -202,22 +204,29 @@ export default function App() {
         </section>
         <section className="cover-live cover-current" aria-labelledby="current-title">
           <div className="cover-live__copy">
-            <p className="cover-kicker">Creature warfare · In development</p>
+            <p className="cover-kicker">The main game right now · In development</p>
             <h2 id="current-title">
-              GHENGIS MON.
+              SAVAGE CROWN.
               <br />
-              <em>Recruit. Devour. Evolve.</em>
+              <em>Die. Keep one graft.</em>
             </h2>
             <p>
-              Hatch your General, build a warband, and fight through a world that
-              remembers the battles. Recruit a creature, devour a rival species,
-              or evolve something nobody expected.
+              You&rsquo;re a soul, not a hero with a sword. You build a body out
+              of grafts and whatever you absorb, fight in it, and when you die
+              the soul wakes up in a new reality carrying one graft from the
+              life right before. Not the whole body. Just enough to remember.
             </p>
-            <a className="cover-action" href="/ghengis-mon">
-              Explore Ghengis Mon <ArrowUpRight size={18} />
+            <a className="cover-action" href="/savage-crown">
+              See Savage Crown <ArrowUpRight size={18} />
+            </a>{" "}
+            <a className="cover-text-link" href={testerUrl}>
+              Want to test it someday? Say so <ArrowUpRight size={18} />
             </a>
             <p className="cover-live__note">
-              Working Godot campaign · Current 3D art still in development · Not a public demo
+              Still being made at home · No public demo yet · Tester interest is
+              interest, not a guaranteed spot — or follow by{" "}
+              <a href="/follow">RSS</a> and I&rsquo;ll holler when there&rsquo;s
+              real footage.
             </p>
           </div>
           <div className="cover-current__routes" aria-label="Other active studio work">
@@ -226,10 +235,10 @@ export default function App() {
               <strong>WHAT WE FED</strong>
               <small>Bond with a creature. Or eat it. Live with the choice.</small>
             </a>
-            <a className="cover-current__route" href="/savage-crown">
-              <span>ANDROID RPG</span>
-              <strong>SAVAGE CROWN</strong>
-              <small>Mutation, generated life and a body that changes with the run.</small>
+            <a className="cover-current__route" href="/ghengis-mon">
+              <span>CREATURE WARFARE</span>
+              <strong>GHENGIS MON</strong>
+              <small>Still here, still strange — warbands, devouring, armies that riot. Just not the front door right now.</small>
             </a>
             <a className="cover-current__route" href="/voidwalking">
               <span>ORIGINAL MUSIC & FILM</span>
@@ -298,10 +307,10 @@ export default function App() {
           <h2 id="campaign-title">Grow teeth.<br /><em>Keep a heart.</em></h2>
           <div>
             <p>A creature should become something. Not just get bigger.</p>
-            <p>Ghengis Mon, WHAT WE FED and Savage Crown all explore that differently: creatures that change anatomy, choices, relationships and what the world does in return.</p>
+            <p>Savage Crown, WHAT WE FED and Ghengis Mon all explore that differently: creatures that change anatomy, choices, relationships and what the world does in return.</p>
             <p>The creatures can be ridiculous, beautiful, frightening or worth protecting. Anime, horror, deep RPG systems and a taste for weird combinations all have room here.</p>
             <p>Music has its own place, too: original songs by the monkeydog, animated films like VOIDWALKING, and rhythm-combat experiments like FRETFANG. The bigger games are still in development.</p>
-            <a className="cover-action" href="/dispatches/victory-should-open-the-market">Explore Ghengis Mon’s War Market <ArrowUpRight size={18} /></a>
+            <a className="cover-action" href="/savage-crown">See Savage Crown <ArrowUpRight size={18} /></a>
             <a className="cover-text-link" href="/dispatches">Browse the studio dispatches <ArrowUpRight size={18} /></a>
             <a className="cover-text-link" href="/follow">Follow by RSS <ArrowUpRight size={18} /></a>
           </div>
@@ -436,17 +445,17 @@ export default function App() {
               <em>Haring.</em>
             </h2>
             <p className="cover-founder__lede">
-              Self-taught. Independent.
+              Same house, same mess.
               <br />
-              Making room for unusual things.
+              Still trying to make some cool shit.
             </p>
           </div>
           <div className="cover-founder__story">
             <p>
-              I’m Cody Haring: the human creator and artistic director behind
-              every world here. I originate the concepts, design the systems,
-              direct production, reject what doesn’t fit and decide what earns
-              release.
+              If you found me through the guitar and the songs: hi, still me,
+              still at home. The games just got bigger. I come up with this
+              stuff, build the systems, throw out what doesn&rsquo;t fit, and
+              decide what&rsquo;s ready to show anybody.
             </p>
             <p>
               Death-metal tension. Underground-hip-hop recombination. Creature

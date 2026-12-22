@@ -73,10 +73,13 @@ function actionTier(project) {
   if (project.id === "bone-league") {
     return { rank: 8, label: "EARLIER PLAYABLE PROJECT", priority: "0.3" };
   }
-  if (project.id === "ghengis-mon") {
-    return { rank: 0, label: "ACTIVE CREATURE WARFARE — IN DEVELOPMENT", priority: "0.9" };
+  if (project.id === "savage-crown") {
+    return { rank: 0, label: "MAIN GAME RIGHT NOW — IN DEVELOPMENT", priority: "0.9" };
   }
-  if (["what-we-fed", "savage-crown", "fretfang", "borrowed-weight"].includes(project.id)) {
+  if (project.id === "ghengis-mon") {
+    return { rank: 2, label: "CREATURE WARFARE — IN DEVELOPMENT", priority: "0.7" };
+  }
+  if (["what-we-fed", "fretfang", "borrowed-weight"].includes(project.id)) {
     return { rank: 1, label: "ACTIVE GAME — IN DEVELOPMENT", priority: "0.8" };
   }
   if (project.id === "voidwalking") {
@@ -504,8 +507,8 @@ function feedAddress() {
 function followPage() {
   return page({
     slug:"follow",
-    title:"Follow Ultramonkeydog Studios — Games, Music & New Work",
-    description:"Follow the monkeydog's original music, Ultramonkeydog Studios' creature games, and current projects on YouTube, TikTok or the direct studio RSS feed.",
+    title:"Follow Ultramonkeydog Studios — Savage Crown, Music & New Work",
+    description:"Follow Savage Crown first, then the monkeydog's songs and the other strange worlds, on YouTube, TikTok or the direct studio RSS feed. No signup.",
     accent:"#f2b74c",
     crumbHref:"/",
     crumbLabel:"Studio",
@@ -513,8 +516,11 @@ function followPage() {
     stylesheet:"/assets/studio-feed-v1.css",
     body:`<article>
       <p class="tier">KEEP UP WITH THE STUDIO</p>
-      <h1>Games. Music.<br>Whatever comes next.</h1>
-      <p class="lede">Follow the music, creature games and things being made at Ultramonkeydog Studios. No account needed on this website.</p>
+      <h1>Savage Crown.<br>Then whatever comes next.</h1>
+      <p class="lede">Still at home making cool shit — right now that's Savage Crown, my weird soul-and-grafts monster game. Guitar and songs below it. Follow along here; no account needed on this website.</p>
+      <h2>Want to test Savage Crown someday?</h2>
+      <p>There is no public demo yet and no guaranteed tester spot. If you want me to know you're interested when there is something to test, say so in one email — that subject line is how I count real interest.</p>
+      <p><a class="cta" href="mailto:${CONTACT}?subject=%5BUMD%20STUDIO%5D%20Savage%20Crown%20tester%20interest">Savage Crown tester interest ↗</a></p>
       <h2>Follow where you already are</h2>
       <div class="follow-channels">
         <a href="https://www.youtube.com/channel/UC83dR856mxiUy1JUDPqsU3w" target="_blank" rel="noopener noreferrer"><strong>YouTube</strong><span>Music videos and studio video releases ↗</span></a>
@@ -525,7 +531,7 @@ function followPage() {
       <p>Studio dispatches have a public RSS feed. Add it to a feed reader to see new posts without signing up or waiting for an algorithm to show them.</p>
       ${feedAddress()}
       <h2>Explore the actual projects</h2>
-      <p><a href="/ghengis-mon">Ghengis Mon</a> · <a href="/what-we-fed">WHAT WE FED</a> · <a href="/savage-crown">Savage Crown</a> · <a href="/fretfang">FRETFANG</a> · <a href="/voidwalking">The monkeydog / VOIDWALKING</a></p>
+      <p><a href="/savage-crown">Savage Crown</a> · <a href="/what-we-fed">WHAT WE FED</a> · <a href="/ghengis-mon">Ghengis Mon</a> · <a href="/fretfang">FRETFANG</a> · <a href="/voidwalking">The monkeydog / VOIDWALKING</a></p>
       <p>Those games are in development. A finished music-video file does not automatically mean a public video upload. The project pages say what is and is not available.</p>
       <h2>No fake signup</h2>
       <p>This page doesn't collect an email address. Following on YouTube, TikTok, itch.io or through an RSS reader is handled by that platform. Nothing here enrolls you in a studio mailing list.</p>
@@ -617,7 +623,7 @@ function silhouetteDispatch() {
 }
 
 const FLAGSHIP_DOORWAYS = {
-  "savage-crown": {number: "01", lane: "MUTATION / CONSEQUENCE", hook: "Become the thing the world fears.", direction: "Biological horror, hostile supernatural systems, and a creature identity shaped by mutation, grafts and passive synergy. The ambition is earned monstrous escalation—not growth that only changes a number.", accent: "#ee8765"},
+  "savage-crown": {number: "01", lane: "SOUL / GRAFTS / CONSEQUENCE", hook: "Die. Keep one graft. Wake up somewhere else.", direction: "You are a soul building a body out of grafts and what you absorb. Death starts a new run in a new parallel reality, and one graft from the life right before crosses over with you — not the whole body. The body you fight in is the build you chose, and it remembers.", accent: "#ee8765"},
   "what-we-fed": {number: "02", lane: "HUNGER / BOND", hook: "Hunger is a choice. So is attachment.", direction: "Bond vs Eat puts attachment and consumption at the center of creature growth. Hunger, mutation pressure and music-driven escalation belong to the same wondrous, mythic creature world.", accent: "#b5c279"},
   "saga-anxious-fluff": {number: "03", lane: "TENDERNESS / DEPTH", hook: "Wonder deserves depth.", direction: "Tenderness, strange creatures and deep progression belong in the same family-facing world. Sensory-aware design is an intent; tested accessibility outcomes are not established.", accent: "#e0bf89"},
   "ghengis-mon": {number: "04", lane: "WARFARE / DEVOUR", hook: "Every empire begins as an egg.", direction: "Autonomous creature warfare across five fractured continents. Hatch an ancestral Hero Scion, master the War Market's recruit-or-devour economy, and command massive army riots on living battlefields that remember every scar and grudge.", accent: "#f2b74c"},
@@ -658,8 +664,14 @@ function projectPage(project, siblings) {
     );
   } else if (doorway) {
     const inquiry = `mailto:${CONTACT}?subject=${encodeURIComponent(`[UMD PROJECT] ${project.title}`)}&body=${encodeURIComponent(`Hi Cody,\n\nI'm interested in ${project.title}.\nMy question or idea:\nRelevant link (optional):\nTiming (if relevant):\n`)}`;
-    parts.push(`<p>This project is in development. There is no public playable release offered on this page. The current work and its limitations are listed below. Follow the studio for later footage and release news.</p>`);
-    parts.push(`<p><a class="cta" href="/follow">Follow studio updates</a><a class="cta cta--ghost" href="${esc(inquiry)}">Ask about ${esc(project.title)}</a></p><p class="contact-boundary">Following uses the existing YouTube, TikTok and RSS links; there is no project-specific notification signup. Inquiries open your email app.</p>`);
+    if (project.id === "savage-crown") {
+      const tester = `mailto:${CONTACT}?subject=${encodeURIComponent("[UMD STUDIO] Savage Crown tester interest")}&body=${encodeURIComponent("Hi Cody,\n\nI want to hear about testing Savage Crown when there is something to test.\nWhat caught my eye:\nPhone / Android version (optional):\n")}`;
+      parts.push(`<p>Savage Crown is still being made at home. There is no public demo yet, and this page will not pretend otherwise — what exists and what does not is listed below. Real footage comes before any pretty claims.</p>`);
+      parts.push(`<p><a class="cta" href="${esc(tester)}">Savage Crown tester interest</a><a class="cta cta--ghost" href="/follow">Follow by RSS</a></p><p class="contact-boundary">Tester interest is interest, not a guaranteed spot, a release date, or a mailing list. It opens your email app with the subject above so I can count real interest. Following uses the existing YouTube, TikTok and RSS links.</p>`);
+    } else {
+      parts.push(`<p>This project is in development. There is no public playable release offered on this page. The current work and its limitations are listed below. Follow the studio for later footage and release news.</p>`);
+      parts.push(`<p><a class="cta" href="/follow">Follow studio updates</a><a class="cta cta--ghost" href="${esc(inquiry)}">Ask about ${esc(project.title)}</a></p><p class="contact-boundary">Following uses the existing YouTube, TikTok and RSS links; there is no project-specific notification signup. Inquiries open your email app.</p>`);
+    }
   } else if (project.id === "fretfang") {
     parts.push(`<p>FRETFANG is a playable pre-alpha in development, built around seven original songs by the monkeydog. None of its existing visuals are approved as showcase art, and there is no public demo or promised release date.</p>`);
     parts.push(`<p><a class="cta" href="/voidwalking">Explore the original music</a><a class="cta cta--ghost" href="/follow">Follow the studio</a></p><p class="contact-boundary">The music and playable timing systems are real; the visual rebuild still has to earn its place.</p>`);
@@ -874,15 +886,15 @@ function playPage(projects) {
 
 function pressPage(projects) {
   const inquiry = `mailto:${CONTACT}?subject=${encodeURIComponent("[UMD PRESS] Interview or assets")}&body=${encodeURIComponent("Hi Cody,\n\nMy outlet or project:\nStory or collaboration idea:\nAssets requested:\nTiming:\n")}`;
-  const ids = ["ghengis-mon", "what-we-fed", "savage-crown", "fretfang", "saga-anxious-fluff"];
+  const ids = ["savage-crown", "what-we-fed", "ghengis-mon", "fretfang", "saga-anxious-fluff"];
   const featured = ids
     .map((id) => projects.find((project) => project.id === id))
     .filter(Boolean);
   const parts = [
-    `<header class="press-cover"><div><p class="press-eyebrow">CREATOR-OWNED / HUMAN-DIRECTED / PRESS KIT</p><h1>Cody Haring.<br><em>Ultramonkeydog<br>Studios.</em></h1><p class="press-deck">One human director.<br>A private creation engine.<br>Strange work with teeth.</p><p class="lede">Games, creature worlds, audio experiments and unusual software. Cody originates the concepts, designs the causal systems, directs AI-assisted production and decides what earns release.</p><a class="cta" href="${esc(inquiry)}">Request an interview or assets ↗</a></div><figure><img src="/assets/studio-transformation-cover-v2.webp" width="1024" height="1536" alt="Studio cover illustration of a small creature transforming into a large bone-armored predator"><figcaption>AI-assisted studio illustration. Not gameplay.</figcaption></figure></header>`,
+    `<header class="press-cover"><div><p class="press-eyebrow">CREATOR-OWNED / HUMAN-DIRECTED / PRESS KIT</p><h1>Cody Haring.<br><em>Ultramonkeydog<br>Studios.</em></h1><p class="press-deck">Same house, same mess.<br>Savage Crown has its teeth in me right now.</p><p class="lede">Still at home making cool shit — right now that's Savage Crown, a weird soul-and-grafts monster game. Guitar, songs and the other worlds below it. One person originates, builds, rejects and decides what earns release.</p><a class="cta" href="${esc(inquiry)}">Request an interview or assets ↗</a></div><figure><img src="/assets/studio-transformation-cover-v2.webp" width="1024" height="1536" alt="Studio cover illustration of a small creature transforming into a large bone-armored predator"><figcaption>AI-assisted studio illustration. Not gameplay.</figcaption></figure></header>`,
     `<section class="press-editorial"><div><p class="press-eyebrow">THE HUMAN / REUSABLE BIO</p><h2>Self-taught.<br>Independent.<br><em>Unusual by design.</em></h2></div><div><p>Cody Haring is a self-taught autistic creator and the founder of Ultramonkeydog Studios. He uses AI as a bridge across disciplines while retaining authorship, design, criticism and final authority.</p><p>His work draws from death-metal tension, underground-hip-hop recombination, creature obsession, RPGs, horror and family life. Weak beginnings can become feared; growth changes identity, actions and world response. Darkness leaves room for humor, tenderness, mystery and wonder.</p></div></section>`,
     `<section class="press-description"><p class="press-eyebrow">COPY YOU CAN USE / STUDIO DESCRIPTION</p><p>Ultramonkeydog Studios is Cody Haring’s privately owned studio for systems-heavy games, creature worlds, audio experiments and unusual software. Its signature is transformation with consequences, dark humor and human-directed production. Creative authority and original IP stay with the studio.</p></section>`,
-    `<section class="press-stories"><p class="press-eyebrow">STORIES WORTH EXPLORING</p><h2>The work has its own story.</h2><ol><li><strong>Ghengis Mon.</strong> A creature-army game with recruiting, devouring, branching evolution, tactical experimentation and a new textured-3D art direction. Old captures are not examples of the approved new look.</li><li><strong>Music that becomes other things.</strong> The monkeydog writes original songs; VOIDWALKING is a finished animated film, and FRETFANG turns seven original songs into playable boss encounters.</li><li><strong>Transformation that matters.</strong> WHAT WE FED and Savage Crown explore what a creature keeps, eats, changes and becomes over time.</li><li><strong>Independent tools.</strong> The studio builds its own software to cross coding, audio and visual disciplines. The creator directs the work; the private production systems are not available as public products.</li></ol></section>`,
+    `<section class="press-stories"><p class="press-eyebrow">STORIES WORTH EXPLORING</p><h2>The work has its own story.</h2><ol><li><strong>Savage Crown.</strong> The main game right now: a soul builds a body from grafts and absorption, dies, and wakes in a new parallel reality carrying one graft from the life right before. Still in development at home; real device footage gates any gameplay claims, and tester interest is counted by the existing mailto subject, with no access promised.</li><li><strong>Music that becomes other things.</strong> The monkeydog writes original songs; VOIDWALKING is a finished animated film, and FRETFANG turns seven original songs into playable boss encounters.</li><li><strong>The other worlds.</strong> WHAT WE FED (bond or eat) and Ghengis Mon (creature-army warfare, recruit or devour) are supporting proof and context right now. Ghengis Mon's old captures are not examples of its approved new look.</li><li><strong>Independent tools.</strong> The studio builds its own software to cross coding, audio and visual disciplines. The creator directs the work; the private production systems are not available as public products.</li></ol></section>`,
     `<section class="press-projects"><p class="press-eyebrow">CURRENT WORK / NOT RELEASE ANNOUNCEMENTS</p><h2>Different worlds.<br>Distinct ambitions.</h2>`,
   ];
   for (const [index, project] of featured.entries()) {
@@ -895,14 +907,14 @@ function pressPage(projects) {
   );
   parts.push(
     `<section class="press-editorial"><div><p class="press-eyebrow">INDEPENDENT BY DESIGN</p><h2>Original products.<br><em>Creative control.</em></h2></div><div><p>The studio’s path is original products, direct audience support, grants, credits and selective partnerships that preserve creative control. It is not offering consulting or custom client services. The private creation engine is not for sale or public access.</p><p>Paid roles, budgets and partnership terms require a separate explicit agreement. No compensation or revenue share is promised here.</p></div></section>`,
-    `<section class="press-assets"><p class="press-eyebrow">OFFICIAL LINKS / CURRENT EVIDENCE</p><h2>Use the current work.</h2><p><strong>Studio identity art:</strong> <a href="/assets/studio-transformation-cover-v2.webp">Cover illustration</a> · <a href="/assets/studio-share-v3.png">1200 × 630 studio share card</a>. These are studio identity illustrations, not screenshots of a game.</p><p><strong>Game material:</strong> <a href="/ghengis-mon">Ghengis Mon</a> has older Godot captures in its project record, but the creator is replacing placeholder creature and cast visuals with real textured 3D. Do not present older images as the current approved look. <a href="/what-we-fed">WHAT WE FED</a> and <a href="/savage-crown">Savage Crown</a> have separate development and visual-proof boundaries.</p><p><strong>Original music:</strong> <a href="/voidwalking">VOIDWALKING / the monkeydog</a> is a finished original music video with an official public upload still unverified. <a href="/fretfang">FRETFANG</a> is a rhythm-game pre-alpha; no current visual showcase is approved.</p><p>For current gameplay screenshots, approved high-resolution artwork, music assets or an interview, <a href="#press-inquiry">request the specific material</a>. Nothing on this page grants blanket reuse rights.</p><ul class="next"><li><a href="/">Studio homepage</a></li><li><a href="/follow">YouTube, TikTok and RSS</a></li><li><a href="https://monkeydog23.itch.io/">itch.io profile</a></li></ul></section>`,
+    `<section class="press-assets"><p class="press-eyebrow">OFFICIAL LINKS / CURRENT EVIDENCE</p><h2>Use the current work.</h2><p><strong>Studio identity art:</strong> <a href="/assets/studio-transformation-cover-v2.webp">Cover illustration</a> · <a href="/assets/studio-share-v3.png">1200 × 630 studio share card</a>. These are studio identity illustrations, not screenshots of a game.</p><p><strong>Game material:</strong> <a href="/savage-crown">Savage Crown</a> leads, and its visual-proof boundary is strict: no fake gameplay imagery, real captures only when they exist. <a href="/what-we-fed">WHAT WE FED</a> has its own boundary. <a href="/ghengis-mon">Ghengis Mon</a> has older Godot captures in its project record, but placeholder creature and cast visuals are being replaced with real textured 3D — do not present older images as the current approved look.</p><p><strong>Original music:</strong> <a href="/voidwalking">VOIDWALKING / the monkeydog</a> is a finished original music video with an official public upload still unverified. <a href="/fretfang">FRETFANG</a> is a rhythm-game pre-alpha; no current visual showcase is approved.</p><p>For current gameplay screenshots, approved high-resolution artwork, music assets or an interview, <a href="#press-inquiry">request the specific material</a>. Nothing on this page grants blanket reuse rights.</p><ul class="next"><li><a href="/">Studio homepage</a></li><li><a href="/follow">YouTube, TikTok and RSS</a></li><li><a href="https://monkeydog23.itch.io/">itch.io profile</a></li></ul></section>`,
     `<section id="press-inquiry" class="press-inquiry"><p class="press-eyebrow">ONE SPECIFIC CONVERSATION</p><h2>Interview, assets,<br><em>or an aligned opportunity?</em></h2><p>Tell Cody your outlet or project, the idea, the assets you need and the timing. A clear request is more useful than a vague collaboration offer.</p><p><a class="cta" href="${esc(inquiry)}">Request an interview or assets ↗</a></p><p class="limit">You choose what to share through your email app. No mailing-list enrollment. Do not send confidential material.</p></section>`,
   );
   return page({
     slug: "press",
     title: "Ultramonkeydog Studios Press Kit | Cody Haring",
     description:
-      "Official press contacts and current projects for Ultramonkeydog Studios: Ghengis Mon, original music by the monkeydog, FRETFANG and creature RPGs.",
+      "Official press contacts and current projects for Ultramonkeydog Studios: Savage Crown first, original music by the monkeydog, and the other creature worlds.",
     accent: "#d8b475",
     crumbHref: "/press",
     crumbLabel: "Press kit",
@@ -985,7 +997,7 @@ function homeStaticBody(projects) {
   const rest = projects.filter(
     (project) => !FLAGSHIP_DOORWAYS[project.id] && project.id !== "muttpit" && project.id !== "bone-league",
   );
-  const playable = projects.filter((project) => project.demoUrl);
+  const playable = projects.filter((project) => project.demoUrl && !["bone-league", "muttpit"].includes(project.id));
 
   const flagshipCards = flagship
     .map((project) => {
@@ -1037,7 +1049,7 @@ function homeStaticBody(projects) {
 <header class="sfd-nav">
   <strong>Ultramonkeydog Studios</strong>
   <nav aria-label="Primary navigation">
-    <a href="/ghengis-mon">GHENGIS MON</a>
+    <a href="/savage-crown">SAVAGE CROWN</a>
     <a href="/play">Play</a>
     <a href="/dispatches">Dispatches</a>
     <a href="/press">Press</a>
@@ -1048,24 +1060,24 @@ function homeStaticBody(projects) {
   <section aria-label="Studio introduction">
     <p class="sfd-lane">Independent art. Strange software. Human direction.</p>
     <h1>We make weird things that bite back.</h1>
-    <p>Games, creature worlds, sound and unusual systems. Created and directed by Cody Haring.</p>
-    <p>Creature RPGs, living warbands, original music, animation, and tools. Some projects are playable; the bigger worlds are still taking shape.</p>
-    <p><a href="/ghengis-mon">Explore Ghengis Mon</a> &middot; <a href="#worlds">Explore the worlds</a> &middot; <a href="/play">Play something weird</a></p>
+    <p>Still at home making cool shit. Right now that&rsquo;s Savage Crown, my weird soul-and-grafts monster game. Guitar and songs below it, other worlds after that.</p>
+    <p>Same house, same mess — Savage Crown&rsquo;s just the one with its teeth in me right now. It&rsquo;s still being made, so no fake screenshots and no release promises here.</p>
+    <p><a href="/savage-crown">See Savage Crown</a> &middot; <a href="#worlds">Explore the worlds</a> &middot; <a href="/play">Play something weird</a></p>
   </section>
   <section aria-label="Current studio focus">
-    <h2>Creature warfare &middot; In development</h2>
-    <h3>GHENGIS MON. Recruit. Devour. Evolve.</h3>
-    <p>Hatch your General, build a warband, and fight through a world that remembers the battles. Recruit a creature, devour a rival species, or evolve something nobody expected.</p>
-    <p><a href="/ghengis-mon">Explore GHENGIS MON</a> &middot; <a href="/dispatches/victory-should-open-the-market">Victory should open the market</a></p>
+    <h2>The main game right now &middot; In development</h2>
+    <h3>SAVAGE CROWN. Die. Keep one graft.</h3>
+    <p>You&rsquo;re a soul building a body out of grafts and whatever you absorb. When you die, the soul wakes in a new parallel reality carrying one graft from the life right before — not the whole body. Just enough to remember.</p>
+    <p><a href="/savage-crown">See Savage Crown</a> &middot; <a href="mailto:${CONTACT}?subject=%5BUMD%20STUDIO%5D%20Savage%20Crown%20tester%20interest">Savage Crown tester interest</a> (interest, not a guaranteed spot) &middot; <a href="/follow">Follow by RSS</a></p>
     <ul>
       <li><a href="/what-we-fed">WHAT WE FED</a> — Bond with a creature. Or eat it. Live with the choice.</li>
-      <li><a href="/savage-crown">SAVAGE CROWN</a> — Mutation, generated life and a body that changes with the run.</li>
+      <li><a href="/ghengis-mon">GHENGIS MON</a> — Still here, still strange: warbands, devouring, armies that riot. Just not the front door right now.</li>
       <li><a href="/voidwalking">THE MONKEYDOG / VOIDWALKING</a> — The film is finished. The public music-video upload is separate.</li>
     </ul>
   </section>
   <section id="worlds" aria-label="Flagship worlds">
     <h2>The work.</h2>
-    <p>Four flagship worlds. Different strange. Every one of them is still being made — the records below say exactly what exists and what does not.</p>
+    <p>Savage Crown leads; the rest is proof and context. Every one of them is still being made — the records below say exactly what exists and what does not.</p>
     <div class="sfd-worlds">
 ${flagshipCards}
     </div>
@@ -1078,15 +1090,15 @@ ${restCards}
   </section>
   <section aria-label="Playable browser prototypes">
     <h2>Play something weird.</h2>
-    <p>Playable portfolio proof that runs in a browser tab right now — no install, no account. The flagship worlds remain in development.</p>
+    <p>Playable portfolio proof that runs in a browser tab right now — no install, no account. Savage Crown and the bigger worlds remain in development; earlier experiments (Bone League, MUTTPIT) stay in the archive, not the front door.</p>
     <ul>
 ${playableCards}
     </ul>
     <p><a href="/play">Everything playable</a> &middot; <a href="/dispatches">Read the studio dispatches</a> &middot; <a href="/follow">Follow by RSS</a></p>
   </section>
   <section aria-label="Press and contact">
-    <h2>One human director. Work you can inspect.</h2>
-    <p>Cody Haring is a self-taught creator and the founder of Ultramonkeydog Studios. Concepts, system design, criticism, integration and the final decision to ship stay human.</p>
+    <h2>Same house. Work you can inspect.</h2>
+    <p>If you found me through the guitar and the songs: still me, still at home. The games just got bigger, and the records here say what is real and what is not finished yet.</p>
     <p><a href="/press">Press kit and reusable bio</a> &middot; <a href="mailto:${CONTACT}">${CONTACT}</a></p>
   </section>
 </main>
@@ -1144,14 +1156,14 @@ function homeJsonLd(projects) {
 /** llms.txt — the dense machine-readable front door (llmstxt.org). */
 function llmsTxt(projects) {
   const byId = Object.fromEntries(projects.map((project) => [project.id, project]));
-  const playable = projects.filter((project) => project.demoUrl);
+  const playable = projects.filter((project) => project.demoUrl && !["bone-league", "muttpit"].includes(project.id));
   const line = (project) =>
     `- [${project.title}](${ORIGIN}/${project.id}): ${project.description}`;
   return `# Ultramonkeydog Studios
 
-> Strange games, deep systems, and unusual software from a creator-owned studio, created and directed by Cody Haring. Creature games with real causal systems, original music and animation, and honest project records that say what is proven and what is not.
+> Still at home making cool shit. Right now that's Savage Crown, a weird soul-and-grafts monster game: a soul builds a body from grafts and absorption, dies, and wakes in a new parallel reality carrying one graft from the life right before. Guitar, songs and the other worlds below it. Honest project records say what is proven and what is not.
 
-Ultramonkeydog Studios builds creature RPGs, warfare roguelites, browser auto-battlers, original music films and the studio's own production tools. Playable browser prototypes run free at ${ORIGIN}/play. Each project page separates current evidence from unfinished work.
+Savage Crown is the main game right now (2026-12-22); other projects are supporting proof, context, or archive unless Cody reopens them. Playable browser proof runs free at ${ORIGIN}/play. Each project page separates current evidence from unfinished work. Tester interest: mailto ${CONTACT} with subject "[UMD STUDIO] Savage Crown tester interest" — interest, not guaranteed access.
 
 Key facts:
 
@@ -1165,7 +1177,7 @@ ${playable.map(line).join("\n")}
 
 ## Flagship and in-development games
 
-${["ghengis-mon", "what-we-fed", "savage-crown", "saga-anxious-fluff", "fretfang"].map((id) => (byId[id] ? line(byId[id]) : "")).filter(Boolean).join("\n")}
+${["savage-crown", "what-we-fed", "ghengis-mon", "saga-anxious-fluff", "fretfang"].map((id) => (byId[id] ? line(byId[id]) : "")).filter(Boolean).join("\n")}
 
 ## Music and film
 
@@ -1193,6 +1205,8 @@ ${byId["voidwalking"] ? line(byId["voidwalking"]) : ""}
 /** llms-full.txt — the same claims in full, for models that want everything. */
 function llmsFullTxt(projects) {
   const projectSections = projects
+    .slice()
+    .sort((a, b) => actionTier(a).rank - actionTier(b).rank)
     .map((project) => {
       const lines = [`### ${project.title}`, "", project.description, "", `Status: ${project.status}.`];
       if (project.demoUrl) lines.push("", `Play it: ${project.demoUrl}`);
@@ -1206,7 +1220,7 @@ function llmsFullTxt(projects) {
     .join("\n\n");
   return `# Ultramonkeydog Studios — full site summary
 
-Ultramonkeydog Studios is Cody Haring's creator-owned independent studio for systems-heavy games, creature worlds, audio experiments and unusual software. Its signature is transformation with consequences: growth changes identity, actions and world response, and every public claim stops where the evidence stops. Playable browser prototypes run free at ${ORIGIN}/play with no install or account.
+Ultramonkeydog Studios is Cody Haring's home studio. Savage Crown leads right now (2026-12-22): a soul-and-grafts monster game where death wakes the soul in a new parallel reality with one graft carried over. Guitar, songs and the other worlds are supporting proof and context. Every public claim stops where the evidence stops. Playable browser proof runs free at ${ORIGIN}/play with no install or account.
 
 Contact: ${CONTACT}
 Press kit: ${ORIGIN}/press
@@ -1263,7 +1277,7 @@ function notFoundPage() {
 <p class="lede">The page you asked for is not part of the public studio record. It may have moved, or it never existed.</p>
 <p><a class="cta" href="/">Back to the front door</a><a class="cta cta--ghost" href="/play">Play something weird</a></p>
 <h2>Public doorways</h2>
-<ul class="next"><li><a href="/ghengis-mon">GHENGIS MON</a></li><li><a href="/dispatches">Studio dispatches</a></li><li><a href="/press">Press kit</a></li><li><a href="/follow">Follow the studio</a></li></ul>`,
+<ul class="next"><li><a href="/savage-crown">SAVAGE CROWN</a></li><li><a href="/dispatches">Studio dispatches</a></li><li><a href="/press">Press kit</a></li><li><a href="/follow">Follow the studio</a></li></ul>`,
   })
     .replace(
       'content="index, follow, max-image-preview:large, max-snippet:-1"',
