@@ -121,6 +121,7 @@ export const PROJECTS_DATA: Project[] = [
       "An eight-week procedural Circle structure creates branching pressure and championship endpoints.",
       "Layered simulation math resolves plays from athlete attributes and strategic context.",
       "Match reports translate simulation logs into readable sports-horror narrative.",
+      "Dec 21: seeded circle-map generation runs through the RNG owner, with a replay suite wired into npm test \u2014 same seed, same map, checkable.",
     ],
   },
   {
@@ -173,7 +174,7 @@ export const PROJECTS_DATA: Project[] = [
         },
       ],
     },
-    expandedDetails: "The intended composition is roughly 45% combat/action, 30% buildcraft/experimentation, and 25% story/adventure \u2014 design goals, not a claim that the complete arc has shipped. Versioned builds land daily (v0.2.233 'The Long Road', Dec 17); Dec 18 connected Deep Roots ordered weapon expression to impact, credit, and preview. By the creator's verdict the combat already feels excellent; onboarding and confusion are the known weakness, and Quig's living-menu language is the work aimed at it. Exact-current device capture and human visual acceptance remain open proof gates.",
+    expandedDetails: "Still at home, still getting worked on daily. The intended composition is roughly 45% combat/action, 30% buildcraft/experimentation, and 25% story/adventure \u2014 design goals, not a claim that the complete arc has shipped. By Dec 21 the build had reached v0.2.284 'Ricochet Vaults, Crisp Telegraph & Wound Compass': stone vaults shots can ricochet through, hazards that answer primers, and a compass that shows where the hurt came from. The same stretch widened the actual options \u2014 more creature archetypes and molt forms, techniques up from 8 to 12 body verbs, dive temperaments and named places \u2014 and re-sequenced the early game so gains are earned in play instead of dumped on you. Save v33 landed too: a paid offer waits for you, unspent residue banks, and the technique ledger has room to breathe. Dec 22 tightened it further: counter-evolution reads your real build, card and world-page honesty fixes, independent save pins, and exactness-pinned performance work. Combat already feels excellent by Cody's verdict, and the jank is real too \u2014 both things. Onboarding and confusion are still the known weakness. Exact-current device footage and Cody's visual acceptance remain open; no pretty claim gets ahead of real capture.",
     systemsUnderTheHood: [
       "Stable ID, continuous genome/stat pressure, evolution testimony, and live state own generated-life identity.",
       "Dimensional Carry supplies the base-3 ascension wall and shared anatomy/shard rank without the deleted dynamic-resistance path.",
@@ -181,6 +182,9 @@ export const PROJECTS_DATA: Project[] = [
       "Authored environment, body grammar, and procedural effects stay in separate semantic lanes under a bounded draw-pass budget.",
       "Buildcraft is play in its own right: theorycraft, pursue, compare, compose, test, and evolve extraordinary powers \u2014 not a menu between fights.",
       "Deep Roots grafts connect ordered weapon expression to impact, credit, and preview, so a build reads in the body that carries it.",
+      "The power reading aggregates real stats and abilities into one number with some flair; health and experience bars stay right where they belong.",
+      "Counter-evolution answers the build you actually brought, not a generic difficulty knob \u2014 keep leaning on one trick and the world starts answering it.",
+      "Death is not a reset button: the soul wakes in a new parallel reality with one graft from the life right before, and the rest has to be earned again.",
     ],
   },
   {

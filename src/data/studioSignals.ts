@@ -24,6 +24,40 @@ export interface StudioSignal {
 
 export const STUDIO_SIGNALS: StudioSignal[] = [
   {
+    id: "savage-crown-dec22-reflection",
+    project: "Savage Crown",
+    date: "2026-12-22",
+    state: "INTEGRATED",
+    title: "The reflection was stale, so here is the actual week",
+    summary:
+      "Savage Crown moved a lot while this site was still quoting Dec 17. By Dec 21 it was at v0.2.284 \u2014 ricochet vaults, hazard/primer reactions, a wound compass, wider creature/technique/world variety, early-game gains re-sequenced so they are earned instead of dumped, and save v33 banking residue while a paid offer waits. Dec 22 kept tightening: counter-evolution reads your real build, independent save pins caught real seams, and performance work landed with exactness pinned. Still made at home, still janky in places, still starting to feel awesome. No new footage is being passed off here; exact-current device capture is still owed.",
+    sourceLabel: "Private owner commits b4b6bb3, 45e30fd, 17f54ad, f61d1cd, 8bf81bf, 5ba3775, 49e1758; CURRENT_TASK v0.2.284 receipt",
+    proofCeiling:
+      "Owner-repo integration and test/APK evidence from the v0.2.284 receipt (native, JNI, JVM and 4-ABI build checks). Cody's device play and visual acceptance remain the gate; no public demo, release date, or performance-on-your-phone claim is established.",
+    action: {
+      label: "View Savage Crown",
+      kind: "section",
+      target: "project-card-savage-crown",
+    },
+  },
+  {
+    id: "bone-league-seeded-map",
+    project: "Bone League: Black Bracket",
+    date: "2026-12-21",
+    state: "TESTED",
+    title: "Same seed, same circle",
+    summary:
+      "Bone League got seeded circle-map generation through its RNG owner on Dec 21, with a replay suite wired into npm test. Supporting proof, not a new lead \u2014 but the work is real and the map can be checked instead of trusted.",
+    sourceLabel: "Private owner commit e50d604",
+    proofCeiling:
+      "Owner-repo test evidence. The public demo capture on this site is still the Dec 18 browser session, including its Q1 stall disclosure; no claim that the live demo already contains the Dec 21 map work.",
+    action: {
+      label: "View Bone League",
+      kind: "section",
+      target: "project-card-bone-league",
+    },
+  },
+  {
     id: "monkeys-ear-sample-deck-recall",
     project: "Monkey's Ear",
     date: "2026-12-19",

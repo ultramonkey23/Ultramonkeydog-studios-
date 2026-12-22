@@ -338,6 +338,7 @@ function privateEngineDispatch() {
 }
 
 const DISPATCHES = [
+  ["still-at-home-still-moving", "Still at Home, Still Moving", "2026-12-22", "The site was quoting Dec 17 while Savage Crown kept moving. Here is what actually landed Dec 21-22, and what still needs real footage."],
   ["the-reflection-catches-up", "The Reflection Catches Up", "2026-12-18", "Studios is a mirror, not the workshop. The work moved since November 23; here is what the reflection shows now."],
   ["victory-should-open-the-market", "Victory Should Open the Market", "2026-10-30", "Why battle consequences should become the next decision instead of another results-screen gate."],
   ["a-monster-should-not-borrow-a-human-skeleton", "A Monster Should Not Borrow a Human Skeleton", "2026-10-28", "A creature-motion method: body plan, contact, consequence, then surface."],
@@ -370,6 +371,25 @@ function reflectionDispatch() {
 <section><h2>The Box started keeping its own history</h2><p>Saved native runs in an Arena Vault, Theatre playback, historical browsing that preserves superseded outcomes instead of quietly rewriting them. The public matrix on this site is still pinned — the owner engine is ahead of the reflection, and the card now says so.</p><p><a class="cta cta--ghost" href="/box-o-battles">Read the Box record</a></p></section>
 <section><h2>A new name joins the record</h2><p><strong>BORROWED WEIGHT.</strong> You never throw the first punch. Three kaiju, one rib-kiln, and every blow you parry becomes Momentum Debt you repay all at once. No public capture yet, no public release — the card claims the systems, not a screenshot.</p><p><a class="cta cta--ghost" href="/borrowed-weight">Read the Borrowed Weight record</a></p></section>
 <section><p class="limit">Boundary: percentages are design goals. Test batteries are not player validation. Captures marked required are required. The mirror shows what the work can prove, and labels the rest.</p></section>
+</article>`,
+  });
+}
+
+function dec22Dispatch() {
+  return page({
+    slug: "dispatches/still-at-home-still-moving",
+    title: "Still at Home, Still Moving — Ultramonkeydog Studios",
+    description: "Savage Crown moved past the site's Dec 17 snapshot: v0.2.284 ricochet vaults, wider variety, save v33, and Dec 22 tightening, with footage still owed.",
+    accent: "#ff5d5d",
+    crumbHref: "/dispatches",
+    crumbLabel: "Dispatches",
+    body: `<article>
+<header><p class="tier">STUDIO DISPATCH / DECEMBER 22, 2026</p><h1>Still at home.<br>Still moving.</h1><p class="lede">If you know the guitar and producer stuff, same house. Savage Crown is just the thing with its teeth in me right now, and it moved faster than this site did.</p></header>
+<section><p>The reflection was quoting Dec 17. The game was not waiting around for it. By Dec 21 Savage Crown was at v0.2.284 \u2014 Ricochet Vaults, Crisp Telegraph, Wound Compass. Stone vaults your shots can bounce through. Hazards that answer when you prime something. A compass that tells you where the hurt came from instead of leaving you guessing.</p></section>
+<section><h2>More real options, not the same few stacked louder</h2><p>Creature archetypes widened, molt forms multiplied, techniques went from 8 to 12 body verbs, and the world got dive temperaments and named places with actual ground under them. The early game got re-sequenced too: gains answer problems you have felt, one new thing at a time, instead of everything arriving in a dump. Earned, not handed. That part matters to me.</p><p><a class="cta cta--ghost" href="/savage-crown">Read the Savage Crown record</a></p></section>
+<section><h2>Death still costs, it just does not erase</h2><p>Save v33 landed in the same stretch: a paid offer waits instead of evaporating, unspent residue banks, and the technique ledger has room. You are a soul in this game. What you absorb and graft becomes the body. Die and you wake in a new parallel reality with one graft from the life right before \u2014 not the whole body, and nobody's kid. The rest gets earned again.</p></section>
+<section><h2>Today was tightening, not confetti</h2><p>Dec 22 was counter-evolution learning to read your actual build, independent save tests catching seams the first pass missed, card and world-page honesty fixes, and performance work with exactness pinned so faster does not quietly mean different. Bone League got seeded circle maps with a replay suite on Dec 21 too. Supporting proof, still real.</p></section>
+<section><p class="limit">Honest limits: combat feels excellent and the jank is real. Onboarding is still the weakness. Exact-current device footage is still owed, so nothing here is dressed up as a trailer. Test batteries and build checks are evidence, not your phone and not my final visual call.</p></section>
 </article>`,
   });
 }
@@ -1301,6 +1321,8 @@ async function main() {
 
   const { PROJECTS_DATA } = await loadProjectData();
   const written = [];
+  writePage("dispatches/still-at-home-still-moving", dec22Dispatch());
+  written.push("/dispatches/still-at-home-still-moving");
   writePage("dispatches/the-reflection-catches-up", reflectionDispatch());
   written.push("/dispatches/the-reflection-catches-up");
   writePage("dispatches/victory-should-open-the-market", marketFlowDispatch());
