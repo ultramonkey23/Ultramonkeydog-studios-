@@ -29,6 +29,7 @@ const ORIGIN = "https://ultramonkeydog-studios.vercel.app";
 const OG_IMAGE = `${ORIGIN}/assets/studio-share-v3.png`;
 const CONTACT = "haringcody@gmail.com";
 let TESTER_FUNNEL = null; // set from src/data.ts in main(); single claim owner
+let BOX_FRONT_DOOR = null; // same owner pattern for Box claims
 const testerMailto = () => `mailto:${CONTACT}?subject=${encodeURIComponent(TESTER_FUNNEL.subject)}&body=${encodeURIComponent(TESTER_FUNNEL.mailtoBody)}`;
 const testerBlock = () => `<h2>${esc(TESTER_FUNNEL.headline)}</h2><p>${esc(TESTER_FUNNEL.ask)}</p><ul>${TESTER_FUNNEL.commitments.map((item) => `<li>${esc(item)}</li>`).join("")}</ul><p><a class="cta" href="${esc(testerMailto())}">Raise a hand for January ↗</a><a class="cta cta--ghost" href="/follow">Follow by RSS</a></p><p class="contact-boundary">${esc(TESTER_FUNNEL.boundary)}</p><p class="limit">${esc(TESTER_FUNNEL.footageNote)}</p>`;
 const ITCH = "https://monkeydog23.itch.io/";
@@ -713,6 +714,10 @@ function projectPage(project, siblings) {
   } else if (project.id === "fretfang") {
     parts.push(`<p>FRETFANG is a playable pre-alpha in development, built around seven original songs by the monkeydog. None of its existing visuals are approved as showcase art, and there is no public demo or promised release date.</p>`);
     parts.push(`<p><a class="cta" href="/voidwalking">Explore the original music</a><a class="cta cta--ghost" href="/follow">Follow the studio</a></p><p class="contact-boundary">The music and playable timing systems are real; the visual rebuild still has to earn its place.</p>`);
+  } else if (project.publicVisual.mediaState === "PRECOMPUTED_MATRIX") {
+    parts.push(`<p>The arena is interactive on the front door: pick two of the ${BOX_FRONT_DOOR.pin.fighters} registered, version-locked matrix fighters, choose an arena, and inspect the case. ${esc(BOX_FRONT_DOOR.method)} ${esc(BOX_FRONT_DOOR.corpus.note)}</p>`);
+    parts.push(`<p><a class="cta" href="/#box-o-battles">Enter the argument pit</a><a class="cta cta--ghost" href="/play">See everything playable</a></p>`);
+    parts.push(`<p class="limit">${esc(BOX_FRONT_DOOR.archive.borrowed)}</p>`);
   } else if (project.id === "voidwalking") {
     parts.push(`<p>The full VOIDWALKING music video is finished. It is an original song by the monkeydog, with a 3:52 animated cosmic-horror film from Ultramonkeydog Studios. A public YouTube watch link is not verified yet, so this page does not pretend you can stream it here.</p>`);
     parts.push(`<p><a class="cta" href="/dispatches/before-the-first-frame-there-was-a-song">How the film started</a><a class="cta cta--ghost" href="/follow">Follow studio updates</a></p><p class="contact-boundary">No preorder, invented premiere date or automatic screening notices. /follow offers the existing public RSS feed.</p>`);
@@ -1323,8 +1328,9 @@ async function main() {
     process.exit(1);
   }
 
-  const { PROJECTS_DATA, SAVAGE_TESTER_FUNNEL } = await loadProjectData();
+  const { PROJECTS_DATA, SAVAGE_TESTER_FUNNEL, BOX_FRONT_DOOR: BOX } = await loadProjectData();
   TESTER_FUNNEL = SAVAGE_TESTER_FUNNEL;
+  BOX_FRONT_DOOR = BOX;
   const written = [];
   writePage("dispatches/everything-has-its-place", dec26Dispatch());
   written.push("/dispatches/everything-has-its-place");

@@ -298,6 +298,7 @@ export default function App() {
             </h2>
             <p>{BOX_FRONT_DOOR.intro}</p>
             <p className="cover-live__note">{BOX_FRONT_DOOR.method}</p>
+            <p className="cover-live__note">{BOX_FRONT_DOOR.corpus.note}</p>
             <div className="cover-box-front__actions">
               <button
                 type="button"

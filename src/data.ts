@@ -64,6 +64,23 @@ export const BOX_FRONT_DOOR = {
     arenas: 3,
     resolved: 759,
   },
+  // Corpus census (2026-12-26, Box e8070bb + Drive Arbiter R&D Corpus):
+  // the 23 below are only the registered, version-locked matrix roster.
+  // Box holds a much larger corpus that has not earned registration yet:
+  // 27 dossier fighters (Knull, Batman Who Laughs, Etrigan, Thragg await
+  // human review), 12 Drive full reports BOB-0001–0012, 32 recovered
+  // candidate requests, 5 indexed candidate battles, team assemblies and
+  // research leads naming 60+ distinct fighters. Candidates cannot
+  // self-promote; ChatGPT-history recovery may add more.
+  corpus: {
+    registeredMatrixFighters: 23,
+    dossierFighters: 27,
+    awaitingRegistration: ["Knull", "The Batman Who Laughs", "Etrigan the Demon", "Thragg"],
+    driveReports: 12,
+    recoveredRequests: 32,
+    candidateBattles: 5,
+    note: "23 is the registered matrix, not the whole Box. The wider corpus — 27 dossier fighters, 12 full Drive reports (BOB-0001–0012), 32 recovered candidate requests and research naming 60+ fighters from Superman and Knull to Sukuna, Ichigo and Hal Jordan — stays candidate until human review registers it. Nobody self-promotes into the arena.",
+  },
   kicker: "An interactive fight room · Savage Crown leads, this is the argument pit",
   intro:
     "Pick two fighters, choose where they meet, and see the case for the call. Box o' Battles is built for the arguments you actually want to have: not just who hits harder, but whether either side can make its best move stick.",
@@ -73,7 +90,7 @@ export const BOX_FRONT_DOOR = {
     mast: ["ARCHIVE FIGHT", "BOX #003", "THE RING FALLS"],
     ruling: "The body falls. The Ring remains. A fight can have more than one ending.",
     disclosure:
-      "Reviewed ruling, now corroborated: BOB #003 predates the current Math Spine, and the December engine replay agrees with it — Vader narrow in all three arenas (about 61% model estimate on neutral ground), where the October matrix had Sauron at a coin flip. Agreement is not calibration: four reviewed pairings cannot settle odds for a 23-fighter roster, and neither computation is promoted as canon.",
+      "Reviewed ruling, now corroborated: BOB #003 predates the current Math Spine, and the December engine replay agrees with it — Vader narrow in all three arenas (about 61% model estimate on neutral ground), where the October matrix had Sauron at a coin flip. Agreement is not calibration: four reviewed pairings cannot settle odds for a 23-fighter registered matrix, and neither computation is promoted as canon.",
     borrowed:
       "Borrowed fighters, Cody's engine: an unofficial argument about other people's characters. Vader and Sauron belong to their respective owners; no affiliation or endorsement. What is Cody's here is the matchup method — evidence, routes, and receipts.",
   },

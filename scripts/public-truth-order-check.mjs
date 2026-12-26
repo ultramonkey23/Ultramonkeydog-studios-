@@ -205,6 +205,8 @@ for (const required of [
   "unofficial argument about other people's characters",
   "no affiliation or endorsement",
   "does not run a second evaluator",
+  "23 is the registered matrix, not the whole Box",
+  "Nobody self-promotes into the arena",
 ]) {
   if (!dataSource.includes(required)) {
     failures.push(`Box front-door truth owner lost required disclosure: ${required}`);
@@ -214,6 +216,7 @@ for (const required of [
   "BOX_FRONT_DOOR.archive.disclosure",
   "BOX_FRONT_DOOR.archive.borrowed",
   "BOX_FRONT_DOOR.method",
+  "BOX_FRONT_DOOR.corpus.note",
 ]) {
   if (!appSource.includes(required)) {
     failures.push(`Box front door stopped rendering disclosure owner: ${required}`);
@@ -242,6 +245,27 @@ try {
 
 if (signalsBlock.includes("renders it read-only through Card Front")) {
   failures.push("stale BOB #003 card-render claim returned after card retirement");
+}
+
+
+// Box static-page contradiction guard: /box-o-battles must present the
+// interactive arena (PRECOMPUTED_MATRIX branch reading BOX_FRONT_DOOR),
+// never fall through to the generic "Not playable in a browser yet" copy.
+try {
+  const spine = fs.readFileSync("scripts/build-discovery-spine.mjs", "utf8");
+  const branch = spine.indexOf('mediaState === "PRECOMPUTED_MATRIX") {\n    parts.push');
+  const fallback = spine.indexOf("Not playable in a browser yet");
+  if (branch === -1 || fallback === -1 || branch > fallback) {
+    failures.push("Box static page would contradict interactive arena (spine branch missing/out of order)");
+  }
+  if (!spine.includes("BOX_FRONT_DOOR.corpus.note")) {
+    failures.push("Box static page lost larger-corpus framing from BOX_FRONT_DOOR owner");
+  }
+  if (!spine.includes("BOX_FRONT_DOOR.pin.fighters")) {
+    failures.push("Box static page fighter count not derived from BOX_FRONT_DOOR owner");
+  }
+} catch (error) {
+  failures.push("Box static-page guard unreadable: " + error.message);
 }
 
 if (failures.length > 0) {
