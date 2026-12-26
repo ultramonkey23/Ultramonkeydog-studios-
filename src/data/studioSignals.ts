@@ -24,6 +24,23 @@ export interface StudioSignal {
 
 export const STUDIO_SIGNALS: StudioSignal[] = [
   {
+    id: "savage-crown-dec26-everything-has-its-place",
+    project: "Savage Crown",
+    date: "2026-12-26",
+    state: "INTEGRATED",
+    title: "Everything has its place, and an offer is what it shows",
+    summary:
+      "Savage Crown reached v0.2.298 on Dec 26. Cody's own playtests named the problem plain: too many objects on the map were the wrong scale or scattered like nobody meant them. So the work turned to maturity of what already exists \u2014 placement with logic and organization, everything on the land with its own size and its own reason to stand there. The same stretch: potential and mastery governing what a body can hold, 48 living weapons, a world that knows you, gifts that are still there tomorrow, and a body that keeps its own time. Still a hungry soul in a grafted body, still one graft crossing death into a new parallel reality. Coming along great, by Cody's verdict \u2014 and still needing refinement. Both things, same as ever.",
+    sourceLabel: "Private owner commits 3c9d0ba, 9ac07b9, c8fc173; BuildStamp v0.2.298 (2026-12-26)",
+    proofCeiling:
+      "Owner-repo integration evidence at v0.2.298; placement/scale maturity is work in progress judged by Cody's playtests, not a solved claim. Exact-current device footage and Cody's visual acceptance remain open; no public demo or release date is established.",
+    action: {
+      label: "View Savage Crown",
+      kind: "section",
+      target: "project-card-savage-crown",
+    },
+  },
+  {
     id: "savage-crown-dec22-reflection",
     project: "Savage Crown",
     date: "2026-12-22",
