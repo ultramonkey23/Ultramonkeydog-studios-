@@ -58,7 +58,13 @@ vendored and guarded in this repository; nothing renders it.
 
 The disclosure below did not retire with it. The arena carries every pairing
 that also has a reviewed verdict and states plainly when the compiled candidate
-contradicts it, which is where a reader is actually looking.
+contradicts it. Since 2026-12-26 the front-door archive casefile itself also
+carries the BOB #003 contradiction disclosure and the borrowed-fighter
+boundary, rendered from the `BOX_FRONT_DOOR` data owner in `src/data.ts` and
+guarded by `scripts/public-truth-order-check.mjs` — the casefile is where a
+reader looks first, so disclosure only inside the arena was not enough. Box
+keeps its front-door prominence; Savage Crown leads the studio, Box is the
+argument pit, and neither claim is inflated to hold that place.
 
 Open contradiction, disclosed on the card rather than resolved:
 

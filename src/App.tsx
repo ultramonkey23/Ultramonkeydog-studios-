@@ -2,7 +2,7 @@
 import { lazy, Suspense, useState } from "react";
 import { ArrowDown, ArrowUpRight, Check, Copy } from "lucide-react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
-import { PROJECTS_DATA, SAVAGE_TESTER_FUNNEL, savageTesterMailto } from "./data";
+import { BOX_FRONT_DOOR, PROJECTS_DATA, SAVAGE_TESTER_FUNNEL, savageTesterMailto } from "./data";
 import { STUDIO_SIGNALS } from "./data/studioSignals";
 import type { Project } from "./types";
 import ProjectCard from "./components/ProjectCard";
@@ -291,16 +291,13 @@ export default function App() {
         </section>
         <section id="box-o-battles" className="cover-box-front" aria-labelledby="box-title">
           <div className="cover-box-front__copy">
-            <p className="cover-kicker">An interactive fight room</p>
+            <p className="cover-kicker">{BOX_FRONT_DOOR.kicker}</p>
             <h2 id="box-title">
               Who wins when<br />
               <em>the rules matter?</em>
             </h2>
-            <p>
-              Pick two fighters, choose where they meet, and see the case for the call. Box o&rsquo; Battles is built for
-              the arguments you actually want to have: not just who hits harder, but whether either side can make its
-              best move stick.
-            </p>
+            <p>{BOX_FRONT_DOOR.intro}</p>
+            <p className="cover-live__note">{BOX_FRONT_DOOR.method}</p>
             <div className="cover-box-front__actions">
               <button
                 type="button"
@@ -319,7 +316,7 @@ export default function App() {
           <aside id="box-promise" className="cover-box-casefile" aria-label="Box o Battles archive fight, Darth Vader versus Movie Sauron">
             <img className="cover-box-casefile__art" src="/assets/box/box-keyart-v1_0.png" alt="" aria-hidden="true" />
             <div className="cover-box-casefile__mast">
-              <span>ARCHIVE FIGHT</span><strong>BOX #003</strong><span>THE RING FALLS</span>
+              <span>{BOX_FRONT_DOOR.archive.mast[0]}</span><strong>{BOX_FRONT_DOOR.archive.mast[1]}</strong><span>{BOX_FRONT_DOOR.archive.mast[2]}</span>
             </div>
             <div className="cover-box-casefile__fighters">
               <div className="cover-box-casefile__fighter cover-box-casefile__fighter--vader">
@@ -330,7 +327,9 @@ export default function App() {
                 <small>RING-BEARER · BLACK STONE</small><strong>MOVIE<br />SAURON</strong><em>THE RETURN</em>
               </div>
             </div>
-            <p className="cover-box-casefile__ruling">The body falls. The Ring remains. A fight can have more than one ending.</p>
+            <p className="cover-box-casefile__ruling">{BOX_FRONT_DOOR.archive.ruling}</p>
+            <p className="cover-box-casefile__disclosure">{BOX_FRONT_DOOR.archive.disclosure}</p>
+            <p className="cover-box-casefile__disclosure cover-box-casefile__disclosure--borrowed">{BOX_FRONT_DOOR.archive.borrowed}</p>
             <div className="cover-box-casefile__footer">
               <span>MAKE YOUR CALL. THEN SEE THE PATH THAT HOLDS.</span>
               <button type="button" className="cover-box-casefile__button" onClick={() => setShowBox(true)}>Open the fight room <ArrowUpRight size={16} /></button>

@@ -252,7 +252,7 @@ export const STUDIO_SIGNALS: StudioSignal[] = [
     state: "INTEGRATED",
     title: "BOB #003 remains an owner-held immutable card",
     summary:
-      "Box o' Battles owns the validated BOB #003 packet and Studios renders it read-only through Card Front, Comic Panel Flow, Card Back, Issue Variants, and Replay Seal. The packet predates the merged Math Spine core and is not presented as a fresh recomputation.",
+      "Box o' Battles owns the validated BOB #003 packet; it stays vendored and guarded in Studios, and the front-door archive casefile now carries its contradiction disclosure where a reader actually looks. The packet predates the merged Math Spine core and is not presented as a fresh recomputation.",
     sourceLabel: "BOB #003 public card packet",
     proofCeiling:
       "Packet validation and Studios integration are proven. Generation by the current Math Spine, statistical calibration, and independent matchup validation are not.",

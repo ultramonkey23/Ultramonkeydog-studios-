@@ -1264,6 +1264,15 @@
   color: #e9d7bb;
   font: 400 clamp(19px, 2.05vw, 27px)/1.12 Georgia, serif;
 }
+.cover-box-casefile__disclosure {
+  margin: 0 22px 12px;
+  padding: 10px 12px;
+  border-left: 3px solid #f6c46e;
+  background: rgba(0, 0, 0, 0.55);
+  color: #f3e2c2;
+  font: 400 13px/1.5 Georgia, serif;
+}
+.cover-box-casefile__disclosure--borrowed { border-left-color: rgba(246, 196, 110, 0.45); color: #d9c8a6; font-size: 12px; }
 .cover-box-casefile__footer { border-top: 1px solid rgba(255, 221, 165, 0.26); background: rgba(0, 0, 0, 0.34); }
 .cover-box-casefile__footer > span { max-width: 24ch; }
 .cover-box-casefile__button {

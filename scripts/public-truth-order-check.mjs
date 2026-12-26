@@ -189,6 +189,40 @@ for (const forbidden of [
   }
 }
 
+// Front-door gate: the archive casefile renders BOB #003, so the contradiction
+// disclosure + borrowed-fighter boundary must render with it, from the data
+// owner — a disclosure only inside the arena/signals does not pass.
+const dataSource = fs.existsSync(path.join(ROOT, "src", "data.ts"))
+  ? fs.readFileSync(path.join(ROOT, "src", "data.ts"), "utf8")
+  : "";
+const appSource = fs.existsSync(path.join(ROOT, "src", "App.tsx"))
+  ? fs.readFileSync(path.join(ROOT, "src", "App.tsx"), "utf8")
+  : "";
+for (const required of [
+  "BOX_FRONT_DOOR",
+  "has not been recomputed through it",
+  "neither calibrated, neither promoted",
+  "unofficial argument about other people's characters",
+  "no affiliation or endorsement",
+  "does not run a second evaluator",
+]) {
+  if (!dataSource.includes(required)) {
+    failures.push(`Box front-door truth owner lost required disclosure: ${required}`);
+  }
+}
+for (const required of [
+  "BOX_FRONT_DOOR.archive.disclosure",
+  "BOX_FRONT_DOOR.archive.borrowed",
+  "BOX_FRONT_DOOR.method",
+]) {
+  if (!appSource.includes(required)) {
+    failures.push(`Box front door stopped rendering disclosure owner: ${required}`);
+  }
+}
+if (signalsBlock.includes("renders it read-only through Card Front")) {
+  failures.push("stale BOB #003 card-render claim returned after card retirement");
+}
+
 if (failures.length > 0) {
   console.error(
     "Public truth order check failed:\n" +
