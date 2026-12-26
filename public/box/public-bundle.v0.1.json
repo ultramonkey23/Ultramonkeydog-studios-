@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "3ef9a0141ba0eea1663905605dc0333f9a11f705cfa1fc4bb36ae2e2a185521c",
+  "bundle_sha256": "8f45a06113f59c5dd3db11c9cd9f543b70adcfd1c8167e1f4db3241844986563",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -919,14 +919,14 @@
     "counts": {
       "awaiting_registration": 0,
       "candidate_requests_total": 39,
-      "dossier_fighters": 33,
+      "dossier_fighters": 39,
       "historical_needs_fresh_redo": 5,
       "historical_reports": 12,
       "ready_for_cody_verdict": 0,
       "recovered_candidate_requests": 32,
       "recovered_families": 9,
-      "registered_matrix_fighters": 33,
-      "tier2_candidates": 5
+      "registered_matrix_fighters": 39,
+      "tier2_candidates": 0
     },
     "historical_reports": [
       {
@@ -1038,55 +1038,55 @@
       {
         "matchup_family": "Knull vs. Fused Zamasu",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal, opposite BOB-0013 intrinsic/no-All-Black lock; separate version_id or Cody decision, assumed routes stay counterfactual",
+        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal (KNULL-KING-IN-BLACK-616-FULL), opposite registered intrinsic/no-All-Black lock; unregistered blocks KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL, FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED need opponent-neutral dossiers and a Cody version decision; assumed routes stay counterfactual sensitivity cases",
         "variants": 5
       },
       {
         "matchup_family": "Ten Commandments vs. Espada",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: individual dossiers + route-assembly machinery, not single registry entries; rule toggles are sensitivity cases",
+        "triage": "TEAM_FACTION: Ten Commandments, Espada \u2014 extract individual member dossiers, then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 5
       },
       {
         "matchup_family": "Guardians of the Galaxy vs. Conquest",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: individual dossiers + route-assembly machinery, not single registry entries; rule toggles are sensitivity cases",
+        "triage": "TEAM_FACTION: Guardians of the Galaxy Vol.3 post-credits team, Conquest (Invincible comics), Extended Vol.3 movie ensemble with Adam (hypothetical) \u2014 extract individual member dossiers, then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 4
       },
       {
         "matchup_family": "Knull vs. Jiren",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal, opposite BOB-0013 intrinsic/no-All-Black lock; separate version_id or Cody decision, assumed routes stay counterfactual",
+        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal (KNULL-KING-IN-BLACK-616-FULL), opposite registered intrinsic/no-All-Black lock; unregistered blocks KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL, JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER need opponent-neutral dossiers and a Cody version decision; assumed routes stay counterfactual sensitivity cases",
         "variants": 4
       },
       {
         "matchup_family": "Demon King Meliodas vs. Ichigo",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "SOLO_DOSSIER_EXTRACTABLE: extract opponent-neutral dossiers, quarantine sensitivity variants as cases",
+        "triage": "SOLO_EXTRACTED_REGISTERED: Ichigo Kurosaki (TYBW true powers), Demon King (Meliodas vessel) already registered at candidate grade; recovered variants remain sensitivity cases, prime/inferred variants stay unregistered until Cody verdict",
         "variants": 3
       },
       {
         "matchup_family": "Frieren's party vs. Infinity Castle",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: individual dossiers + route-assembly machinery, not single registry entries; rule toggles are sensitivity cases",
+        "triage": "TEAM_FACTION: Frieren, Fern and Stark, Muzan and Infinity Castle faction \u2014 extract individual member dossiers, then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 3
       },
       {
         "matchup_family": "Hal Jordan vs. Ben 10",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "SOLO_DOSSIER_EXTRACTABLE: extract opponent-neutral dossiers, quarantine sensitivity variants as cases",
+        "triage": "SOLO_EXTRACTED_REGISTERED: Green Lantern (Hal Jordan), Ben Tennyson (Omniverse, no Alien X) already registered at candidate grade; recovered variants remain sensitivity cases, prime/inferred variants stay unregistered until Cody verdict",
         "variants": 3
       },
       {
         "matchup_family": "Sukuna vs. U.S. military",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "CHARACTER_VS_INSTITUTION: scenario/force-structure problem, not fighter registration",
+        "triage": "CHARACTER_VS_INSTITUTION: 20-Finger Sukuna, U.S. military \u2014 Sukuna solo dossier is extractable, U.S. military is a scenario/force-structure problem, not fighter registration; access-granted variant stays counterfactual",
         "variants": 3
       },
       {
         "matchup_family": "All Might vs. Silver Fang",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "SOLO_DOSSIER_EXTRACTABLE: extract opponent-neutral dossiers, quarantine sensitivity variants as cases",
+        "triage": "SOLO_EXTRACTED_REGISTERED: registered solo versions already in matrix at candidate grade; unregistered ALLMIGHT-USJ@MHA-PRIME-ALLMIGHT-INFERRED is inferred/hypothetical with no quantitative primary feat and stays unregistered until Cody verdict; variants are sensitivity cases",
         "variants": 2
       }
     ],
@@ -1096,14 +1096,14 @@
     "awaiting_registration": 0,
     "battles": 3,
     "contracts": 22,
-    "dossier_fighters": 33,
+    "dossier_fighters": 39,
     "recovered_candidate_requests": 32,
     "replays": 13,
-    "roster": 33
+    "roster": 39
   },
-  "generated_at": "2026-12-26T22:06:11Z",
+  "generated_at": "2026-12-26T22:52:42Z",
   "owner": "box-o-battles",
-  "owner_commit": "03e6a934ae904c6dfaa5afd7c18935c293a7976f",
+  "owner_commit": "cc334113388589908a4090071eb379f604b0ace4",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
@@ -1557,6 +1557,17 @@
       "vulnerability_count": 0
     },
     {
+      "character_id": "BATTLE-BEAST-INV-STD",
+      "defense_count": 1,
+      "display_name": "Battle Beast (Thokk, native mace)",
+      "evidence_count": 12,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BATTLE-BEAST-INVINCIBLE-HEALTHY-NATIVE-MACE-2026-11",
+      "vulnerability_count": 3
+    },
+    {
       "character_id": "BATTLE-BEAST-NTH-MACE",
       "defense_count": 1,
       "display_name": "Battle Beast with Hawkman's Mace",
@@ -1590,6 +1601,17 @@
       "source_battle_ids": [],
       "version_id": "BLANKA-STREET-FIGHTER-6-CURRENT-STANDARD",
       "vulnerability_count": 0
+    },
+    {
+      "character_id": "BLUE-BEETLE-JAIME",
+      "defense_count": 2,
+      "display_name": "Blue Beetle",
+      "evidence_count": 7,
+      "mechanism_count": 4,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "JAIME-NEW-EARTH-THROUGH-BB25",
+      "vulnerability_count": 3
     },
     {
       "character_id": "VADER",
@@ -1677,6 +1699,17 @@
       "source_battle_ids": [],
       "version_id": "DC-MAINLINE-HAL-STANDARD-GREEN-RING",
       "vulnerability_count": 2
+    },
+    {
+      "character_id": "GUYVER-I",
+      "defense_count": 2,
+      "display_name": "Guyver I",
+      "evidence_count": 8,
+      "mechanism_count": 6,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SHO-MANGA-BASE-THROUGH-CH129",
+      "vulnerability_count": 4
     },
     {
       "character_id": "ICHIGO-TYBW",
@@ -1834,6 +1867,17 @@
       "vulnerability_count": 0
     },
     {
+      "character_id": "SHANKS",
+      "defense_count": 3,
+      "display_name": "Shanks",
+      "evidence_count": 9,
+      "mechanism_count": 4,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SHANKS-MANGA-ADULT-THROUGH-1079",
+      "vulnerability_count": 3
+    },
+    {
       "character_id": "BANG-MA",
       "defense_count": 1,
       "display_name": "Silver Fang (Bang)",
@@ -1897,6 +1941,17 @@
       "vulnerability_count": 1
     },
     {
+      "character_id": "THING-616-STD",
+      "defense_count": 1,
+      "display_name": "The Thing (Ben Grimm)",
+      "evidence_count": 10,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "THING-EARTH-616-ROCKY-BASE-2026-11",
+      "vulnerability_count": 3
+    },
+    {
       "character_id": "THRAGG",
       "defense_count": 1,
       "display_name": "Thragg",
@@ -1907,6 +1962,17 @@
         "BOB-0014-ETRIGAN-VS-THRAGG"
       ],
       "version_id": "THRAGG-INVINCIBLE-COMIC-PEAK-STANDARD-SOLO",
+      "vulnerability_count": 3
+    },
+    {
+      "character_id": "ULQUIORRA",
+      "defense_count": 3,
+      "display_name": "Ulquiorra Cifer",
+      "evidence_count": 7,
+      "mechanism_count": 5,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "ULQUIORRA-MANGA-SEGUNDA-ETAPA-HEALTHY",
       "vulnerability_count": 3
     }
   ],
