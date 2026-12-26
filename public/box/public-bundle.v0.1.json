@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "8ef24facba4f1b6bc49de826066f7e8643c2d7c4c5673fcde8b1e4a100a1d191",
+  "bundle_sha256": "ae79bed7e9aa94f390f06cb16f71c3dfc64c5cbe3ac3d149312949fafb47985c",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -915,84 +915,9 @@
   ],
   "corpus": {
     "authority": "CANDIDATE_CENSUS_ONLY_NO_PROMOTION",
-    "awaiting_registration": [
-      {
-        "character_id": "ETRIGAN",
-        "defense_count": 1,
-        "display_name": "Etrigan the Demon",
-        "evidence_count": 4,
-        "evidence_types": {
-          "official_summary": 2,
-          "secondary": 2
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)",
-          "no recorded vulnerability (permanent-defeat surface untested)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "ETRIGAN-POST-CRISIS-1987-STANDARD-SUMMONED",
-        "vulnerability_count": 0
-      },
-      {
-        "character_id": "KNULL",
-        "defense_count": 1,
-        "display_name": "Knull",
-        "evidence_count": 5,
-        "evidence_types": {
-          "official_summary": 5
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)",
-          "thin mechanisms: 2"
-        ],
-        "mechanism_count": 2,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "KNULL-EARTH-616-KING-IN-BLACK-INTRINSIC-NO-ALL-BLACK",
-        "vulnerability_count": 1
-      },
-      {
-        "character_id": "BATMAN-WHO-LAUGHS",
-        "defense_count": 1,
-        "display_name": "The Batman Who Laughs",
-        "evidence_count": 5,
-        "evidence_types": {
-          "official_summary": 5
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)",
-          "no recorded vulnerability (permanent-defeat surface untested)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BATMAN-WHO-LAUGHS-BASE-STANDARD-GEAR-NO-PREP",
-        "vulnerability_count": 0
-      },
-      {
-        "character_id": "THRAGG",
-        "defense_count": 1,
-        "display_name": "Thragg",
-        "evidence_count": 5,
-        "evidence_types": {
-          "official_summary": 5
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)",
-          "thin mechanisms: 2",
-          "no recorded vulnerability (permanent-defeat surface untested)"
-        ],
-        "mechanism_count": 2,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "THRAGG-INVINCIBLE-COMIC-PEAK-STANDARD-SOLO",
-        "vulnerability_count": 0
-      }
-    ],
+    "awaiting_registration": [],
     "counts": {
-      "awaiting_registration": 4,
+      "awaiting_registration": 0,
       "candidate_requests_total": 39,
       "dossier_fighters": 27,
       "historical_needs_fresh_redo": 5,
@@ -1000,7 +925,8 @@
       "ready_for_cody_verdict": 0,
       "recovered_candidate_requests": 32,
       "recovered_families": 9,
-      "registered_matrix_fighters": 23
+      "registered_matrix_fighters": 27,
+      "tier2_candidates": 5
     },
     "historical_reports": [
       {
@@ -1167,17 +1093,17 @@
     "schema_version": "arbiter.review-queue.v1"
   },
   "counts": {
-    "awaiting_registration": 4,
+    "awaiting_registration": 0,
     "battles": 3,
     "contracts": 22,
     "dossier_fighters": 27,
     "recovered_candidate_requests": 32,
     "replays": 13,
-    "roster": 23
+    "roster": 27
   },
-  "generated_at": "2026-12-26T21:45:28Z",
+  "generated_at": "2026-12-26T21:55:34Z",
   "owner": "box-o-battles",
-  "owner_commit": "ef05948f9e6e708d4055907c40b547dc1ce8529f",
+  "owner_commit": "3fa71fdd9a86afcb84f435616a73a04d9e6b706e",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
@@ -1683,6 +1609,19 @@
       "vulnerability_count": 1
     },
     {
+      "character_id": "ETRIGAN",
+      "defense_count": 1,
+      "display_name": "Etrigan the Demon",
+      "evidence_count": 8,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [
+        "BOB-0014-ETRIGAN-VS-THRAGG"
+      ],
+      "version_id": "ETRIGAN-POST-CRISIS-1987-STANDARD-SUMMONED",
+      "vulnerability_count": 3
+    },
+    {
       "character_id": "FRIEREN",
       "defense_count": 1,
       "display_name": "Frieren",
@@ -1727,6 +1666,19 @@
       "source_battle_ids": [],
       "version_id": "BLEACH-TYBW-BANKAI-669-670-V1",
       "vulnerability_count": 0
+    },
+    {
+      "character_id": "KNULL",
+      "defense_count": 1,
+      "display_name": "Knull",
+      "evidence_count": 8,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [
+        "BOB-0013-KNULL-VS-BATMAN-WHO-LAUGHS"
+      ],
+      "version_id": "KNULL-EARTH-616-KING-IN-BLACK-INTRINSIC-NO-ALL-BLACK",
+      "vulnerability_count": 3
     },
     {
       "character_id": "LUCIFERO",
@@ -1853,6 +1805,19 @@
       "vulnerability_count": 0
     },
     {
+      "character_id": "BATMAN-WHO-LAUGHS",
+      "defense_count": 1,
+      "display_name": "The Batman Who Laughs",
+      "evidence_count": 10,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [
+        "BOB-0013-KNULL-VS-BATMAN-WHO-LAUGHS"
+      ],
+      "version_id": "BATMAN-WHO-LAUGHS-BASE-STANDARD-GEAR-NO-PREP",
+      "vulnerability_count": 4
+    },
+    {
       "character_id": "NIGHT-KING",
       "defense_count": 1,
       "display_name": "The Night King",
@@ -1864,6 +1829,19 @@
       ],
       "version_id": "NIGHT-KING-HBO-S8-SOLO",
       "vulnerability_count": 1
+    },
+    {
+      "character_id": "THRAGG",
+      "defense_count": 1,
+      "display_name": "Thragg",
+      "evidence_count": 9,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [
+        "BOB-0014-ETRIGAN-VS-THRAGG"
+      ],
+      "version_id": "THRAGG-INVINCIBLE-COMIC-PEAK-STANDARD-SOLO",
+      "vulnerability_count": 3
     }
   ],
   "schema_version": "arbiter.public-bundle.v0.1"

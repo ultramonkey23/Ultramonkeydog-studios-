@@ -72,6 +72,7 @@ type Fighter = {
   defense_count: number;
   vulnerability_count: number;
   mechanisms: string[];
+  research_state?: string;
 };
 type Calibration = {
   arena_id: string;
@@ -191,6 +192,11 @@ function Picker({
           <p className="mt-2 break-all font-mono text-[9px] uppercase tracking-[0.05em] text-zinc-600">
             {chosen.version_id}
           </p>
+          {chosen.research_state && (
+            <p className="mt-1 font-mono text-[9px] font-black uppercase tracking-[0.12em] text-amber-300/80">
+              Research: {chosen.research_state.replaceAll("_", " ").toLowerCase()} — candidate-grade, not canon
+            </p>
+          )}
           <div className="mt-3 flex flex-wrap gap-3 font-mono text-[10px] text-zinc-400">
             <span>
               <b className="text-teal-300">{chosen.evidence_count}</b> evidence

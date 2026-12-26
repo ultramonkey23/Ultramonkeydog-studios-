@@ -58,12 +58,12 @@ export const BOX_FRONT_DOOR = {
   // matrix/bundle owner_commit or counts drift from these values, so a stale
   // October matrix can never silently present as the current engine again.
   pin: {
-    ownerCommit: "e8070bb31c09ba8390612cb45fa0c1950a22318a",
-    bundleOwnerCommit: "ef05948f9e6e708d4055907c40b547dc1ce8529f",
-    fighters: 23,
-    pairings: 253,
+    ownerCommit: "3fa71fdd9a86afcb84f435616a73a04d9e6b706e",
+    bundleOwnerCommit: "3fa71fdd9a86afcb84f435616a73a04d9e6b706e",
+    fighters: 27,
+    pairings: 351,
     arenas: 3,
-    resolved: 759,
+    resolved: 1053,
   },
   // Corpus census (2026-12-26, Box e8070bb + Drive Arbiter R&D Corpus):
   // the 23 below are only the registered, version-locked matrix roster.
@@ -74,13 +74,13 @@ export const BOX_FRONT_DOOR = {
   // research leads naming 60+ distinct fighters. Candidates cannot
   // self-promote; ChatGPT-history recovery may add more.
   corpus: {
-    registeredMatrixFighters: 23,
+    registeredMatrixFighters: 27,
     dossierFighters: 27,
-    awaitingRegistration: ["Knull", "The Batman Who Laughs", "Etrigan the Demon", "Thragg"],
+    awaitingRegistration: [],
     driveReports: 12,
     recoveredRequests: 32,
     candidateBattles: 5,
-    note: "23 is the registered matrix, not the whole Box. The wider corpus — 27 dossier fighters, 12 full Drive reports (BOB-0001–0012), 32 recovered candidate requests and research naming 60+ fighters from Superman and Knull to Sukuna, Ichigo and Hal Jordan — stays candidate until human review registers it. Nobody self-promotes into the arena.",
+    note: "27 is the registered matrix, not the whole Box. Knull, The Batman Who Laughs, Etrigan and Thragg registered 2026-12-26 at truthful candidate grade — issue-located evidence, primary panels still owed, picker shows research state. Wider corpus: 12 Drive reports, 32 recovered requests, Tier-2 Guyver/Blue Beetle/Ulquiorra/Shanks, 60+ named fighters. Nobody self-promotes into the arena.",
   },
   kicker: "An interactive fight room · Savage Crown leads, this is the argument pit",
   intro:
@@ -91,7 +91,7 @@ export const BOX_FRONT_DOOR = {
     mast: ["ARCHIVE FIGHT", "BOX #003", "THE RING FALLS"],
     ruling: "The body falls. The Ring remains. A fight can have more than one ending.",
     disclosure:
-      "Reviewed ruling, now corroborated: BOB #003 predates the current Math Spine, and the December engine replay agrees with it — Vader narrow in all three arenas (about 61% model estimate on neutral ground), where the October matrix had Sauron at a coin flip. Agreement is not calibration: four reviewed pairings cannot settle odds for a 23-fighter registered matrix, and neither computation is promoted as canon.",
+      "Reviewed ruling, now corroborated: BOB #003 predates the current Math Spine, and the December engine replay agrees with it — Vader narrow in all three arenas (about 61% model estimate on neutral ground), where the October matrix had Sauron at a coin flip. Agreement is not calibration: four reviewed pairings cannot settle odds for a 27-fighter registered matrix, and neither computation is promoted as canon.",
     borrowed:
       "Borrowed fighters, Cody's engine: an unofficial argument about other people's characters. Vader and Sauron belong to their respective owners; no affiliation or endorsement. What is Cody's here is the matchup method — evidence, routes, and receipts.",
   },
@@ -374,7 +374,7 @@ export const PROJECTS_DATA: Project[] = [
     tone: "Evidence-aware matchup analysis",
     description: "Choose version-locked fighters and an arena to inspect matchup candidates from the Box engine's pinned, precomputed matrix. Every result leads with the engine's win outlook — who wins and how likely, a model estimate labeled NOT CANON. Reviewed verdicts are shown separately when available.",
     tags: ["Arbiter", "Evidence-Aware", "Permanent-Defeat Routes", "Matchup Matrix", "Win Outlook", "Reviewed Verdicts"],
-    status: "Interactive Precomputed Matchup Matrix / 23 Fighters, December Engine Pin",
+    status: "Interactive Precomputed Matchup Matrix / 27 Fighters, December Engine Pin",
     accentColor: "warm-amber",
     publicVisual: {
       style: "box-o-battles",
@@ -384,7 +384,7 @@ export const PROJECTS_DATA: Project[] = [
       note: "The owner engine exported every displayed result at a pinned commit and seed — including the win outlook, a model estimate labeled NOT CANON. Studios only looks up those results; its reviewed rulings appear alongside compiled candidates, including contradictions.",
       facets: ["Who wins, how likely", "Locked fighters", "Choose an arena", "Inspect the routes"],
     },
-    expandedDetails: "The public arena reads an owner-exported matchup matrix. Its compiled candidates are not reviewed verdicts and never calibrated odds: each leads with the Math Spine's win outlook — who wins and how likely, a model estimate labeled NOT CANON, not canon truth. The four reviewed pairings in the matrix provide a limited comparison, not calibration for the full roster. This matrix was regenerated from the owner engine at its December 20 head: 23 version-locked fighters, 253 pairings, 759 arena-resolved results, and all four reviewed pairings now agree with the fresh candidates. Owner-side Arena Vault/Theatre playback, historical browsing, team assemblies, and causal-sensitivity replays exist in the Box repository but are not exported into this public matrix, so the arena remains a pinned lookup of the current engine, not the live engine itself.",
+    expandedDetails: "The public arena reads an owner-exported matchup matrix. Its compiled candidates are not reviewed verdicts and never calibrated odds: each leads with the Math Spine's win outlook — who wins and how likely, a model estimate labeled NOT CANON, not canon truth. The four reviewed pairings in the matrix provide a limited comparison, not calibration for the full roster. This matrix was regenerated from the owner engine at its December 26 head: 27 version-locked fighters, 351 pairings, 1053 arena-resolved results, and all four reviewed pairings now agree with the fresh candidates. Owner-side Arena Vault/Theatre playback, historical browsing, team assemblies, and causal-sensitivity replays exist in the Box repository but are not exported into this public matrix, so the arena remains a pinned lookup of the current engine, not the live engine itself.",
     systemsUnderTheHood: [
       "The pinned matrix contains version-locked fighters, arena choices, route evidence, and seeded engine results.",
       "The browser selects a stored result; it does not run a second evaluator.",
