@@ -5,6 +5,46 @@
 
 import { FundingNeed, ProductionRole, Project } from "./types";
 
+/**
+ * Savage Crown January closed-test funnel — the one owner of this claim set.
+ * App.tsx and scripts/build-discovery-spine.mjs both render from here so the
+ * front door, /savage-crown, /follow, home static payload and llms.txt can
+ * never drift into different asks. Interest is counted by the mailto subject;
+ * nothing here promises a spot, a demo, or a date.
+ */
+export const SAVAGE_TESTER_FUNNEL = {
+  subject: "[UMD STUDIO] Savage Crown tester interest",
+  windowLabel: "January closed test — aiming, not promising",
+  headline: "January needs real testers, not applause.",
+  ask: "Google Play makes a new personal developer account earn production: a closed test with at least 12 testers who stay opted in for 14 days straight. One person dropping out on day 11 does not count, so I am recruiting 16–20 real Android players, not exactly 12 names on a list.",
+  commitments: [
+    "An Android phone you actually play on",
+    "The Google-account email Play would send the invite to",
+    "Staying opted in for the full 14 days once it starts",
+    "Actually playing, and telling me where it confused you — onboarding is the known weakness, so confusion reports are gold",
+  ],
+  boundary:
+    "Raising a hand is interest, not a guaranteed spot, a public demo, or a release date. No mailing list: one email, counted by its subject line. Exact invite timing only exists when the January build is ready to hand to strangers.",
+  footageNote:
+    "No fake gameplay here. Captures sit in the bank until Cody accepts them and their provenance (device or emulator, build version) is labeled — unaccepted footage does not get promoted to sell the test.",
+  mailtoBody: [
+    "Hi Cody,",
+    "",
+    "I want to be counted for the Savage Crown January closed test.",
+    "What caught my eye:",
+    "Phone / Android version:",
+    "Google-account email for the Play invite (if different from this one):",
+    "Can I stay opted in for 14 straight days in January? [yes / not sure]",
+    "Games like this I actually play:",
+    "Where I found you:",
+    "",
+  ].join("\n"),
+} as const;
+
+export function savageTesterMailto(email: string): string {
+  return `mailto:${email}?subject=${encodeURIComponent(SAVAGE_TESTER_FUNNEL.subject)}&body=${encodeURIComponent(SAVAGE_TESTER_FUNNEL.mailtoBody)}`;
+}
+
 export const PROJECTS_DATA: Project[] = [
   {
     id: "what-we-fed",

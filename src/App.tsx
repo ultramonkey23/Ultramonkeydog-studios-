@@ -2,7 +2,7 @@
 import { lazy, Suspense, useState } from "react";
 import { ArrowDown, ArrowUpRight, Check, Copy } from "lucide-react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
-import { PROJECTS_DATA } from "./data";
+import { PROJECTS_DATA, SAVAGE_TESTER_FUNNEL, savageTesterMailto } from "./data";
 import { STUDIO_SIGNALS } from "./data/studioSignals";
 import type { Project } from "./types";
 import ProjectCard from "./components/ProjectCard";
@@ -49,7 +49,7 @@ const worlds = [
     type: "Creature warfare · in development",
   },
 ];
-const testerUrl = `mailto:${email}?subject=${encodeURIComponent("[UMD STUDIO] Savage Crown tester interest")}&body=${encodeURIComponent("Hi Cody,\n\nI want to hear about testing Savage Crown when there is something to test.\nWhat caught my eye:\nPhone / Android version (optional):\n")}`;
+const testerUrl = savageTesterMailto(email);
 const contactUrl = `mailto:${email}?subject=${encodeURIComponent("[UMD STUDIO] A specific idea")}&body=${encodeURIComponent("Hi Cody,\n\nI’m interested in:\nMy idea or question:\nRelevant link (optional):\nTiming (if relevant):\n")}`;
 
 function WorldRecord({
@@ -219,7 +219,7 @@ export default function App() {
             </p>
             <p className="cover-live__note">
               Latest signal · {STUDIO_SIGNALS[0].date}: {STUDIO_SIGNALS[0].title}.{" "}
-              <a href="/dispatches">Read the dispatch</a>
+              <a href="/dispatches/everything-has-its-place">Read the dispatch</a>
             </p>
             <a className="cover-action" href="/savage-crown">
               See Savage Crown <ArrowUpRight size={18} />
@@ -249,6 +249,43 @@ export default function App() {
               <span>ORIGINAL MUSIC & FILM</span>
               <strong>THE MONKEYDOG</strong>
               <small>VOIDWALKING is finished. The public music-video upload is separate.</small>
+            </a>
+          </div>
+        </section>
+        <section className="cover-live cover-current" aria-labelledby="tester-title">
+          <div className="cover-live__copy">
+            <p className="cover-kicker">{SAVAGE_TESTER_FUNNEL.windowLabel}</p>
+            <h2 id="tester-title">{SAVAGE_TESTER_FUNNEL.headline}</h2>
+            <p>{SAVAGE_TESTER_FUNNEL.ask}</p>
+            <ul>
+              {SAVAGE_TESTER_FUNNEL.commitments.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <a className="cover-action" href={testerUrl}>
+              Raise a hand for January <ArrowUpRight size={18} />
+            </a>{" "}
+            <a className="cover-text-link" href="/follow">
+              Or follow by RSS <ArrowUpRight size={18} />
+            </a>
+            <p className="cover-live__note">{SAVAGE_TESTER_FUNNEL.boundary}</p>
+            <p className="cover-live__note">{SAVAGE_TESTER_FUNNEL.footageNote}</p>
+          </div>
+          <div className="cover-current__routes" aria-label="What testing Savage Crown asks of you">
+            <a className="cover-current__route" href="/savage-crown">
+              <span>01 / THE GAME</span>
+              <strong>SAVAGE CROWN</strong>
+              <small>A soul, a grafted body, one graft carried through death. Combat and buildcraft first; onboarding is what your confusion reports fix.</small>
+            </a>
+            <a className="cover-current__route" href="/dispatches/everything-has-its-place">
+              <span>02 / THE RECORD</span>
+              <strong>LATEST DISPATCH</strong>
+              <small>What actually landed by Dec 26, what is still jank, and what footage is still owed.</small>
+            </a>
+            <a className="cover-current__route" href="/play">
+              <span>03 / PROOF YOU CAN TOUCH</span>
+              <strong>PLAY WHAT IS LIVE</strong>
+              <small>Browser-playable portfolio proof while Savage Crown has no public demo.</small>
             </a>
           </div>
         </section>
@@ -355,6 +392,21 @@ export default function App() {
               {...w}
             />
           ))}
+          <div className="cover-section-head">
+            <p className="cover-kicker">Supporting proof, not the front door</p>
+            <p>
+              Savage Crown leads. These are real, documented, and deliberately
+              not dressed up as the main event:{" "}
+              <a href="/borrowed-weight">BORROWED WEIGHT</a> (kaiju gauntlet,
+              capture still required) · <a href="/fretfang">FRETFANG</a>{" "}
+              (seven songs, seven boss fights, visuals unapproved) ·{" "}
+              <a href="/bone-league">Bone League</a> (earlier playable
+              project) · <a href="/muttpit">MUTTPIT</a> (archived playable
+              proof, factual record only) ·{" "}
+              <a href="/feral-formation">Feral Formation</a> (playable
+              portfolio proof).
+            </p>
+          </div>
         </section>
         <section id="studio-sound" className="cover-workbench" aria-labelledby="bench-title">
           <div className="cover-section-head">

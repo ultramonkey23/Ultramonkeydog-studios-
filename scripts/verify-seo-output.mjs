@@ -132,6 +132,13 @@ const manifest = JSON.parse(read("manifest.webmanifest"));
 check("manifest: name + icons", Boolean(manifest.name) && manifest.icons?.length >= 1, manifest.name);
 check("manifest: served from dist", fs.existsSync(path.join(DIST, "manifest.webmanifest")));
 check("feed.xml: rss present", read("feed.xml").includes("<rss"));
+const feed = read("feed.xml");
+check("feed.xml: latest dispatch present", feed.includes("/dispatches/everything-has-its-place"));
+check("sitemap: newest dispatches present", sitemap.includes("/dispatches/everything-has-its-place") && sitemap.includes("/dispatches/still-at-home-still-moving"));
+for (const [route, file] of [["home", "index.html"], ["/savage-crown", "savage-crown/index.html"], ["/follow", "follow/index.html"]]) {
+  const html = read(file);
+  check(`${route}: January tester funnel (14 days + subject)`, html.includes("14") && html.includes("%5BUMD%20STUDIO%5D%20Savage%20Crown%20tester%20interest"));
+}
 
 // --- report --------------------------------------------------------------
 const failed = results.filter((result) => !result.ok);

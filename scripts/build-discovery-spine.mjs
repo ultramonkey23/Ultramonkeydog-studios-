@@ -28,6 +28,9 @@ const DIST = path.join(ROOT, "dist");
 const ORIGIN = "https://ultramonkeydog-studios.vercel.app";
 const OG_IMAGE = `${ORIGIN}/assets/studio-share-v3.png`;
 const CONTACT = "haringcody@gmail.com";
+let TESTER_FUNNEL = null; // set from src/data.ts in main(); single claim owner
+const testerMailto = () => `mailto:${CONTACT}?subject=${encodeURIComponent(TESTER_FUNNEL.subject)}&body=${encodeURIComponent(TESTER_FUNNEL.mailtoBody)}`;
+const testerBlock = () => `<h2>${esc(TESTER_FUNNEL.headline)}</h2><p>${esc(TESTER_FUNNEL.ask)}</p><ul>${TESTER_FUNNEL.commitments.map((item) => `<li>${esc(item)}</li>`).join("")}</ul><p><a class="cta" href="${esc(testerMailto())}">Raise a hand for January ↗</a><a class="cta cta--ghost" href="/follow">Follow by RSS</a></p><p class="contact-boundary">${esc(TESTER_FUNNEL.boundary)}</p><p class="limit">${esc(TESTER_FUNNEL.footageNote)}</p>`;
 const ITCH = "https://monkeydog23.itch.io/";
 const GITHUB_PROFILE = "https://github.com/ultramonkey23";
 const SITE_VERIFICATION =
@@ -338,6 +341,7 @@ function privateEngineDispatch() {
 }
 
 const DISPATCHES = [
+  ["everything-has-its-place", "Everything Has Its Place", "2026-12-26", "Savage Crown at v0.2.298: placement with logic, 48 living weapons, January tester ask, and footage still owed before any pretty claim."],
   ["still-at-home-still-moving", "Still at Home, Still Moving", "2026-12-22", "The site was quoting Dec 17 while Savage Crown kept moving. Here is what actually landed Dec 21-22, and what still needs real footage."],
   ["the-reflection-catches-up", "The Reflection Catches Up", "2026-12-18", "Studios is a mirror, not the workshop. The work moved since November 23; here is what the reflection shows now."],
   ["victory-should-open-the-market", "Victory Should Open the Market", "2026-10-30", "Why battle consequences should become the next decision instead of another results-screen gate."],
@@ -354,6 +358,23 @@ const DISPATCHES = [
   ["the-pit-keeps-receipts", "A Fight Should Keep Its Receipts", "2026-10-08", "The studio’s smaller browser-game sample and its inspectable outcomes."],
 ];
 
+
+function dec26Dispatch() {
+  return page({
+    slug: "dispatches/everything-has-its-place",
+    title: "Everything Has Its Place — Ultramonkeydog Studios",
+    description: "Savage Crown reached v0.2.298 on Dec 26: map placement with logic and scale, potential and mastery, 48 living weapons, the January closed-test ask, and footage still owed.",
+    accent: "#ff5d5d",
+    crumbHref: "/dispatches",
+    crumbLabel: "Dispatches",
+    body: `<article>
+<header><p class="tier">STUDIO DISPATCH / DECEMBER 26, 2026</p><h1>Everything has its place,<br>and an offer is what it shows.</h1><p class="lede">My own playtests said it plain: too many objects on the map were the wrong scale, or scattered like nobody meant them. So the work turned to maturity of what already exists.</p></header>
+<section><p>By Dec 26 Savage Crown was at v0.2.298. Placement got logic and organization — everything on the land with its own size and its own reason to stand there. The same stretch: potential and mastery governing what a body can hold, 48 living weapons (grafts are living weapons that announce their verb and source creature, not body parts), a world that knows you, gifts still there tomorrow, a body that keeps its own time. Still a hungry soul in a grafted body. Die, and one graft crosses into a new parallel reality — not the whole body, nobody's kid. Coming along great, by my verdict, and still needing refinement. Both things, same as ever.</p><p><a class="cta cta--ghost" href="/savage-crown">Read the Savage Crown record</a></p></section>
+<section>${testerBlock()}</section>
+<section><p class="limit">Honest limits: exact-current device footage and my visual acceptance remain open. Captures exist in the bank; unaccepted or unlabeled footage does not get promoted to sell a test. Combat feels excellent and the jank is real. Onboarding is still the weakness — which is exactly what real testers are for.</p></section>
+</article>`,
+  });
+}
 
 function reflectionDispatch() {
   return page({
@@ -538,9 +559,7 @@ function followPage() {
       <p class="tier">KEEP UP WITH THE STUDIO</p>
       <h1>Savage Crown.<br>Then whatever comes next.</h1>
       <p class="lede">Still at home making cool shit — right now that's Savage Crown, my weird soul-and-grafts monster game. Guitar and songs below it. Follow along here; no account needed on this website.</p>
-      <h2>Want to test Savage Crown someday?</h2>
-      <p>There is no public demo yet and no guaranteed tester spot. If you want me to know you're interested when there is something to test, say so in one email — that subject line is how I count real interest.</p>
-      <p><a class="cta" href="mailto:${CONTACT}?subject=%5BUMD%20STUDIO%5D%20Savage%20Crown%20tester%20interest">Savage Crown tester interest ↗</a></p>
+      ${testerBlock()}
       <h2>Follow where you already are</h2>
       <div class="follow-channels">
         <a href="https://www.youtube.com/channel/UC83dR856mxiUy1JUDPqsU3w" target="_blank" rel="noopener noreferrer"><strong>YouTube</strong><span>Music videos and studio video releases ↗</span></a>
@@ -685,9 +704,8 @@ function projectPage(project, siblings) {
   } else if (doorway) {
     const inquiry = `mailto:${CONTACT}?subject=${encodeURIComponent(`[UMD PROJECT] ${project.title}`)}&body=${encodeURIComponent(`Hi Cody,\n\nI'm interested in ${project.title}.\nMy question or idea:\nRelevant link (optional):\nTiming (if relevant):\n`)}`;
     if (project.id === "savage-crown") {
-      const tester = `mailto:${CONTACT}?subject=${encodeURIComponent("[UMD STUDIO] Savage Crown tester interest")}&body=${encodeURIComponent("Hi Cody,\n\nI want to hear about testing Savage Crown when there is something to test.\nWhat caught my eye:\nPhone / Android version (optional):\n")}`;
       parts.push(`<p>Savage Crown is still being made at home. There is no public demo yet, and this page will not pretend otherwise — what exists and what does not is listed below. Real footage comes before any pretty claims.</p>`);
-      parts.push(`<p><a class="cta" href="${esc(tester)}">Savage Crown tester interest</a><a class="cta cta--ghost" href="/follow">Follow by RSS</a></p><p class="contact-boundary">Tester interest is interest, not a guaranteed spot, a release date, or a mailing list. It opens your email app with the subject above so I can count real interest. Following uses the existing YouTube, TikTok and RSS links.</p>`);
+      parts.push(testerBlock());
     } else {
       parts.push(`<p>This project is in development. There is no public playable release offered on this page. The current work and its limitations are listed below. Follow the studio for later footage and release news.</p>`);
       parts.push(`<p><a class="cta" href="/follow">Follow studio updates</a><a class="cta cta--ghost" href="${esc(inquiry)}">Ask about ${esc(project.title)}</a></p><p class="contact-boundary">Following uses the existing YouTube, TikTok and RSS links; there is no project-specific notification signup. Inquiries open your email app.</p>`);
@@ -951,30 +969,16 @@ function sitemap(projects) {
   const dispatchDate = Object.fromEntries(
     DISPATCHES.map(([slug, , date]) => [slug, date]),
   );
-  const dispatchPriority = {
-    "the-reflection-catches-up": "0.9",
-    "victory-should-open-the-market": "0.9",
-    "a-monster-should-not-borrow-a-human-skeleton": "0.9",
-    "before-the-first-frame-there-was-a-song": "0.9",
-    "the-first-second-has-teeth": "0.9",
-    "silhouette-before-surface-editor-copy": "0.8",
-    "keep-the-strange-in-your-feed": "0.9",
-    "silhouette-before-surface": "0.9",
-    "pick-your-strange": "0.9",
-    "a-level-up-should-change-the-question": "0.9",
-    "a-monster-should-survive-as-a-shadow": "0.9",
-    "the-machine-stays-private": "0.9",
-    "the-pit-keeps-receipts": "0.8",
-  };
+  // Every archived dispatch is in the sitemap by construction.
   const entries = [
     { loc: `${ORIGIN}/`, priority: "1.0", changefreq: "weekly", lastmod: today },
     { loc: `${ORIGIN}/play`, priority: "0.9", changefreq: "weekly", lastmod: today },
     { loc: `${ORIGIN}/press`, priority: "0.7", changefreq: "monthly", lastmod: today },
     { loc: `${ORIGIN}/follow`, priority: "0.8", changefreq: "monthly", lastmod: today },
     { loc: `${ORIGIN}/dispatches`, priority: "0.8", changefreq: "weekly", lastmod: today },
-    ...Object.entries(dispatchPriority).map(([slug, priority]) => ({
+    ...DISPATCHES.map(([slug]) => ({
       loc: `${ORIGIN}/dispatches/${slug}`,
-      priority,
+      priority: "0.9",
       changefreq: "monthly",
       lastmod: dispatchDate[slug] ?? today,
     })),
@@ -1088,7 +1092,7 @@ function homeStaticBody(projects) {
     <h2>The main game right now &middot; In development</h2>
     <h3>SAVAGE CROWN. Die. Keep one graft.</h3>
     <p>You&rsquo;re a soul building a body out of grafts and whatever you absorb. When you die, the soul wakes in a new parallel reality carrying one graft from the life right before — not the whole body. Just enough to remember.</p>
-    <p><a href="/savage-crown">See Savage Crown</a> &middot; <a href="mailto:${CONTACT}?subject=%5BUMD%20STUDIO%5D%20Savage%20Crown%20tester%20interest">Savage Crown tester interest</a> (interest, not a guaranteed spot) &middot; <a href="/follow">Follow by RSS</a></p>
+    <p>${esc(TESTER_FUNNEL.ask)}</p><p><a href="/savage-crown">See Savage Crown</a> &middot; <a href="${esc(testerMailto())}">Raise a hand for the January closed test</a> (interest, not a guaranteed spot; 14 days opted in) &middot; <a href="/dispatches/everything-has-its-place">Latest dispatch, Dec 26</a> &middot; <a href="/follow">Follow by RSS</a></p>
     <ul>
       <li><a href="/what-we-fed">WHAT WE FED</a> — Bond with a creature. Or eat it. Live with the choice.</li>
       <li><a href="/ghengis-mon">GHENGIS MON</a> — Still here, still strange: warbands, devouring, armies that riot. Just not the front door right now.</li>
@@ -1183,7 +1187,7 @@ function llmsTxt(projects) {
 
 > Still at home making cool shit. Right now that's Savage Crown, a weird soul-and-grafts monster game: a soul builds a body from grafts and absorption, dies, and wakes in a new parallel reality carrying one graft from the life right before. Guitar, songs and the other worlds below it. Honest project records say what is proven and what is not.
 
-Savage Crown is the main game right now (2026-12-22); other projects are supporting proof, context, or archive unless Cody reopens them. Playable browser proof runs free at ${ORIGIN}/play. Each project page separates current evidence from unfinished work. Tester interest: mailto ${CONTACT} with subject "[UMD STUDIO] Savage Crown tester interest" — interest, not guaranteed access.
+Savage Crown is the main game right now (2026-12-22); other projects are supporting proof, context, or archive unless Cody reopens them. Playable browser proof runs free at ${ORIGIN}/play. Each project page separates current evidence from unfinished work. January closed test: aiming for a Google Play closed test needing at least 12 testers opted in for 14 straight days, recruiting 16-20 Android players. Tester interest: mailto ${CONTACT} with subject "[UMD STUDIO] Savage Crown tester interest" — interest, not guaranteed access, demo, or date. Latest dispatch: ${ORIGIN}/dispatches/everything-has-its-place (2026-12-26).
 
 Key facts:
 
@@ -1319,8 +1323,11 @@ async function main() {
     process.exit(1);
   }
 
-  const { PROJECTS_DATA } = await loadProjectData();
+  const { PROJECTS_DATA, SAVAGE_TESTER_FUNNEL } = await loadProjectData();
+  TESTER_FUNNEL = SAVAGE_TESTER_FUNNEL;
   const written = [];
+  writePage("dispatches/everything-has-its-place", dec26Dispatch());
+  written.push("/dispatches/everything-has-its-place");
   writePage("dispatches/still-at-home-still-moving", dec22Dispatch());
   written.push("/dispatches/still-at-home-still-moving");
   writePage("dispatches/the-reflection-catches-up", reflectionDispatch());
