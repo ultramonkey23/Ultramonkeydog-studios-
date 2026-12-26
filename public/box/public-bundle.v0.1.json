@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "ae79bed7e9aa94f390f06cb16f71c3dfc64c5cbe3ac3d149312949fafb47985c",
+  "bundle_sha256": "3ef9a0141ba0eea1663905605dc0333f9a11f705cfa1fc4bb36ae2e2a185521c",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -919,13 +919,13 @@
     "counts": {
       "awaiting_registration": 0,
       "candidate_requests_total": 39,
-      "dossier_fighters": 27,
+      "dossier_fighters": 33,
       "historical_needs_fresh_redo": 5,
       "historical_reports": 12,
       "ready_for_cody_verdict": 0,
       "recovered_candidate_requests": 32,
       "recovered_families": 9,
-      "registered_matrix_fighters": 27,
+      "registered_matrix_fighters": 33,
       "tier2_candidates": 5
     },
     "historical_reports": [
@@ -1096,14 +1096,14 @@
     "awaiting_registration": 0,
     "battles": 3,
     "contracts": 22,
-    "dossier_fighters": 27,
+    "dossier_fighters": 33,
     "recovered_candidate_requests": 32,
     "replays": 13,
-    "roster": 27
+    "roster": 33
   },
-  "generated_at": "2026-12-26T21:55:34Z",
+  "generated_at": "2026-12-26T22:06:11Z",
   "owner": "box-o-battles",
-  "owner_commit": "3fa71fdd9a86afcb84f435616a73a04d9e6b706e",
+  "owner_commit": "03e6a934ae904c6dfaa5afd7c18935c293a7976f",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
@@ -1535,6 +1535,17 @@
       "vulnerability_count": 2
     },
     {
+      "character_id": "ALLMIGHT-USJ",
+      "defense_count": 1,
+      "display_name": "All Might (USJ era)",
+      "evidence_count": 4,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "MHA-USJ-ALLMIGHT-INJURED-OFA",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "ASTA",
       "defense_count": 2,
       "display_name": "Asta (manga finale)",
@@ -1559,6 +1570,17 @@
       "vulnerability_count": 0
     },
     {
+      "character_id": "BEN-TENNYSON-OV",
+      "defense_count": 1,
+      "display_name": "Ben Tennyson (Omniverse, no Alien X)",
+      "evidence_count": 5,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BEN10-OMNIVERSE-16-END-SERIES-NO-ALIEN-X",
+      "vulnerability_count": 3
+    },
+    {
       "character_id": "BLANKA-SF6",
       "defense_count": 1,
       "display_name": "Blanka",
@@ -1581,6 +1603,17 @@
       ],
       "version_id": "DARTH-VADER-LIVE-ACTION-CANON-STANDARD",
       "vulnerability_count": 1
+    },
+    {
+      "character_id": "DEMON-KING-MELIODAS-POSSESSED",
+      "defense_count": 1,
+      "display_name": "Demon King (Meliodas vessel)",
+      "evidence_count": 5,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "NNT-MANGA-CH300-305-DK-POSSESSED-MELIODAS",
+      "vulnerability_count": 3
     },
     {
       "character_id": "ENDEAVOR",
@@ -1633,6 +1666,28 @@
       ],
       "version_id": "FRIEREN-MANGA-V14-STANDARD",
       "vulnerability_count": 0
+    },
+    {
+      "character_id": "HAL-JORDAN-GL",
+      "defense_count": 1,
+      "display_name": "Green Lantern (Hal Jordan)",
+      "evidence_count": 4,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "DC-MAINLINE-HAL-STANDARD-GREEN-RING",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "ICHIGO-TYBW",
+      "defense_count": 1,
+      "display_name": "Ichigo Kurosaki (TYBW)",
+      "evidence_count": 5,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-CH676-684-TRUE-ZANGETSU",
+      "vulnerability_count": 3
     },
     {
       "character_id": "JACK-HANMA",
@@ -1777,6 +1832,17 @@
       "source_battle_ids": [],
       "version_id": "SCORPION-KUAI-LIANG-MK1-KHAOS-REIGNS-STANDARD",
       "vulnerability_count": 0
+    },
+    {
+      "character_id": "BANG-MA",
+      "defense_count": 1,
+      "display_name": "Silver Fang (Bang)",
+      "evidence_count": 3,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "OPM-MANGA-MONSTER-ASSOCIATION-BANG",
+      "vulnerability_count": 2
     },
     {
       "character_id": "SMAUG",
