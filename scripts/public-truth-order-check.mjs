@@ -229,6 +229,7 @@ try {
   const matrix = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/matchup-matrix.v0.2.json"), "utf8"));
   const bundle = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/public-bundle.v0.1.json"), "utf8"));
   if (!bundle.corpus || bundle.corpus.counts?.awaiting_registration !== 4 || bundle.corpus.awaiting_registration?.length !== 4) failures.push("Box bundle corpus block missing/stale: awaiting fighters must ship from review-queue owner");
+  if (!bundle.comic_card_lineage?.current_request?.available) failures.push("Box bundle comic_card_lineage dropped by regeneration");
   if (bundle.corpus?.counts?.recovered_candidate_requests !== 32) failures.push("Box bundle recovered corpus count drifted from review-queue owner");
   if (!pinMatch) failures.push("BOX_FRONT_DOOR.pin.ownerCommit missing from data owner");
   else {

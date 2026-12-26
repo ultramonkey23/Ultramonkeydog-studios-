@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "fd2ced7c29b6e128d9807cf6886e0bdfc39aeabec800d334dbc725bcb51e044f",
+  "bundle_sha256": "8ef24facba4f1b6bc49de826066f7e8643c2d7c4c5673fcde8b1e4a100a1d191",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -872,6 +872,23 @@
       ]
     }
   },
+  "comic_card_lineage": {
+    "card": {
+      "input_fingerprint": "2539b24aeba078a584b2169494fe586966aa5d518ec0994957d64822b2c1c5e5",
+      "math_spine_version": "arbiter.math.v0.1",
+      "status": "R&D_PROPOSAL_NOT_PRODUCT_IMPLEMENTATION"
+    },
+    "current_request": {
+      "available": true,
+      "calibration": "UNCALIBRATED",
+      "margin": "narrow",
+      "math_spine_version": "arbiter.math.v0.2",
+      "request_id": "BOB-0003-DARTH-VADER-MOVIE-SAURON",
+      "status": "RUNNABLE_INPUT_PRESENT",
+      "winner": "Darth Vader"
+    },
+    "relationship": "Original BOB #003 card (Math Spine v0.1) beside the current-engine revisit: December matrix corroborates Vader narrow in all arenas. Corroboration is not calibration; winner remains unsettled."
+  },
   "contracts": [
     "arbiter-character-dossier-v0.1-candidate",
     "arbiter-character-dossier-v0.2-candidate",
@@ -1158,15 +1175,15 @@
     "replays": 13,
     "roster": 23
   },
-  "generated_at": "2026-12-26T21:44:55Z",
+  "generated_at": "2026-12-26T21:45:28Z",
   "owner": "box-o-battles",
-  "owner_commit": "df70ae0a939c2f0ef453ae10170f7062ccb755d5",
+  "owner_commit": "ef05948f9e6e708d4055907c40b547dc1ce8529f",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
     "Route share is not win probability.",
     "Where a replay disagrees with a recorded verdict, show the disagreement rather than the stronger result.",
-    "The comic card predates the current Math Spine and cannot be regenerated: no BOB-0003 request input exists.",
+    "The comic card predates the current Math Spine; the BOB-0003 request input exists and is runnable, and lineage ships in comic_card_lineage.",
     "The corpus block is candidate census only: awaiting/recovered fighters are not arena-registered and nobody self-promotes."
   ],
   "replays": {
