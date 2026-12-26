@@ -59,6 +59,7 @@ export const BOX_FRONT_DOOR = {
   // October matrix can never silently present as the current engine again.
   pin: {
     ownerCommit: "e8070bb31c09ba8390612cb45fa0c1950a22318a",
+    bundleOwnerCommit: "df70ae0a939c2f0ef453ae10170f7062ccb755d5",
     fighters: 23,
     pairings: 253,
     arenas: 3,

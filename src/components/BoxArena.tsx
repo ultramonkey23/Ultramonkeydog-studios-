@@ -115,7 +115,22 @@ type ComicCardLineage = {
   };
   relationship: string;
 };
-type PublicBundle = { comic_card_lineage?: ComicCardLineage };
+type CorpusAwaiting = {
+  character_id: string; display_name: string; version_id: string;
+  evidence_count: number; mechanism_count: number; gaps: string[]; queue_state: string;
+};
+type CorpusFamily = { matchup_family: string; variants: number; queue_state: string };
+type PublicBundle = {
+  comic_card_lineage?: ComicCardLineage;
+  corpus?: {
+    authority: string; law: string;
+    counts: { dossier_fighters: number; registered_matrix_fighters: number;
+      awaiting_registration: number; recovered_candidate_requests: number;
+      recovered_families: number; historical_needs_fresh_redo: number };
+    awaiting_registration: CorpusAwaiting[];
+    recovered_families: CorpusFamily[];
+  };
+};
 
 const MARGIN_TONE: Record<string, string> = {
   decisive: "text-red-300",
@@ -414,6 +429,7 @@ export default function BoxArena() {
   const reviewed = matrix?.reviewed?.[pairKey(a, b)] ?? null;
   const calibration = matrix?.calibration ?? null;
   const comicCardLineage = publicBundle?.comic_card_lineage ?? null;
+  const corpus = publicBundle?.corpus ?? null;
 
   /**
    * The matrix already calibrated fresh winners against reviewed winners using the
@@ -733,6 +749,33 @@ export default function BoxArena() {
         </div>
       ) : (
         <p className="mt-5 text-sm text-zinc-500">No resolved matchup for that pairing.</p>
+      )}
+
+      {corpus && (
+        <section className="mt-6 rounded-xl border border-amber-400/20 bg-black/30 p-4">
+          <h4 className="font-mono text-[9px] font-black uppercase tracking-[0.14em] text-amber-300">
+            The wider Box — {corpus.counts.dossier_fighters} dossier fighters, {corpus.counts.awaiting_registration} awaiting registration
+          </h4>
+          <p className="mt-2 text-sm leading-6 text-zinc-400">{corpus.law}</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            {corpus.awaiting_registration.map((f) => (
+              <article key={f.character_id} className="rounded-lg border border-white/10 p-3">
+                <p className="font-bold text-white">{f.display_name}</p>
+                <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.1em] text-amber-300">{f.queue_state.replaceAll("_", " ")}</p>
+                <p className="mt-1 text-xs leading-5 text-zinc-400">
+                  {f.evidence_count} evidence rows · {f.mechanism_count} mechanisms. Gaps: {f.gaps.join("; ") || "none recorded"}.
+                </p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-3 text-xs leading-5 text-zinc-500">
+            Recovered candidate corpus: {corpus.counts.recovered_candidate_requests} requests across{" "}
+            {corpus.counts.recovered_families} families —{" "}
+            {corpus.recovered_families.map((f) => `${f.matchup_family} (${f.variants})`).join(" · ")}.
+            Variants are sensitivity cases, not fighters. {corpus.counts.historical_needs_fresh_redo} historical
+            reports still need a fresh redo.
+          </p>
+        </section>
       )}
 
       <footer className="mt-6 border-t border-white/10 pt-4 font-mono text-[9px] leading-5 uppercase tracking-[0.08em] text-zinc-600">

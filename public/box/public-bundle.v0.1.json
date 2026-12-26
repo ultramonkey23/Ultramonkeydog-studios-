@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "d05d09ed884d1b68c108d620f973a7974b332b5d8fb6c8d79af6e3dde55442b9",
+  "bundle_sha256": "fd2ced7c29b6e128d9807cf6886e0bdfc39aeabec800d334dbc725bcb51e044f",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -896,21 +896,278 @@
     "arbiter-route-assembly-v0.1-candidate",
     "arbiter-route-assembly-v0.2-candidate"
   ],
+  "corpus": {
+    "authority": "CANDIDATE_CENSUS_ONLY_NO_PROMOTION",
+    "awaiting_registration": [
+      {
+        "character_id": "ETRIGAN",
+        "defense_count": 1,
+        "display_name": "Etrigan the Demon",
+        "evidence_count": 4,
+        "evidence_types": {
+          "official_summary": 2,
+          "secondary": 2
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "no recorded vulnerability (permanent-defeat surface untested)"
+        ],
+        "mechanism_count": 3,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "ETRIGAN-POST-CRISIS-1987-STANDARD-SUMMONED",
+        "vulnerability_count": 0
+      },
+      {
+        "character_id": "KNULL",
+        "defense_count": 1,
+        "display_name": "Knull",
+        "evidence_count": 5,
+        "evidence_types": {
+          "official_summary": 5
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "thin mechanisms: 2"
+        ],
+        "mechanism_count": 2,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "KNULL-EARTH-616-KING-IN-BLACK-INTRINSIC-NO-ALL-BLACK",
+        "vulnerability_count": 1
+      },
+      {
+        "character_id": "BATMAN-WHO-LAUGHS",
+        "defense_count": 1,
+        "display_name": "The Batman Who Laughs",
+        "evidence_count": 5,
+        "evidence_types": {
+          "official_summary": 5
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "no recorded vulnerability (permanent-defeat surface untested)"
+        ],
+        "mechanism_count": 3,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "BATMAN-WHO-LAUGHS-BASE-STANDARD-GEAR-NO-PREP",
+        "vulnerability_count": 0
+      },
+      {
+        "character_id": "THRAGG",
+        "defense_count": 1,
+        "display_name": "Thragg",
+        "evidence_count": 5,
+        "evidence_types": {
+          "official_summary": 5
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "thin mechanisms: 2",
+          "no recorded vulnerability (permanent-defeat surface untested)"
+        ],
+        "mechanism_count": 2,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "THRAGG-INVINCIBLE-COMIC-PEAK-STANDARD-SOLO",
+        "vulnerability_count": 0
+      }
+    ],
+    "counts": {
+      "awaiting_registration": 4,
+      "candidate_requests_total": 39,
+      "dossier_fighters": 27,
+      "historical_needs_fresh_redo": 5,
+      "historical_reports": 12,
+      "ready_for_cody_verdict": 0,
+      "recovered_candidate_requests": 32,
+      "recovered_families": 9,
+      "registered_matrix_fighters": 23
+    },
+    "historical_reports": [
+      {
+        "current_run_ids": [
+          "REQUEST-bob-0001-frieren-endeavor",
+          "DOSSIER-BOB-0001"
+        ],
+        "id": "BOB-0001",
+        "queue_state": "HISTORICAL_REPORT",
+        "status": "RUNNABLE",
+        "title": "Frieren vs Endeavor"
+      },
+      {
+        "current_run_ids": [
+          "REQUEST-bob-0002-monsterverse-kong-smaug",
+          "DOSSIER-BOB-0002"
+        ],
+        "id": "BOB-0002",
+        "queue_state": "HISTORICAL_REPORT",
+        "status": "RUNNABLE",
+        "title": "MonsterVerse Kong vs Smaug"
+      },
+      {
+        "current_run_ids": [
+          "REQUEST-bob-0003-vader-vs-sauron",
+          "DOSSIER-BOB-0003"
+        ],
+        "id": "BOB-0003",
+        "queue_state": "HISTORICAL_REPORT",
+        "status": "RUNNABLE",
+        "title": "Darth Vader vs Movie Sauron"
+      },
+      {
+        "current_run_ids": [
+          "DOSSIER-BOB-0004"
+        ],
+        "id": "BOB-0004",
+        "queue_state": "HISTORICAL_REPORT",
+        "status": "RUNNABLE",
+        "title": "Aang vs Muzan"
+      },
+      {
+        "current_run_ids": [],
+        "id": "BOB-0005",
+        "queue_state": "NEEDS_FRESH_REDO",
+        "status": "NEEDS_FRESH_REDO",
+        "title": "Prime All Might vs Bleach Captain Gauntlet"
+      },
+      {
+        "current_run_ids": [],
+        "id": "BOB-0006",
+        "queue_state": "NEEDS_FRESH_REDO",
+        "status": "NEEDS_FRESH_REDO",
+        "title": "Grimmjow + Ulquiorra vs Bang"
+      },
+      {
+        "current_run_ids": [
+          "DOSSIER-BOB-0007"
+        ],
+        "id": "BOB-0007",
+        "queue_state": "HISTORICAL_REPORT",
+        "status": "RUNNABLE",
+        "title": "Reze vs Akaza"
+      },
+      {
+        "current_run_ids": [
+          "REQUEST-bob-0008-mumm-ra-vs-night-king",
+          "DOSSIER-BOB-0008"
+        ],
+        "id": "BOB-0008",
+        "queue_state": "HISTORICAL_REPORT",
+        "status": "RUNNABLE",
+        "title": "Mumm-Ra vs Night King"
+      },
+      {
+        "current_run_ids": [
+          "REQUEST-bob-0009-escanor-vs-battle-beast-nth-mace",
+          "DOSSIER-BOB-0009"
+        ],
+        "id": "BOB-0009",
+        "queue_state": "HISTORICAL_REPORT",
+        "status": "RUNNABLE",
+        "title": "Escanor vs Battle Beast with Hawkman\u2019s Mace"
+      },
+      {
+        "current_run_ids": [],
+        "id": "BOB-0010",
+        "queue_state": "NEEDS_FRESH_REDO",
+        "status": "NEEDS_FRESH_REDO",
+        "title": "Superman vs Apocalypse"
+      },
+      {
+        "current_run_ids": [],
+        "id": "BOB-0011",
+        "queue_state": "NEEDS_FRESH_REDO",
+        "status": "NEEDS_FRESH_REDO",
+        "title": "Death vs Byakuya Kuchiki"
+      },
+      {
+        "current_run_ids": [],
+        "id": "BOB-0012",
+        "queue_state": "NEEDS_FRESH_REDO",
+        "status": "NEEDS_FRESH_REDO",
+        "title": "Hyperion vs Full-Power Seven Deadly Sins"
+      }
+    ],
+    "law": "Candidates cannot self-promote. Registration is a deliberate human-reviewed feat commit; this queue prepares Cody's verdict and promotes nothing.",
+    "recovered_families": [
+      {
+        "matchup_family": "Knull vs. Fused Zamasu",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal, opposite BOB-0013 intrinsic/no-All-Black lock; separate version_id or Cody decision, assumed routes stay counterfactual",
+        "variants": 5
+      },
+      {
+        "matchup_family": "Ten Commandments vs. Espada",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "TEAM_FACTION: individual dossiers + route-assembly machinery, not single registry entries; rule toggles are sensitivity cases",
+        "variants": 5
+      },
+      {
+        "matchup_family": "Guardians of the Galaxy vs. Conquest",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "TEAM_FACTION: individual dossiers + route-assembly machinery, not single registry entries; rule toggles are sensitivity cases",
+        "variants": 4
+      },
+      {
+        "matchup_family": "Knull vs. Jiren",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal, opposite BOB-0013 intrinsic/no-All-Black lock; separate version_id or Cody decision, assumed routes stay counterfactual",
+        "variants": 4
+      },
+      {
+        "matchup_family": "Demon King Meliodas vs. Ichigo",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "SOLO_DOSSIER_EXTRACTABLE: extract opponent-neutral dossiers, quarantine sensitivity variants as cases",
+        "variants": 3
+      },
+      {
+        "matchup_family": "Frieren's party vs. Infinity Castle",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "TEAM_FACTION: individual dossiers + route-assembly machinery, not single registry entries; rule toggles are sensitivity cases",
+        "variants": 3
+      },
+      {
+        "matchup_family": "Hal Jordan vs. Ben 10",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "SOLO_DOSSIER_EXTRACTABLE: extract opponent-neutral dossiers, quarantine sensitivity variants as cases",
+        "variants": 3
+      },
+      {
+        "matchup_family": "Sukuna vs. U.S. military",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "CHARACTER_VS_INSTITUTION: scenario/force-structure problem, not fighter registration",
+        "variants": 3
+      },
+      {
+        "matchup_family": "All Might vs. Silver Fang",
+        "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
+        "triage": "SOLO_DOSSIER_EXTRACTABLE: extract opponent-neutral dossiers, quarantine sensitivity variants as cases",
+        "variants": 2
+      }
+    ],
+    "schema_version": "arbiter.review-queue.v1"
+  },
   "counts": {
+    "awaiting_registration": 4,
     "battles": 3,
     "contracts": 22,
+    "dossier_fighters": 27,
+    "recovered_candidate_requests": 32,
     "replays": 13,
     "roster": 23
   },
-  "generated_at": "2026-12-26T21:32:41Z",
+  "generated_at": "2026-12-26T21:44:55Z",
   "owner": "box-o-battles",
-  "owner_commit": "e8070bb31c09ba8390612cb45fa0c1950a22318a",
+  "owner_commit": "df70ae0a939c2f0ef453ae10170f7062ccb755d5",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
     "Route share is not win probability.",
     "Where a replay disagrees with a recorded verdict, show the disagreement rather than the stronger result.",
-    "The comic card predates the current Math Spine and cannot be regenerated: no BOB-0003 request input exists."
+    "The comic card predates the current Math Spine and cannot be regenerated: no BOB-0003 request input exists.",
+    "The corpus block is candidate census only: awaiting/recovered fighters are not arena-registered and nobody self-promotes."
   ],
   "replays": {
     "available": true,

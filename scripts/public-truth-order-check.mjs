@@ -228,10 +228,13 @@ try {
   const pinMatch = dataSource.match(/ownerCommit: "([0-9a-f]{40})"/);
   const matrix = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/matchup-matrix.v0.2.json"), "utf8"));
   const bundle = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/public-bundle.v0.1.json"), "utf8"));
+  if (!bundle.corpus || bundle.corpus.counts?.awaiting_registration !== 4 || bundle.corpus.awaiting_registration?.length !== 4) failures.push("Box bundle corpus block missing/stale: awaiting fighters must ship from review-queue owner");
+  if (bundle.corpus?.counts?.recovered_candidate_requests !== 32) failures.push("Box bundle recovered corpus count drifted from review-queue owner");
   if (!pinMatch) failures.push("BOX_FRONT_DOOR.pin.ownerCommit missing from data owner");
   else {
     if (matrix.owner_commit !== pinMatch[1]) failures.push("Box matrix owner_commit " + matrix.owner_commit + " != pin " + pinMatch[1]);
-    if (bundle.owner_commit !== pinMatch[1]) failures.push("Box bundle owner_commit " + bundle.owner_commit + " != pin " + pinMatch[1]);
+    const bundlePin = dataSource.match(/bundleOwnerCommit: "([0-9a-f]{40})"/);
+    if (!bundlePin || bundle.owner_commit !== bundlePin[1]) failures.push("Box bundle owner_commit " + bundle.owner_commit + " != bundle pin " + (bundlePin && bundlePin[1]));
   }
   for (const [key, label] of [["fighters","fighters"],["pairings","pairings"],["arenas","arenas"],["resolved","resolved"]]) {
     const m = dataSource.match(new RegExp(key + ": ([0-9]+)"));
