@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "624dcfc1a2767fca1fe65e321278e344fb7133b34de080b857fd2f63ab7d3512",
+  "bundle_sha256": "d05d09ed884d1b68c108d620f973a7974b332b5d8fb6c8d79af6e3dde55442b9",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -872,35 +872,15 @@
       ]
     }
   },
-  "comic_card_lineage": {
-    "card": {
-      "available": true,
-      "input_fingerprint": "2539b24aeba078a584b2169494fe586966aa5d518ec0994957d64822b2c1c5e5",
-      "math_spine_version": "arbiter.math.v0.1",
-      "schema_version": "arbiter-card-comic-hud.v0.3",
-      "status": "HISTORICAL_READ_ONLY_CARD"
-    },
-    "current_request": {
-      "available": true,
-      "calibration": "UNCALIBRATED",
-      "input_fingerprint": "2a618e931879281fef0694ba14dbfedf90f7e29438ad34073ecbb5f483cadb35",
-      "margin": "narrow",
-      "math_spine_version": "arbiter.math.v0.2",
-      "path": "data/battles/bob-0003-vader-vs-sauron.request.json",
-      "proof_ceiling": "Implementation and deterministic replay proof only. Not universal fictional physics, statistical calibration, panel-complete canon coverage, or independent validation.",
-      "request_id": "BOB-0003-DARTH-VADER-MOVIE-SAURON",
-      "status": "REPLAYED_CURRENT_ENGINE",
-      "winner": "Darth Vader"
-    },
-    "relationship": "The v0.3 Comic HUD remains an immutable historical presentation packet. The recovered BOB-0003 request is replayable by the current engine, but that replay does not rewrite the historical card or turn its result into a calibrated or settled outcome."
-  },
   "contracts": [
     "arbiter-character-dossier-v0.1-candidate",
     "arbiter-character-dossier-v0.2-candidate",
     "arbiter-combat-state-graph-v0.1-candidate",
     "arbiter-interaction-policy-v0.1-candidate",
     "arbiter-interaction-policy-v0.2-candidate",
+    "arbiter-interaction-policy-v0.3-candidate",
     "arbiter-matchup-compiler-v0.1-candidate",
+    "arbiter-matchup-compiler-v0.10-candidate",
     "arbiter-matchup-compiler-v0.2-candidate",
     "arbiter-matchup-compiler-v0.3-candidate",
     "arbiter-matchup-compiler-v0.4-candidate",
@@ -918,23 +898,414 @@
   ],
   "counts": {
     "battles": 3,
-    "contracts": 20,
-    "replays": 0,
-    "roster": 17
+    "contracts": 22,
+    "replays": 13,
+    "roster": 23
   },
-  "generated_at": "2026-11-23T18:17:21Z",
+  "generated_at": "2026-12-26T21:32:41Z",
   "owner": "box-o-battles",
-  "owner_commit": "616081d18b0541c1a6797649233b5a33b07fac5d",
+  "owner_commit": "e8070bb31c09ba8390612cb45fa0c1950a22318a",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
     "Route share is not win probability.",
     "Where a replay disagrees with a recorded verdict, show the disagreement rather than the stronger result.",
-    "The Comic HUD is an immutable historical v0.3 card. Its recovered BOB-0003 request is replayed separately by the current Math Spine; the lineage block keeps both identities visible."
+    "The comic card predates the current Math Spine and cannot be regenerated: no BOB-0003 request input exists."
   ],
   "replays": {
-    "available": false,
-    "reason": "no benchmark output supplied"
+    "available": true,
+    "drifted": 3,
+    "proof_ceiling": "Candidate dossier-driven route compilation, route-search confidence dual-run, and deterministic model trials. Results are calibration observations, not canon probabilities or automatic verdict replacements.",
+    "results": [
+      {
+        "benchmark_id": "DOSSIER-BOB-0001",
+        "confidence": 0.419071757405,
+        "group": "historical_replays",
+        "legacy_margin": "coin_flip",
+        "legacy_winner": "Frieren",
+        "margin": "clear",
+        "margin_changed": true,
+        "route_share": {
+          "ENDEAVOR": 24.57059182,
+          "FRIEREN": 75.42940818
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "ENDEAVOR": [
+            "hellflame_area",
+            "prominence_burn"
+          ],
+          "FRIEREN": [
+            "binding_control",
+            "spell_barrage",
+            "zoltraak"
+          ]
+        },
+        "simulation_id": "GENERIC-FRIEREN-VS-ENDEAVOR:bb39ec2d2f69:simulation:590b2d5f783d",
+        "source_battle_id": "BOB-0001-FRIEREN-ENDEAVOR",
+        "winner": "Frieren",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "DOSSIER-BOB-0002",
+        "confidence": 0.628060332422,
+        "group": "historical_replays",
+        "legacy_margin": "clear",
+        "legacy_winner": "MonsterVerse Kong",
+        "margin": "narrow",
+        "margin_changed": true,
+        "route_share": {
+          "KONG": 57.7109605,
+          "SMAUG": 42.2890395
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "KONG": [
+            "battle_axe",
+            "beast_glove",
+            "titan_melee"
+          ],
+          "SMAUG": [
+            "aerial_claw_bite",
+            "dragonfire"
+          ]
+        },
+        "simulation_id": "GENERIC-KONG-VS-SMAUG:3809002bb0eb:simulation:7f96c96cdb4d",
+        "source_battle_id": "BOB-0002-MONSTERVERSE-KONG-SMAUG",
+        "winner": "MonsterVerse Kong",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "DOSSIER-BOB-0003",
+        "confidence": 0.436714622299,
+        "group": "historical_replays",
+        "legacy_margin": "narrow",
+        "legacy_winner": "Darth Vader",
+        "margin": "narrow",
+        "margin_changed": false,
+        "route_share": {
+          "SAURON": 39.5951146,
+          "VADER": 60.4048854
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "SAURON": [
+            "dominating_will",
+            "mace",
+            "ring_corruption"
+          ],
+          "VADER": [
+            "force_choke",
+            "force_control",
+            "lightsaber"
+          ]
+        },
+        "simulation_id": "GENERIC-VADER-VS-SAURON:04d1e5939bf9:simulation:fdbb3534540d",
+        "source_battle_id": "BOB-0003-DARTH-VADER-MOVIE-SAURON",
+        "winner": "Darth Vader",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "DOSSIER-BOB-0004",
+        "confidence": 0.398929366781,
+        "group": "historical_replays",
+        "legacy_margin": "clear",
+        "legacy_winner": "Muzan Kibutsuji",
+        "margin": "clear",
+        "margin_changed": false,
+        "route_share": {
+          "AANG": 27.23920887,
+          "MUZAN": 72.76079113
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "AANG": [
+            "avatar_elements",
+            "containment",
+            "energybending"
+          ],
+          "MUZAN": [
+            "body_split_escape",
+            "multi_limb_barrage",
+            "whip_poison"
+          ]
+        },
+        "simulation_id": "GENERIC-AANG-VS-MUZAN:ea77d1f00cae:simulation:185c68347a57",
+        "source_battle_id": "BOB-0004-AANG-MUZAN",
+        "winner": "Muzan Kibutsuji",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "DOSSIER-BOB-0007",
+        "confidence": 0.354921903451,
+        "group": "historical_replays",
+        "legacy_margin": "decisive",
+        "legacy_winner": "Akaza",
+        "margin": "decisive",
+        "margin_changed": false,
+        "route_share": {
+          "AKAZA": 92.2165116,
+          "REZE": 7.7834884
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "AKAZA": [
+            "air_type",
+            "compass_melee",
+            "inert_disassembly"
+          ],
+          "REZE": [
+            "bomb_body",
+            "explosive_propulsion",
+            "self_detonation"
+          ]
+        },
+        "simulation_id": "GENERIC-REZE-VS-AKAZA:5645ac77a840:simulation:f59fbe47743b",
+        "source_battle_id": "BOB-0007-REZE-VS-AKAZA",
+        "winner": "Akaza",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "DOSSIER-BOB-0008",
+        "confidence": 0.336681702977,
+        "group": "historical_replays",
+        "legacy_margin": "narrow",
+        "legacy_winner": "Mumm-Ra",
+        "margin": "narrow",
+        "margin_changed": false,
+        "route_share": {
+          "MUMM-RA": 61.39923854,
+          "NIGHT-KING": 38.60076146
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "MUMM-RA": [
+            "ancient_sorcery",
+            "dimensional_banishment",
+            "ever_living_assault"
+          ],
+          "NIGHT-KING": [
+            "ice_javelin",
+            "ice_sword"
+          ]
+        },
+        "simulation_id": "GENERIC-MUMM-RA-VS-NIGHT-KING:a1fc96f4de60:simulation:88574dcef995",
+        "source_battle_id": "BOB-0008-MUMM-RA-VS-NIGHT-KING",
+        "winner": "Mumm-Ra",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "DOSSIER-BOB-0009",
+        "confidence": 0.341575803995,
+        "group": "historical_replays",
+        "legacy_margin": "clear",
+        "legacy_winner": "Battle Beast",
+        "margin": "decisive",
+        "margin_changed": true,
+        "route_share": {
+          "BATTLE-BEAST-NTH-MACE": 96.77189342,
+          "ESCANOR": 3.22810658
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "BATTLE-BEAST-NTH-MACE": [
+            "nth_mace",
+            "outlast",
+            "predator_melee"
+          ],
+          "ESCANOR": [
+            "divine_sword",
+            "rhitta",
+            "sunshine"
+          ]
+        },
+        "simulation_id": "GENERIC-ESCANOR-VS-BATTLE-BEAST-NTH-MACE:94e2f0f3f208:simulation:c633343b1235",
+        "source_battle_id": "BOB-0009-ESCANOR-VS-BATTLE-BEAST-NTH-MACE",
+        "winner": "Battle Beast with Hawkman's Mace",
+        "winner_changed": true
+      },
+      {
+        "benchmark_id": "OPEN-FRIEREN-VS-NIGHT-KING",
+        "confidence": 0.376884876822,
+        "group": "open_pair_probes",
+        "legacy_margin": null,
+        "legacy_winner": null,
+        "margin": "coin_flip",
+        "margin_changed": false,
+        "route_share": {
+          "FRIEREN": 53.16327232,
+          "NIGHT-KING": 46.83672768
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "FRIEREN": [
+            "binding_control",
+            "spell_barrage",
+            "zoltraak"
+          ],
+          "NIGHT-KING": [
+            "ice_javelin",
+            "ice_sword"
+          ]
+        },
+        "simulation_id": "GENERIC-FRIEREN-VS-NIGHT-KING:7a694a0fca2d:simulation:9cbf9c7e5570",
+        "source_battle_id": null,
+        "winner": "Frieren",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "OPEN-KONG-VS-BATTLE-BEAST",
+        "confidence": 0.435938840414,
+        "group": "open_pair_probes",
+        "legacy_margin": null,
+        "legacy_winner": null,
+        "margin": "decisive",
+        "margin_changed": false,
+        "route_share": {
+          "BATTLE-BEAST-NTH-MACE": 96.79779774,
+          "KONG": 3.20220226
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "BATTLE-BEAST-NTH-MACE": [
+            "nth_mace",
+            "outlast",
+            "predator_melee"
+          ],
+          "KONG": [
+            "battle_axe",
+            "beast_glove",
+            "titan_melee"
+          ]
+        },
+        "simulation_id": "GENERIC-KONG-VS-BATTLE-BEAST-NTH-MACE:49a67e649210:simulation:2502365a613f",
+        "source_battle_id": null,
+        "winner": "Battle Beast with Hawkman's Mace",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "OPEN-AANG-VS-MUMM-RA",
+        "confidence": 0.391277456009,
+        "group": "open_pair_probes",
+        "legacy_margin": null,
+        "legacy_winner": null,
+        "margin": "narrow",
+        "margin_changed": false,
+        "route_share": {
+          "AANG": 58.601516,
+          "MUMM-RA": 41.398484
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "AANG": [
+            "avatar_elements",
+            "containment",
+            "energybending"
+          ],
+          "MUMM-RA": [
+            "ancient_sorcery",
+            "dimensional_banishment",
+            "ever_living_assault"
+          ]
+        },
+        "simulation_id": "GENERIC-AANG-VS-MUMM-RA:28600e284f78:simulation:864a76fc9a7e",
+        "source_battle_id": null,
+        "winner": "Aang",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "OPEN-JACK-HANMA-VS-HANAYAMA",
+        "confidence": 0.397032655399,
+        "group": "open_pair_probes",
+        "legacy_margin": null,
+        "legacy_winner": null,
+        "margin": "coin_flip",
+        "margin_changed": false,
+        "route_share": {
+          "JACK-HANMA": 50.94298332,
+          "KAORU-HANAYAMA": 49.05701668
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "JACK-HANMA": [
+            "goudou",
+            "striking",
+            "technical_throws"
+          ],
+          "KAORU-HANAYAMA": [
+            "power_strikes",
+            "vice_grip"
+          ]
+        },
+        "simulation_id": "GENERIC-JACK-HANMA-VS-KAORU-HANAYAMA:65000145fcdc:simulation:7fd304d2cd3e",
+        "source_battle_id": null,
+        "winner": "Jack Hanma",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "OPEN-KENPACHI-VS-LUCIFERO",
+        "confidence": 0.345350800081,
+        "group": "open_pair_probes",
+        "legacy_margin": null,
+        "legacy_winner": null,
+        "margin": "narrow",
+        "margin_changed": false,
+        "route_share": {
+          "KENPACHI-ZARAKI": 42.89051486,
+          "LUCIFERO": 57.10948514
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "KENPACHI-ZARAKI": [
+            "bankai_brute_force",
+            "bankai_cleave"
+          ],
+          "LUCIFERO": [
+            "gravity_pressure",
+            "physical_assault"
+          ]
+        },
+        "simulation_id": "GENERIC-KENPACHI-ZARAKI-VS-LUCIFERO:849590d02833:simulation:e6d64e1b454a",
+        "source_battle_id": null,
+        "winner": "Lucifero",
+        "winner_changed": false
+      },
+      {
+        "benchmark_id": "OPEN-ASTA-VS-MELIODAS-AWAKENED",
+        "confidence": 0.318369838538,
+        "group": "open_pair_probes",
+        "legacy_margin": null,
+        "legacy_winner": null,
+        "margin": "narrow",
+        "margin_changed": false,
+        "route_share": {
+          "ASTA": 41.49611883,
+          "MELIODAS-AWAKENED": 58.50388117
+        },
+        "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
+        "selected_mechanisms": {
+          "ASTA": [
+            "anti_magic_negation",
+            "anti_magic_slash",
+            "sword_cut",
+            "zetten_strike"
+          ],
+          "MELIODAS-AWAKENED": [
+            "curse_dispel",
+            "hellblaze",
+            "lostvayne_assault",
+            "true_magic_commandment_destruction"
+          ]
+        },
+        "simulation_id": "GENERIC-ASTA-VS-MELIODAS-AWAKENED:f8703d07d373:simulation:68ca43825740",
+        "source_battle_id": null,
+        "winner": "Meliodas (awakened true magic)",
+        "winner_changed": false
+      }
+    ],
+    "schema_version": "arbiter-profile-benchmark-results.v0.2",
+    "seed": null,
+    "trials": null
   },
   "roster": [
     {
@@ -962,6 +1333,17 @@
       ],
       "version_id": "AKAZA-INFINITY-CASTLE-PEAK-BEFORE-SURRENDER",
       "vulnerability_count": 2
+    },
+    {
+      "character_id": "ASTA",
+      "defense_count": 2,
+      "display_name": "Asta (manga finale)",
+      "evidence_count": 7,
+      "mechanism_count": 4,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BC-MANGA-FINAL-ASTA-387-391-V1",
+      "vulnerability_count": 0
     },
     {
       "character_id": "BATTLE-BEAST-NTH-MACE",
@@ -1037,6 +1419,61 @@
         "BOB-0001-FRIEREN-ENDEAVOR"
       ],
       "version_id": "FRIEREN-MANGA-V14-STANDARD",
+      "vulnerability_count": 0
+    },
+    {
+      "character_id": "JACK-HANMA",
+      "defense_count": 1,
+      "display_name": "Jack Hanma",
+      "evidence_count": 5,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BAKI-RAHEN-JACK-PRE-HANAYAMA-V5",
+      "vulnerability_count": 0
+    },
+    {
+      "character_id": "KAORU-HANAYAMA",
+      "defense_count": 1,
+      "display_name": "Kaoru Hanayama",
+      "evidence_count": 4,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BAKI-RAHEN-HANAYAMA-PRE-JACK-V5",
+      "vulnerability_count": 0
+    },
+    {
+      "character_id": "KENPACHI-ZARAKI",
+      "defense_count": 1,
+      "display_name": "Kenpachi Zaraki",
+      "evidence_count": 4,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-TYBW-BANKAI-669-670-V1",
+      "vulnerability_count": 0
+    },
+    {
+      "character_id": "LUCIFERO",
+      "defense_count": 2,
+      "display_name": "Lucifero",
+      "evidence_count": 6,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BC-SPADE-LUCIFERO-HALF-MANIFEST-317-329-V1",
+      "vulnerability_count": 0
+    },
+    {
+      "character_id": "MELIODAS-AWAKENED",
+      "defense_count": 2,
+      "display_name": "Meliodas (awakened true magic)",
+      "evidence_count": 9,
+      "mechanism_count": 6,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "NNT-MANGA-SELF-AWAKENED-PRE-SACRIFICE-332-V1",
       "vulnerability_count": 0
     },
     {

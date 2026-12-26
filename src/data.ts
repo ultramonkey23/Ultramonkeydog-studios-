@@ -54,6 +54,16 @@ export function savageTesterMailto(email: string): string {
  * renders on the casefile itself — not only inside the arena or in signals.
  */
 export const BOX_FRONT_DOOR = {
+  // Pin guard: scripts/public-truth-order-check.mjs fails if the shipped
+  // matrix/bundle owner_commit or counts drift from these values, so a stale
+  // October matrix can never silently present as the current engine again.
+  pin: {
+    ownerCommit: "e8070bb31c09ba8390612cb45fa0c1950a22318a",
+    fighters: 23,
+    pairings: 253,
+    arenas: 3,
+    resolved: 759,
+  },
   kicker: "An interactive fight room · Savage Crown leads, this is the argument pit",
   intro:
     "Pick two fighters, choose where they meet, and see the case for the call. Box o' Battles is built for the arguments you actually want to have: not just who hits harder, but whether either side can make its best move stick.",
@@ -63,7 +73,7 @@ export const BOX_FRONT_DOOR = {
     mast: ["ARCHIVE FIGHT", "BOX #003", "THE RING FALLS"],
     ruling: "The body falls. The Ring remains. A fight can have more than one ending.",
     disclosure:
-      "Reviewed ruling, unsettled winner: BOB #003 predates the Math Spine engine and has not been recomputed through it. Replayed through the current generic engine, this pairing flips — Sauron at a coin-flip margin instead of Vader narrow. Different computations, neither calibrated, neither promoted over the other.",
+      "Reviewed ruling, now corroborated: BOB #003 predates the current Math Spine, and the December engine replay agrees with it — Vader narrow in all three arenas (about 61% model estimate on neutral ground), where the October matrix had Sauron at a coin flip. Agreement is not calibration: four reviewed pairings cannot settle odds for a 23-fighter roster, and neither computation is promoted as canon.",
     borrowed:
       "Borrowed fighters, Cody's engine: an unofficial argument about other people's characters. Vader and Sauron belong to their respective owners; no affiliation or endorsement. What is Cody's here is the matchup method — evidence, routes, and receipts.",
   },
@@ -346,7 +356,7 @@ export const PROJECTS_DATA: Project[] = [
     tone: "Evidence-aware matchup analysis",
     description: "Choose version-locked fighters and an arena to inspect matchup candidates from the Box engine's pinned, precomputed matrix. Every result leads with the engine's win outlook — who wins and how likely, a model estimate labeled NOT CANON. Reviewed verdicts are shown separately when available.",
     tags: ["Arbiter", "Evidence-Aware", "Permanent-Defeat Routes", "Matchup Matrix", "Win Outlook", "Reviewed Verdicts"],
-    status: "Interactive Precomputed Matchup Matrix / Owner Engine Ahead of This Reflection",
+    status: "Interactive Precomputed Matchup Matrix / 23 Fighters, December Engine Pin",
     accentColor: "warm-amber",
     publicVisual: {
       style: "box-o-battles",
@@ -356,7 +366,7 @@ export const PROJECTS_DATA: Project[] = [
       note: "The owner engine exported every displayed result at a pinned commit and seed — including the win outlook, a model estimate labeled NOT CANON. Studios only looks up those results; its reviewed rulings appear alongside compiled candidates, including contradictions.",
       facets: ["Who wins, how likely", "Locked fighters", "Choose an arena", "Inspect the routes"],
     },
-    expandedDetails: "The public arena reads an owner-exported matchup matrix. Its compiled candidates are not reviewed verdicts and never calibrated odds: each leads with the Math Spine's win outlook — who wins and how likely, a model estimate labeled NOT CANON, not canon truth. The four reviewed pairings in the matrix provide a limited comparison, not calibration for the full roster. The owner engine moved past this pinned matrix in December: saved native battle runs now connect to an Arena Vault with Theatre playback, battle-index comparison feeds a historical browsing surface, and power suppression/recovery modifiers are distinguished from terminal outcomes. Those owner-side surfaces are not yet exported into this public matrix, so the arena above remains a pinned lookup, not the current engine.",
+    expandedDetails: "The public arena reads an owner-exported matchup matrix. Its compiled candidates are not reviewed verdicts and never calibrated odds: each leads with the Math Spine's win outlook — who wins and how likely, a model estimate labeled NOT CANON, not canon truth. The four reviewed pairings in the matrix provide a limited comparison, not calibration for the full roster. This matrix was regenerated from the owner engine at its December 20 head: 23 version-locked fighters, 253 pairings, 759 arena-resolved results, and all four reviewed pairings now agree with the fresh candidates. Owner-side Arena Vault/Theatre playback, historical browsing, team assemblies, and causal-sensitivity replays exist in the Box repository but are not exported into this public matrix, so the arena remains a pinned lookup of the current engine, not the live engine itself.",
     systemsUnderTheHood: [
       "The pinned matrix contains version-locked fighters, arena choices, route evidence, and seeded engine results.",
       "The browser selects a stored result; it does not run a second evaluator.",

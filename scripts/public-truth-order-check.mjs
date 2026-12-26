@@ -200,8 +200,8 @@ const appSource = fs.existsSync(path.join(ROOT, "src", "App.tsx"))
   : "";
 for (const required of [
   "BOX_FRONT_DOOR",
-  "has not been recomputed through it",
-  "neither calibrated, neither promoted",
+  "now corroborated",
+  "Agreement is not calibration",
   "unofficial argument about other people's characters",
   "no affiliation or endorsement",
   "does not run a second evaluator",
@@ -219,6 +219,27 @@ for (const required of [
     failures.push(`Box front door stopped rendering disclosure owner: ${required}`);
   }
 }
+// Pin guard: shipped Box matrix/bundle must match BOX_FRONT_DOOR.pin in the
+// data owner. A stale matrix presenting as current engine fails the build.
+try {
+  const pinMatch = dataSource.match(/ownerCommit: "([0-9a-f]{40})"/);
+  const matrix = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/matchup-matrix.v0.2.json"), "utf8"));
+  const bundle = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/public-bundle.v0.1.json"), "utf8"));
+  if (!pinMatch) failures.push("BOX_FRONT_DOOR.pin.ownerCommit missing from data owner");
+  else {
+    if (matrix.owner_commit !== pinMatch[1]) failures.push("Box matrix owner_commit " + matrix.owner_commit + " != pin " + pinMatch[1]);
+    if (bundle.owner_commit !== pinMatch[1]) failures.push("Box bundle owner_commit " + bundle.owner_commit + " != pin " + pinMatch[1]);
+  }
+  for (const [key, label] of [["fighters","fighters"],["pairings","pairings"],["arenas","arenas"],["resolved","resolved"]]) {
+    const m = dataSource.match(new RegExp(key + ": ([0-9]+)"));
+    if (!m || Number(m[1]) !== matrix.counts[label]) failures.push("Box pin " + key + " drift vs matrix " + matrix.counts[label]);
+  }
+  const vader = matrix.matchups?.["sauron|vader"]?.NEUTRAL_FIELD;
+  if (vader?.winner !== "Darth Vader") failures.push("Box disclosure corroboration drift, matrix neutral winner " + vader?.winner);
+} catch (error) {
+  failures.push("Box pin guard unreadable: " + error.message);
+}
+
 if (signalsBlock.includes("renders it read-only through Card Front")) {
   failures.push("stale BOB #003 card-render claim returned after card retirement");
 }
