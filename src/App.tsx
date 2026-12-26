@@ -1,8 +1,9 @@
 /** @license SPDX-License-Identifier: Apache-2.0 */
 import { lazy, Suspense, useState } from "react";
-import { ArrowDown, ArrowUpRight, Check, Copy, Swords } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Check, Copy } from "lucide-react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 import { PROJECTS_DATA } from "./data";
+import { STUDIO_SIGNALS } from "./data/studioSignals";
 import type { Project } from "./types";
 import ProjectCard from "./components/ProjectCard";
 import "./studio-cover.css";
@@ -169,8 +170,8 @@ export default function App() {
               <a href="#worlds" className="cover-text-link">
                 Explore the worlds <ArrowDown size={18} />
               </a>
-              <a href="#box-o-battles" className="cover-text-link">
-                Pick a fight <Swords size={18} />
+              <a href={testerUrl} className="cover-text-link">
+                Raise a hand to test <ArrowUpRight size={18} />
               </a>
             </div>
             <p className="studio-cover__note">
@@ -216,11 +217,15 @@ export default function App() {
               the soul wakes up in a new reality carrying one graft from the
               life right before. Not the whole body. Just enough to remember.
             </p>
+            <p className="cover-live__note">
+              Latest signal · {STUDIO_SIGNALS[0].date}: {STUDIO_SIGNALS[0].title}.{" "}
+              <a href="/dispatches">Read the dispatch</a>
+            </p>
             <a className="cover-action" href="/savage-crown">
               See Savage Crown <ArrowUpRight size={18} />
             </a>{" "}
             <a className="cover-text-link" href={testerUrl}>
-              Want to test it someday? Say so <ArrowUpRight size={18} />
+              Raise a hand to test it <ArrowUpRight size={18} />
             </a>
             <p className="cover-live__note">
               Still being made at home · No public demo yet · Tester interest is
