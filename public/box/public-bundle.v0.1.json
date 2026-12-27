@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "fd267fb6b82c2482228e2b68e6b185161b0c753d07e941cf249a100760e96937",
+  "bundle_sha256": "76580ada8c71b8bd232c29a8f4bd38eb567be965bbc06e82a4643a94a096344c",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -2157,7 +2157,7 @@
           "primary": 10,
           "secondary": 343
         },
-        "facet_coverage_mean": 0.809,
+        "facet_coverage_mean": 0.932,
         "fighters": 69,
         "primary_rows": 10,
         "with_primary": 5,
@@ -2911,69 +2911,6 @@
       ],
       "rating_extraction_queue": [
         {
-          "character_id": "ASTA",
-          "display_name": "Asta (manga finale)",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "BLANKA-SF6",
-          "display_name": "Blanka",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "JACK-HANMA",
-          "display_name": "Jack Hanma",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "KAORU-HANAYAMA",
-          "display_name": "Kaoru Hanayama",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "KENPACHI-ZARAKI",
-          "display_name": "Kenpachi Zaraki",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "LUCIFERO",
-          "display_name": "Lucifero",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "MELIODAS-AWAKENED",
-          "display_name": "Meliodas (awakened true magic)",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "SCORPION-MK1",
-          "display_name": "Scorpion (Kuai Liang)",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
-          "character_id": "SUNG-JINWOO-S1-END",
-          "display_name": "Sung Jin-Woo",
-          "rating_coverage": 0.0,
-          "registered": true,
-          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
-        },
-        {
           "character_id": "ETRIGAN",
           "display_name": "Etrigan the Demon",
           "rating_coverage": 0.385,
@@ -2995,7 +2932,7 @@
           "primary": 10,
           "secondary": 343
         },
-        "facet_coverage_mean": 0.809,
+        "facet_coverage_mean": 0.932,
         "fighters": 69,
         "primary_rows": 10,
         "with_primary": 5,
@@ -3551,9 +3488,9 @@
     "replays": 13,
     "roster": 69
   },
-  "generated_at": "2026-12-27T06:54:14Z",
+  "generated_at": "2026-12-27T07:07:29Z",
   "owner": "box-o-battles",
-  "owner_commit": "f649045a36a5876b9a81f2643f47e8a15692ade5",
+  "owner_commit": "322eb86e8be39b91cb8e3286a91edca6126600c0",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
@@ -3565,7 +3502,7 @@
   ],
   "replays": {
     "available": true,
-    "drifted": 3,
+    "drifted": 5,
     "proof_ceiling": "Candidate dossier-driven route compilation, route-search confidence dual-run, and deterministic model trials. Results are calibration observations, not canon probabilities or automatic verdict replacements.",
     "results": [
       {
@@ -3574,7 +3511,7 @@
         "group": "historical_replays",
         "legacy_margin": "coin_flip",
         "legacy_winner": "Frieren",
-        "margin": "clear",
+        "margin": "narrow",
         "margin_changed": true,
         "route_share": {
           "ENDEAVOR": 24.57059182,
@@ -3662,8 +3599,8 @@
         "group": "historical_replays",
         "legacy_margin": "clear",
         "legacy_winner": "Muzan Kibutsuji",
-        "margin": "clear",
-        "margin_changed": false,
+        "margin": "narrow",
+        "margin_changed": true,
         "route_share": {
           "AANG": 27.23920887,
           "MUZAN": 72.76079113
@@ -3692,8 +3629,8 @@
         "group": "historical_replays",
         "legacy_margin": "decisive",
         "legacy_winner": "Akaza",
-        "margin": "decisive",
-        "margin_changed": false,
+        "margin": "narrow",
+        "margin_changed": true,
         "route_share": {
           "AKAZA": 92.2165116,
           "REZE": 7.7834884
@@ -3751,8 +3688,8 @@
         "group": "historical_replays",
         "legacy_margin": "clear",
         "legacy_winner": "Battle Beast",
-        "margin": "decisive",
-        "margin_changed": true,
+        "margin": "clear",
+        "margin_changed": false,
         "route_share": {
           "BATTLE-BEAST-NTH-MACE": 96.77189342,
           "ESCANOR": 3.22810658
@@ -3810,7 +3747,7 @@
         "group": "open_pair_probes",
         "legacy_margin": null,
         "legacy_winner": null,
-        "margin": "decisive",
+        "margin": "clear",
         "margin_changed": false,
         "route_share": {
           "BATTLE-BEAST-NTH-MACE": 96.79779774,
@@ -3873,8 +3810,8 @@
         "margin": "coin_flip",
         "margin_changed": false,
         "route_share": {
-          "JACK-HANMA": 50.94298332,
-          "KAORU-HANAYAMA": 49.05701668
+          "JACK-HANMA": 49.51719658,
+          "KAORU-HANAYAMA": 50.48280342
         },
         "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
         "selected_mechanisms": {
@@ -3888,9 +3825,9 @@
             "vice_grip"
           ]
         },
-        "simulation_id": "GENERIC-JACK-HANMA-VS-KAORU-HANAYAMA:9616a6dc836d:simulation:b9d5638f7efe",
+        "simulation_id": "GENERIC-JACK-HANMA-VS-KAORU-HANAYAMA:6e9188f334e9:simulation:33c4188dcd93",
         "source_battle_id": null,
-        "winner": "Jack Hanma",
+        "winner": "Kaoru Hanayama",
         "winner_changed": false
       },
       {
@@ -3902,8 +3839,8 @@
         "margin": "narrow",
         "margin_changed": false,
         "route_share": {
-          "KENPACHI-ZARAKI": 42.89051486,
-          "LUCIFERO": 57.10948514
+          "KENPACHI-ZARAKI": 4.05703798,
+          "LUCIFERO": 95.94296202
         },
         "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
         "selected_mechanisms": {
@@ -3916,7 +3853,7 @@
             "physical_assault"
           ]
         },
-        "simulation_id": "GENERIC-KENPACHI-ZARAKI-VS-LUCIFERO:bf521d0f088c:simulation:98c50be3625c",
+        "simulation_id": "GENERIC-KENPACHI-ZARAKI-VS-LUCIFERO:0cc1341e9f8f:simulation:9cfaff9c5e92",
         "source_battle_id": null,
         "winner": "Lucifero",
         "winner_changed": false
@@ -3930,8 +3867,8 @@
         "margin": "narrow",
         "margin_changed": false,
         "route_share": {
-          "ASTA": 41.49611883,
-          "MELIODAS-AWAKENED": 58.50388117
+          "ASTA": 19.22028671,
+          "MELIODAS-AWAKENED": 80.77971329
         },
         "route_share_label": "ROUTE SHARE \u2014 NOT WIN PROBABILITY",
         "selected_mechanisms": {
@@ -3948,7 +3885,7 @@
             "true_magic_commandment_destruction"
           ]
         },
-        "simulation_id": "GENERIC-ASTA-VS-MELIODAS-AWAKENED:f8703d07d373:simulation:68ca43825740",
+        "simulation_id": "GENERIC-ASTA-VS-MELIODAS-AWAKENED:418982556645:simulation:5ac61d5882c7",
         "source_battle_id": null,
         "winner": "Meliodas (awakened true magic)",
         "winner_changed": false

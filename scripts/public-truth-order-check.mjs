@@ -247,7 +247,8 @@ try {
   const kongEntry = meliodasShard?.opponents?.kong?.NEUTRAL_FIELD;
   if (kongEntry && Math.max(...Object.values(kongEntry.win_outlook.win_probability)) > 0.95) failures.push("Box Meliodas/Kong certainty regressed above 95%: shrinkage lost");
   const meliodas = (matrix.roster || []).find((e) => e.dossier_key === "meliodas_awakened_true_magic");
-  if (!meliodas || meliodas.rating_coverage !== 0) failures.push("Box rating coverage missing for prior-driven labeling");
+  if (!meliodas || !(meliodas.rating_coverage > 0.9)) failures.push("Box Meliodas rating extraction missing: coverage must ship near-full after 2026-12-27 extraction");
+  if (kongEntry && kongEntry.winner !== "Meliodas (awakened true magic)") failures.push("Box Meliodas/Kong direction regressed: rated Meliodas must beat Kong, winner " + kongEntry.winner);
   const bundle = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/public-bundle.v0.1.json"), "utf8"));
   if (!bundle.corpus || bundle.corpus.counts?.awaiting_registration !== 0 || bundle.corpus.awaiting_registration?.length !== 0 || bundle.corpus.counts?.dossier_fighters !== 69 || bundle.corpus.counts?.registered_matrix_fighters !== 69 || bundle.corpus.counts?.tier2_candidates !== 0) failures.push("Box bundle corpus block missing/stale: awaiting fighters must ship from review-queue owner");
   if (!bundle.comic_card_lineage?.current_request?.available) failures.push("Box bundle comic_card_lineage dropped by regeneration");
