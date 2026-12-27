@@ -60,7 +60,7 @@ for (const file of scanRoots.flatMap(collectFiles)) {
 
 const cardPath = path.join(ROOT, "src/data/box-o-battles/bob-0003-arbiter-card-comic-hud-v0.3.json");
 const boxComponentPath = path.join(ROOT, "src/components/BoxArena.tsx");
-const matrixPath = path.join(ROOT, "public/box/matchup-matrix.v0.2.json");
+const matrixPath = path.join(ROOT, "public/box/matrix-v0.3/manifest.json");
 if (!fs.existsSync(cardPath)) failures.push("missing owner-vendored BOB #003 Arbiter Card packet");
 else {
   const card = JSON.parse(fs.readFileSync(cardPath, "utf8"));
@@ -76,8 +76,11 @@ if (!fs.existsSync(boxComponentPath)) {
   failures.push("missing src/components/BoxArena.tsx");
 } else {
   const arena = fs.readFileSync(boxComponentPath, "utf8");
-  if (!/matchup-matrix\.v0\.2\.json/.test(arena)) {
-    failures.push("BoxArena must load the owner-generated matchup matrix");
+  if (!/matrix-v0\.3\/manifest\.json/.test(arena)) {
+    failures.push("BoxArena must load the owner-generated shard manifest");
+  }
+  if (!/fetchVerified/.test(arena)) {
+    failures.push("BoxArena lost shard hash verification before presentation");
   }
   // Precise rules only. A guard that fires on correct code — `const winner =
   // arenaWinners[id]` is a lookup, not a decision — teaches people to weaken
@@ -103,25 +106,34 @@ if (!fs.existsSync(boxComponentPath)) {
   }
 }
 if (!fs.existsSync(matrixPath)) {
-  failures.push("missing public/box/matchup-matrix.v0.2.json — the arena has nothing to display");
+  failures.push("missing public/box/matrix-v0.3/manifest.json — the arena has nothing to display");
 } else {
   const matrix = JSON.parse(fs.readFileSync(matrixPath, "utf8"));
-  if (matrix.schema_version !== "arbiter.matchup-matrix.v0.2") failures.push("matchup matrix schema drifted");
-  if (!matrix.owner_commit || matrix.owner_commit === "UNKNOWN") failures.push("matchup matrix lost its owner commit");
-  if (!/not reviewed verdicts/.test(matrix.proof_ceiling ?? "")) failures.push("matchup matrix lost its proof ceiling");
-  for (const key of Object.keys(matrix.matchups ?? {})) {
-    if (key !== key.split("|").sort().join("|")) {
-      failures.push(`matchup matrix key ${key} is not in canonical order and cannot be looked up`);
-      break;
-    }
-  }
-  for (const [key, arenas] of Object.entries(matrix.matchups ?? {})) {
-    for (const [arenaId, result] of Object.entries(arenas)) {
-      const outlook = result.win_outlook;
-      if (!outlook || !/NOT CANON/.test(outlook.label ?? "")) {
-        failures.push(`matchup ${key}/${arenaId} lost its win outlook (owner model estimate, NOT CANON)`);
-      } else if (outlook.winner !== result.winner) {
-        failures.push(`matchup ${key}/${arenaId} win outlook disagrees with the winner field`);
+  if (matrix.schema_version !== "arbiter.matchup-matrix.v0.3") failures.push("shard manifest schema drifted");
+  if (!matrix.owner_commit || matrix.owner_commit === "UNKNOWN") failures.push("shard manifest lost its owner commit");
+  if (matrix.owner_dirty) failures.push("shard manifest exported from a dirty owner tree");
+  if (!/not reviewed verdicts/.test(matrix.proof_ceiling ?? "")) failures.push("shard manifest lost its proof ceiling");
+  if (!/NOT CANON/.test(matrix.outlook_legend?.label ?? "")) failures.push("outlook legend lost NOT CANON qualification");
+  if (Object.keys(matrix.shards ?? {}).length !== matrix.counts?.fighters) failures.push("shard index does not cover the roster");
+  // Sample shards across the roster: every opponent present, outlook winner
+  // agrees, no entry reports >95% certainty (2026-12-27 shrinkage guard).
+  const sampleKeys = ["frieren", "meliodas_awakened_true_magic", "kong", "kenpachi_bankai_tybw"];
+  for (const key of sampleKeys) {
+    const ref = matrix.shards?.[key];
+    if (!ref) { failures.push(`missing shard index for ${key}`); continue; }
+    const shardPath = path.join(ROOT, "public/box/matrix-v0.3", ref.file);
+    if (!fs.existsSync(shardPath)) { failures.push(`missing shard file ${ref.file}`); continue; }
+    const shard = JSON.parse(fs.readFileSync(shardPath, "utf8"));
+    if (shard.matrix_sha256 !== matrix.matrix_sha256) failures.push(`shard ${key} matrix identity mismatch`);
+    if (Object.keys(shard.opponents ?? {}).length !== matrix.counts.fighters - 1) failures.push(`shard ${key} opponents incomplete`);
+    for (const [opponent, arenas] of Object.entries(shard.opponents ?? {})) {
+      for (const [arenaId, result] of Object.entries(arenas)) {
+        const outlook = result.win_outlook;
+        if (!outlook || outlook.winner !== result.winner) {
+          failures.push(`shard ${key}/${opponent}/${arenaId} win outlook disagrees with winner`);
+        } else if (Math.max(...Object.values(outlook.win_probability)) > 0.95) {
+          failures.push(`shard ${key}/${opponent}/${arenaId} reports >95% certainty: shrinkage lost`);
+        }
       }
     }
   }

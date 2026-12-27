@@ -112,8 +112,8 @@ const boxRequiredPatterns = [
   },
   {
     label: "owner matrix is the only source",
-    pattern: /matchup-matrix\.v0\.2\.json/,
-    probe: "matchup-matrix.v0.2.json",
+    pattern: /matrix-v0\.3\/manifest\.json/,
+    probe: "matrix-v0.3/manifest.json",
   },
   {
     label: "owner provenance is displayed",

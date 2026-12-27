@@ -25,7 +25,8 @@ import { AlertTriangle, Loader2, Swords } from "lucide-react";
  * service to keep alive, no request to fail, and it works offline.
  */
 
-const MATRIX_URL = "/box/matchup-matrix.v0.2.json";
+const MANIFEST_URL = "/box/matrix-v0.3/manifest.json";
+const SHARD_BASE = "/box/matrix-v0.3/";
 const BUNDLE_URL = "/box/public-bundle.v0.1.json";
 
 type Step = { step: string; support_state: string; effective_strength: number };
@@ -73,6 +74,8 @@ type Fighter = {
   vulnerability_count: number;
   mechanisms: string[];
   research_state?: string;
+  /** Fraction of facet/mechanism ratings actually extracted vs null-prior. */
+  rating_coverage?: number;
 };
 type Calibration = {
   arena_id: string;
@@ -84,8 +87,20 @@ type Calibration = {
   caveat: string;
   confidence_role: string;
 };
+type PayloadRef = { file: string; sha256: string; bytes: number; opponents?: number };
+/**
+ * Shard v0.3 manifest: roster/arenas/calibration/reviewed plus content-hash
+ * references to one shard per fighter and a columnar summary. First paint
+ * parses this (~46KB) instead of the old 46.9MB monolith; picking a fighter
+ * lazy-loads that fighter's shard, hash-verified against this manifest
+ * before anything is presented. Splitting recomputed no verdict: the
+ * manifest carries the same matrix_sha256 the monolith shipped.
+ */
 type Matrix = {
+  schema_version: string;
   owner_commit: string;
+  owner_dirty?: boolean;
+  input_fingerprint: string;
   seed: number;
   trials: number;
   matrix_sha256: string;
@@ -94,12 +109,41 @@ type Matrix = {
   counts: { fighters: number; pairings: number; arenas: number; resolved: number };
   how_this_was_made: string;
   proof_ceiling: string;
-  matchups: Record<string, Record<string, Resolved>>;
-  /** Pairings an analyst actually ruled on, so a fresh result can be checked against one. */
+  /** Outlook label/method/note, hoisted because uniform; reattached verbatim. */
+  outlook_legend: { label: string; method: string; note: string } | null;
+  summary: PayloadRef;
+  shards: Record<string, PayloadRef>;
   reviewed: Record<string, { battle_id: string; winner: string; margin: string }>;
-  /** Small reviewed sample: reliability/replay evidence, never a win probability. */
   calibration?: Calibration;
 };
+type Shard = {
+  schema_version: string;
+  matrix_sha256: string;
+  opponents: Record<string, Record<string, Resolved>>;
+};
+type Summary = {
+  fighters: string[];
+  arenas: string[];
+  columns: { a: number[]; b: number[];
+             winner: Record<string, number[]> };
+};
+
+/** Fetch a manifest-referenced payload and verify its hash before parsing. */
+async function fetchVerified<T>(ref: PayloadRef): Promise<T> {
+  const response = await fetch(SHARD_BASE + ref.file);
+  if (!response.ok) throw new Error(String(response.status));
+  const bytes = await response.arrayBuffer();
+  if (bytes.byteLength !== ref.bytes) {
+    throw new Error(`shard size mismatch for ${ref.file}`);
+  }
+  if (globalThis.crypto?.subtle) {
+    const digest = await crypto.subtle.digest("SHA-256", bytes);
+    const hex = [...new Uint8Array(digest)]
+      .map((b) => b.toString(16).padStart(2, "0")).join("");
+    if (hex !== ref.sha256) throw new Error(`shard hash mismatch for ${ref.file}`);
+  }
+  return JSON.parse(new TextDecoder().decode(bytes)) as T;
+}
 
 
 type ComicCardLineage = {
@@ -146,6 +190,10 @@ type PublicBundle = {
       registered: { fighters: number; with_primary: number; without_primary: number;
         evidence_rows: number; primary_rows: number };
       awaiting_registration: { fighters: number; with_primary: number };
+    };
+    adjudication?: {
+      state: string; law: string; size: number; target_size: number;
+      split_counts: Record<string, number>; fighters_covered: number;
     };
     recovered_families: CorpusFamily[];
     candidate_casefiles?: CorpusCasefile[];
@@ -219,6 +267,13 @@ function Picker({
           <p className="mt-2 break-all font-mono text-[9px] uppercase tracking-[0.05em] text-zinc-600">
             {chosen.version_id}
           </p>
+          {chosen.rating_coverage !== undefined && chosen.rating_coverage < 0.5 && (
+            <p className="mt-1 font-mono text-[9px] font-black uppercase tracking-[0.12em] text-red-300/90">
+              Ratings {Math.round(chosen.rating_coverage * 100)}% extracted — unrated
+              scores draft at a neutral prior, so this fighter&rsquo;s results are
+              prior-driven, not evidence-settled
+            </p>
+          )}
           {chosen.research_state && (
             <p className="mt-1 font-mono text-[9px] font-black uppercase tracking-[0.12em] text-amber-300/80">
               Research: {chosen.research_state.replaceAll("_", " ").toLowerCase()} — candidate-grade, not canon
@@ -412,9 +467,11 @@ function RouteCard({ route }: { route: Route }) {
  * evidence depth, and tap a card into either corner. Every number is a
  * matrix field; evidence depth is explicitly not a power ranking.
  */
-function RosterExplorer({ roster, a, b, onPick }: {
+function RosterExplorer({ roster, a, b, onPick, record }: {
   roster: Fighter[]; a: string; b: string;
   onPick: (key: string, corner: "a" | "b") => void;
+  /** Neutral-arena model record from the columnar summary, if loaded. */
+  record?: Record<string, { wins: number; losses: number }>;
 }) {
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<"name" | "evidence" | "mechanisms">("name");
@@ -464,6 +521,12 @@ function RosterExplorer({ roster, a, b, onPick }: {
               </span>
               <span className="mt-2 block font-mono text-[10px] text-zinc-500">
                 {e.evidence_count} evidence · {e.mechanism_count} mechanisms · {e.vulnerability_count} weaknesses
+                {record?.[e.dossier_key] && (
+                  <> · model record {record[e.dossier_key].wins}–{record[e.dossier_key].losses} (candidate, not power)</>
+                )}
+                {e.rating_coverage !== undefined && e.rating_coverage < 0.5 && (
+                  <span className="text-red-300/90"> · ratings {Math.round(e.rating_coverage * 100)}% extracted</span>
+                )}
               </span>
             </button>
           );
@@ -476,6 +539,8 @@ function RosterExplorer({ roster, a, b, onPick }: {
 
 export default function BoxArena() {
   const [matrix, setMatrix] = useState<Matrix | null>(null);
+  const [shards, setShards] = useState<Record<string, Shard>>({});
+  const [summary, setSummary] = useState<Summary | null>(null);
   const [publicBundle, setPublicBundle] = useState<PublicBundle | null>(null);
   const [loadError, setLoadError] = useState("");
   const [a, setA] = useState("frieren");
@@ -484,13 +549,17 @@ export default function BoxArena() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch(MATRIX_URL)
+    fetch(MANIFEST_URL)
       .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
       .then((data: Matrix) => {
+        if (data.schema_version !== "arbiter.matchup-matrix.v0.3" ||
+            !data.outlook_legend?.label.includes("NOT CANON")) {
+          throw new Error("manifest schema or outlook legend missing");
+        }
         if (!cancelled) setMatrix(data);
       })
       .catch((cause) => {
-        if (!cancelled) setLoadError(cause instanceof Error ? cause.message : "could not load the matrix");
+        if (!cancelled) setLoadError(cause instanceof Error ? cause.message : "could not load the manifest");
       });
 
     fetch(BUNDLE_URL)
@@ -507,15 +576,64 @@ export default function BoxArena() {
     };
   }, []);
 
+  useEffect(() => {
+    if (!matrix || shards[a]) return;
+    const ref = matrix.shards[a];
+    if (!ref) { setLoadError(`no shard for ${a}`); return; }
+    let cancelled = false;
+    fetchVerified<Shard>(ref)
+      .then((shard) => {
+        if (shard.matrix_sha256 !== matrix.matrix_sha256) {
+          throw new Error("shard matrix identity mismatch");
+        }
+        if (!cancelled) setShards((prev) => ({ ...prev, [a]: shard }));
+      })
+      .catch((cause) => {
+        if (!cancelled) setLoadError(cause instanceof Error ? cause.message : "could not load shard");
+      });
+    return () => { cancelled = true; };
+  }, [matrix, a, shards]);
+
+  useEffect(() => {
+    if (!matrix || summary) return;
+    let cancelled = false;
+    fetchVerified<Summary>(matrix.summary)
+      .then((data) => { if (!cancelled) setSummary(data); })
+      .catch(() => { if (!cancelled) setSummary(null); });
+    return () => { cancelled = true; };
+  }, [matrix, summary]);
+
+  const record = useMemo(() => {
+    if (!summary) return undefined;
+    const out: Record<string, { wins: number; losses: number }> = {};
+    const winners = summary.columns.winner["NEUTRAL_FIELD"] ?? [];
+    winners.forEach((winnerIdx, row) => {
+      if (winnerIdx < 0) return; // INCONCLUSIVE: neither side credited
+      const aKey = summary.fighters[summary.columns.a[row]];
+      const bKey = summary.fighters[summary.columns.b[row]];
+      const winnerKey = summary.fighters[winnerIdx];
+      const loserKey = winnerKey === aKey ? bKey : aKey;
+      (out[winnerKey] ??= { wins: 0, losses: 0 }).wins += 1;
+      (out[loserKey] ??= { wins: 0, losses: 0 }).losses += 1;
+    });
+    return out;
+  }, [summary]);
+
+  const pairEntry = shards[a]?.opponents[b] ?? null;
   const resolved = useMemo(() => {
-    if (!matrix) return null;
-    return matrix.matchups[pairKey(a, b)]?.[arena] ?? null;
-  }, [matrix, a, b, arena]);
+    if (!matrix || !pairEntry) return null;
+    const entry = pairEntry[arena];
+    if (!entry) return null;
+    // Reattach the hoisted outlook legend verbatim; never relabel it.
+    return matrix.outlook_legend
+      ? { ...entry, win_outlook: { ...matrix.outlook_legend, ...entry.win_outlook } }
+      : entry;
+  }, [matrix, pairEntry, arena]);
 
   /** Which arenas change this pairing's winner — the interesting part. */
   const arenaWinners = useMemo(() => {
-    if (!matrix) return {};
-    const entry = matrix.matchups[pairKey(a, b)] ?? {};
+    if (!matrix || !pairEntry) return {};
+    const entry = pairEntry;
     return Object.fromEntries(
       Object.entries(entry).map(([id, value]) => {
         const winnerSide = outlookSides(value, matrix.roster).find(
@@ -530,7 +648,7 @@ export default function BoxArena() {
         ];
       }),
     );
-  }, [matrix, a, b]);
+  }, [matrix, pairEntry]);
 
   const reviewed = matrix?.reviewed?.[pairKey(a, b)] ?? null;
   const calibration = matrix?.calibration ?? null;
@@ -547,8 +665,7 @@ export default function BoxArena() {
    */
   const reviewedAgrees = useMemo(() => {
     if (!reviewed || !resolved || !matrix) return null;
-    const pair = matrix.matchups[pairKey(a, b)];
-    if (!pair) return null;
+    if (!pairEntry) return null;
 
     // Build the same sides map export_matrix uses: dossier_key -> display_name.
     const sides = Object.fromEntries(
@@ -571,7 +688,7 @@ export default function BoxArena() {
 
     if (reviewedSide === null || freshSide === null) return null;
     return reviewedSide === freshSide;
-  }, [resolved, reviewed, matrix, a, b]);
+  }, [resolved, reviewed, matrix, a, b, pairEntry]);
 
   const reviewedMarginAgrees = reviewed && resolved ? reviewed.margin === resolved.margin : null;
 
@@ -586,7 +703,7 @@ export default function BoxArena() {
         <div className="flex items-start gap-3">
           <AlertTriangle size={17} className="mt-0.5 shrink-0 text-amber-300" />
           <p className="text-sm text-zinc-400">
-            The matchup matrix could not be loaded ({loadError}). Nothing will be shown rather than guessed.
+            The matchup record could not be loaded or verified ({loadError}). Nothing will be shown rather than guessed.
           </p>
         </div>
       </div>
@@ -802,7 +919,10 @@ export default function BoxArena() {
           </section>
         </div>
       ) : (
-        <p className="mt-5 text-sm text-zinc-500">No resolved matchup for that pairing.</p>
+        <p className="mt-5 flex items-center gap-2 text-sm text-zinc-500">
+          <Loader2 size={14} className="animate-spin text-amber-300" />
+          Loading this fighter&rsquo;s verified shard…
+        </p>
       )}
 
       {calibration && (
@@ -862,7 +982,7 @@ export default function BoxArena() {
         </section>
       )}
 
-      <RosterExplorer roster={matrix.roster} a={a} b={b}
+      <RosterExplorer roster={matrix.roster} a={a} b={b} record={record}
         onPick={(key, corner) => {
           if (corner === "a") { if (key === b) setB(a); setA(key); }
           else { if (key === a) setA(b); setB(key); }
@@ -902,6 +1022,15 @@ export default function BoxArena() {
             Variants are sensitivity cases, not fighters. {corpus.counts.historical_needs_fresh_redo} historical
             reports still need a fresh redo.
           </p>
+          {corpus.adjudication && (
+            <p className="mt-3 text-xs leading-5 text-zinc-400">
+              Calibration instrument: blind adjudication set{" "}
+              <span className="font-mono text-amber-300">{corpus.adjudication.state.replaceAll("_", " ")}</span>{" "}
+              — {corpus.adjudication.size}-pair stratified pilot (target{" "}
+              {corpus.adjudication.target_size}), {corpus.adjudication.fighters_covered}{" "}
+              fighters covered. {corpus.adjudication.law}
+            </p>
+          )}
           {corpus.team_faction_packets && (
             <>
               <p className="mt-4 text-xs leading-5 text-zinc-400">
@@ -934,7 +1063,7 @@ export default function BoxArena() {
       <footer className="mt-6 border-t border-white/10 pt-4 font-mono text-[9px] leading-5 uppercase tracking-[0.08em] text-zinc-600">
         {matrix.how_this_was_made}
         <br />
-        Matrix {matrix.matrix_sha256.slice(0, 12)} · owner {matrix.owner_commit.slice(0, 7)} · {matrix.trials} trials ·
+        Matrix {matrix.matrix_sha256.slice(0, 12)} · shard v0.3 manifest + verified fighter shard · owner {matrix.owner_commit.slice(0, 7)} · {matrix.trials} trials ·
         seed {matrix.seed}
         <br />
         {matrix.proof_ceiling}

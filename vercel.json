@@ -82,6 +82,33 @@
           "value": "public, max-age=3600, s-maxage=86400, stale-while-revalidate=3600"
         }
       ]
+    },
+    {
+      "source": "/box/matrix-v0.3/fighters/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/box/matrix-v0.3/summary-(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/box/matrix-v0.3/manifest.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
     }
   ],
   "redirects": [

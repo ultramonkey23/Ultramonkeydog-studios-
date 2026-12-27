@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "0ab388f557f210c8b1f60d41a05c835a2286618d3b2161bddbc5f17864e6a16c",
+  "bundle_sha256": "fd267fb6b82c2482228e2b68e6b185161b0c753d07e941cf249a100760e96937",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -914,6 +914,507 @@
     "arbiter-route-assembly-v0.2-candidate"
   ],
   "corpus": {
+    "adjudication": {
+      "authority": "BLIND_ADJUDICATION_DESIGN_ONLY_NO_CALIBRATION_CLAIM",
+      "fighters_covered": 69,
+      "input_fingerprint": "fe68503f70a92580124c6b3c5a63719aa8e903f9f6399876c5c2ac13407943eb",
+      "law": "Scores stay UNCALIBRATED until blind adjudication labels exist and pass the pre-declared thresholds on the validation split. This set is the instrument, not the result: no label, no calibration.",
+      "matrix_sha256": "a3ae676f11c6ac6fbbe9983701a6811606c8782f2c50acac07d51c61813dfee0",
+      "primary_extraction_priority": [
+        {
+          "appearances_in_sample": 3,
+          "display_name": "Melascula (Faith)",
+          "dossier_key": "melascula",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 3,
+          "display_name": "Ulquiorra Cifer",
+          "dossier_key": "ulquiorra",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Baraggan Louisenbairn (Segunda)",
+          "dossier_key": "baraggan",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Gloxinia (Repose)",
+          "dossier_key": "gloxinia",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Grayroad (Pacifism)",
+          "dossier_key": "grayroad",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Grimmjow Jaegerjaquez (Sexta)",
+          "dossier_key": "grimmjow",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Monspeet (Reticence)",
+          "dossier_key": "monspeet",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Nnoitra Gilga (Quinto)",
+          "dossier_key": "nnoitra",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Zommari Rureaux (Septima)",
+          "dossier_key": "zommari",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Yami Sukehiro",
+          "dossier_key": "yami",
+          "evidence_count": 5,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Mumm-Ra",
+          "dossier_key": "mumm_ra",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Muzan Kibutsuji",
+          "dossier_key": "muzan",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Nakime (Upper Rank Four)",
+          "dossier_key": "nakime",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Sauron",
+          "dossier_key": "sauron",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Silver Fang (Bang)",
+          "dossier_key": "bang_ma",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "The Night King",
+          "dossier_key": "night_king",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Asta (manga finale)",
+          "dossier_key": "asta_manga_finale",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Fused Zamasu (DBS anime)",
+          "dossier_key": "fused_zamasu",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Kenpachi Zaraki",
+          "dossier_key": "kenpachi_bankai_tybw",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Ryomen Sukuna (20-finger Heian)",
+          "dossier_key": "sukuna",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Etrigan the Demon",
+          "dossier_key": "etrigan",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Guyver I",
+          "dossier_key": "guyver_i",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Ichigo Kurosaki (TYBW)",
+          "dossier_key": "ichigo_tybw",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "Shanks",
+          "dossier_key": "shanks",
+          "evidence_count": 9,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 2,
+          "display_name": "The Batman Who Laughs",
+          "dossier_key": "batman_who_laughs",
+          "evidence_count": 10,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Aaroniero Arruruerie (Noveno)",
+          "dossier_key": "aaroniero",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Coyote Starrk & Lilynette (Primera)",
+          "dossier_key": "starrk",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Derieri (Purity)",
+          "dossier_key": "derieri",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Drole (Patience)",
+          "dossier_key": "drole",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Estarossa (Love only)",
+          "dossier_key": "estarossa",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Fraudrin (Selflessness representative)",
+          "dossier_key": "fraudrin",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Galand (Truth)",
+          "dossier_key": "galand",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Szayelaporro Granz (Octava)",
+          "dossier_key": "szayelaporro",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Tier Harribel (Tres)",
+          "dossier_key": "harribel",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Yammy Llargo (Decimo/Cero)",
+          "dossier_key": "yammy",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Zeldris (Piety)",
+          "dossier_key": "zeldris",
+          "evidence_count": 4,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Fern",
+          "dossier_key": "fern",
+          "evidence_count": 5,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Kokushibo (Upper Rank One)",
+          "dossier_key": "kokushibo",
+          "evidence_count": 5,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Stark",
+          "dossier_key": "stark",
+          "evidence_count": 5,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Battle Beast with Hawkman's Mace",
+          "dossier_key": "battle_beast",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Conquest (Invincible comics)",
+          "dossier_key": "conquest",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Doma (Upper Rank Two)",
+          "dossier_key": "doma",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Escanor",
+          "dossier_key": "escanor",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Jiren (Tournament of Power peak)",
+          "dossier_key": "jiren",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Kaigaku (Upper Rank Six)",
+          "dossier_key": "kaigaku",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Lucifero",
+          "dossier_key": "lucifero_half_manifest",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Reze",
+          "dossier_key": "reze",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Sung Jin-Woo",
+          "dossier_key": "jinwoo_s1_end_no_summons",
+          "evidence_count": 6,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Aang",
+          "dossier_key": "aang",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Akaza",
+          "dossier_key": "akaza",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "All Might (USJ era)",
+          "dossier_key": "allmight_usj",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Blue Beetle",
+          "dossier_key": "blue_beetle_jaime",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Endeavor",
+          "dossier_key": "endeavor",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Green Lantern (Hal Jordan)",
+          "dossier_key": "hal_jordan",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Kaoru Hanayama",
+          "dossier_key": "hanayama_rahen",
+          "evidence_count": 7,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Ben Tennyson (Omniverse, no Alien X)",
+          "dossier_key": "ben_tennyson_ov",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Demon King (Meliodas vessel)",
+          "dossier_key": "demon_king_meliodas",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Frieren",
+          "dossier_key": "frieren",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Jack Hanma",
+          "dossier_key": "jack_hanma_rahen",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Knull",
+          "dossier_key": "knull",
+          "evidence_count": 8,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Meliodas (awakened true magic)",
+          "dossier_key": "meliodas_awakened_true_magic",
+          "evidence_count": 9,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Thragg",
+          "dossier_key": "thragg",
+          "evidence_count": 9,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "The Thing (Ben Grimm)",
+          "dossier_key": "thing_616",
+          "evidence_count": 10,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        },
+        {
+          "appearances_in_sample": 1,
+          "display_name": "Battle Beast (Thokk, native mace)",
+          "dossier_key": "battle_beast_std",
+          "evidence_count": 12,
+          "task": "extract primary panel/scene evidence before this fighter's packets are adjudicated"
+        }
+      ],
+      "schema_version": "arbiter.adjudication-set.v0.1",
+      "sealed_key_sha256": "425fdb5b6af155eed44097c22347143a51b74c9f83020fd3d947ac709a9f302d",
+      "seed": 20261227,
+      "set_sha256": "3a60d79a83eedeb3efff263c07977592ac673af9de4b17dcb4c08d9d2826728c",
+      "size": 60,
+      "split_counts": {
+        "calibration": 43,
+        "validation": 17
+      },
+      "state": "AWAITING_BLIND_ADJUDICATION",
+      "strata_achieved": {
+        "arena_flip": {
+          "flip": 9,
+          "stable": 51
+        },
+        "evidence_tier": {
+          "both_primary": 4,
+          "neither_primary": 35,
+          "one_primary": 21
+        },
+        "gate": {
+          "has_open_route_both_sides": 52,
+          "side_all_closed": 8
+        },
+        "margin": {
+          "clear": 15,
+          "coin_flip": 12,
+          "decisive": 15,
+          "narrow": 18
+        },
+        "verse": {
+          "cross_franchise": 51,
+          "same_franchise": 9
+        }
+      },
+      "target_size": 150,
+      "thresholds": {
+        "law": "CALIBRATED may be claimed only if every threshold passes on the held-out validation split with complete labels, and only by Cody verdict. Passing is a candidate, never self-promotion.",
+        "max_brier": 0.2,
+        "max_ece": 0.1,
+        "max_log_loss": 0.65,
+        "min_validation_labels": 40,
+        "min_winner_accuracy": 0.7
+      }
+    },
     "authority": "CANDIDATE_CENSUS_ONLY_NO_PROMOTION",
     "awaiting_registration": [],
     "candidate_casefiles": [
@@ -1519,6 +2020,8 @@
       }
     ],
     "counts": {
+      "adjudication_pairs": 60,
+      "adjudication_validation_pairs": 17,
       "assembly_sidecars": 3,
       "awaiting_registration": 0,
       "awaiting_with_primary_evidence": 0,
@@ -2406,6 +2909,85 @@
           "version_id": "BATTLE-BEAST-INVINCIBLE-HEALTHY-NATIVE-MACE-2026-11"
         }
       ],
+      "rating_extraction_queue": [
+        {
+          "character_id": "ASTA",
+          "display_name": "Asta (manga finale)",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "BLANKA-SF6",
+          "display_name": "Blanka",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "JACK-HANMA",
+          "display_name": "Jack Hanma",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "KAORU-HANAYAMA",
+          "display_name": "Kaoru Hanayama",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "KENPACHI-ZARAKI",
+          "display_name": "Kenpachi Zaraki",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "LUCIFERO",
+          "display_name": "Lucifero",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "MELIODAS-AWAKENED",
+          "display_name": "Meliodas (awakened true magic)",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "SCORPION-MK1",
+          "display_name": "Scorpion (Kuai Liang)",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "SUNG-JINWOO-S1-END",
+          "display_name": "Sung Jin-Woo",
+          "rating_coverage": 0.0,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "ETRIGAN",
+          "display_name": "Etrigan the Demon",
+          "rating_coverage": 0.385,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        },
+        {
+          "character_id": "YAMI",
+          "display_name": "Yami Sukehiro",
+          "rating_coverage": 0.467,
+          "registered": true,
+          "task": "extract analyst ratings with basis at exact version lock; null ratings draft at the 500 neutral prior on a roster averaging ~845, so results are prior-driven until rated"
+        }
+      ],
       "registered": {
         "evidence_rows": 418,
         "evidence_types": {
@@ -2969,16 +3551,17 @@
     "replays": 13,
     "roster": 69
   },
-  "generated_at": "2026-12-27T04:40:36Z",
+  "generated_at": "2026-12-27T06:54:14Z",
   "owner": "box-o-battles",
-  "owner_commit": "07a7d7a28e8ed45909b0fa772c5a404cbf95177d",
+  "owner_commit": "f649045a36a5876b9a81f2643f47e8a15692ade5",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
     "Route share is not win probability.",
     "Where a replay disagrees with a recorded verdict, show the disagreement rather than the stronger result.",
     "The comic card predates the current Math Spine; the BOB-0003 request input exists and is runnable, and lineage ships in comic_card_lineage.",
-    "The corpus block is candidate census only: awaiting/recovered fighters are not arena-registered and nobody self-promotes."
+    "The corpus block is candidate census only: awaiting/recovered fighters are not arena-registered and nobody self-promotes.",
+    "The adjudication block is an instrument, not a result: scores stay UNCALIBRATED until blind labels pass pre-declared thresholds on the validation split and Cody rules."
   ],
   "replays": {
     "available": true,

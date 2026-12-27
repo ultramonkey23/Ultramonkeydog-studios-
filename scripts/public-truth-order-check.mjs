@@ -226,7 +226,28 @@ for (const required of [
 // data owner. A stale matrix presenting as current engine fails the build.
 try {
   const pinMatch = dataSource.match(/ownerCommit: "([0-9a-f]{40})"/);
-  const matrix = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/matchup-matrix.v0.2.json"), "utf8"));
+  if (fs.existsSync(path.join(ROOT, "public/box/matchup-matrix.v0.2.json"))) failures.push("Box monolith matrix returned: shard v0.3 lazy-load regressed to 46MB first paint");
+  const matrix = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/matrix-v0.3/manifest.json"), "utf8"));
+  if (matrix.schema_version !== "arbiter.matchup-matrix.v0.3") failures.push("Box manifest schema drift: " + matrix.schema_version);
+  if (!matrix.outlook_legend?.label?.includes("NOT CANON")) failures.push("Box outlook legend lost NOT CANON qualification");
+  const { createHash } = await import("node:crypto").catch(() => ({}));
+  const verifyPayload = (ref, what) => {
+    const file = path.join(ROOT, "public/box/matrix-v0.3", ref.file);
+    if (!fs.existsSync(file)) { failures.push(`Box ${what} missing: ${ref.file}`); return null; }
+    const bytes = fs.readFileSync(file);
+    if (bytes.length !== ref.bytes) failures.push(`Box ${what} byte count mismatch: ${ref.file}`);
+    if (createHash && createHash("sha256").update(bytes).digest("hex") !== ref.sha256) failures.push(`Box ${what} hash mismatch: ${ref.file}`);
+    return JSON.parse(bytes.toString("utf8"));
+  };
+  const summary = verifyPayload(matrix.summary, "summary");
+  if (summary && summary.columns.a.length !== matrix.counts.pairings) failures.push("Box summary row count drift");
+  if (Object.keys(matrix.shards || {}).length !== matrix.counts.fighters) failures.push("Box shard index does not cover roster");
+  const vaderShard = matrix.shards?.vader ? verifyPayload(matrix.shards.vader, "vader shard") : null;
+  const meliodasShard = matrix.shards?.meliodas_awakened_true_magic ? verifyPayload(matrix.shards.meliodas_awakened_true_magic, "meliodas shard") : null;
+  const kongEntry = meliodasShard?.opponents?.kong?.NEUTRAL_FIELD;
+  if (kongEntry && Math.max(...Object.values(kongEntry.win_outlook.win_probability)) > 0.95) failures.push("Box Meliodas/Kong certainty regressed above 95%: shrinkage lost");
+  const meliodas = (matrix.roster || []).find((e) => e.dossier_key === "meliodas_awakened_true_magic");
+  if (!meliodas || meliodas.rating_coverage !== 0) failures.push("Box rating coverage missing for prior-driven labeling");
   const bundle = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/public-bundle.v0.1.json"), "utf8"));
   if (!bundle.corpus || bundle.corpus.counts?.awaiting_registration !== 0 || bundle.corpus.awaiting_registration?.length !== 0 || bundle.corpus.counts?.dossier_fighters !== 69 || bundle.corpus.counts?.registered_matrix_fighters !== 69 || bundle.corpus.counts?.tier2_candidates !== 0) failures.push("Box bundle corpus block missing/stale: awaiting fighters must ship from review-queue owner");
   if (!bundle.comic_card_lineage?.current_request?.available) failures.push("Box bundle comic_card_lineage dropped by regeneration");
@@ -246,8 +267,10 @@ try {
     const m = dataSource.match(new RegExp(key + ": ([0-9]+)"));
     if (!m || Number(m[1]) !== matrix.counts[label]) failures.push("Box pin " + key + " drift vs matrix " + matrix.counts[label]);
   }
-  const vader = matrix.matchups?.["sauron|vader"]?.NEUTRAL_FIELD;
+  const vader = vaderShard?.opponents?.sauron?.NEUTRAL_FIELD;
   if (vader?.winner !== "Darth Vader") failures.push("Box disclosure corroboration drift, matrix neutral winner " + vader?.winner);
+  const adjudication = bundle.corpus?.adjudication;
+  if (!adjudication || adjudication.state !== "AWAITING_BLIND_ADJUDICATION" || adjudication.size !== 60) failures.push("Box adjudication state missing/stale in bundle: calibration instrument must ship uncalibrated");
 } catch (error) {
   failures.push("Box pin guard unreadable: " + error.message);
 }
