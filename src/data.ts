@@ -58,8 +58,8 @@ export const BOX_FRONT_DOOR = {
   // matrix/bundle owner_commit or counts drift from these values, so a stale
   // October matrix can never silently present as the current engine again.
   pin: {
-    ownerCommit: "1cf2d49c0057ddad528aaba71ee83e8883f91f42",
-    bundleOwnerCommit: "1cf2d49c0057ddad528aaba71ee83e8883f91f42",
+    ownerCommit: "d7e857b54ebb0a84e78cc4fc05b9627338b2dd70",
+    bundleOwnerCommit: "d7e857b54ebb0a84e78cc4fc05b9627338b2dd70",
     fighters: 43,
     pairings: 903,
     arenas: 3,
@@ -75,12 +75,12 @@ export const BOX_FRONT_DOOR = {
   // self-promote; ChatGPT-history recovery may add more.
   corpus: {
     registeredMatrixFighters: 43,
-    dossierFighters: 43,
-    awaitingRegistration: [],
+    dossierFighters: 50,
+    awaitingRegistration: ["Fern", "Stark", "Kokushibo (Upper Rank One)", "Doma (Upper Rank Two)", "Nakime (Upper Rank Four)", "Kaigaku (Upper Rank Six)", "Yami Sukehiro"],
     driveReports: 12,
     recoveredRequests: 32,
     candidateBattles: 5,
-    note: "43 is the registered matrix, not the whole Box. Tier-2 Guyver I, Blue Beetle, Ulquiorra, Shanks, the Thing, and standard native-mace Battle Beast registered 2026-12-26 at truthful candidate grade — chapter/issue-located secondary evidence, vulnerabilities and version locks recorded, primary panels still owed, picker shows research state. Wider corpus: 12 Drive reports, 32 recovered requests across 9 families (team factions and Knull version conflicts triaged, not registered), 39 candidate casefiles (15 baseline, 24 sensitivity/counterfactual variants — cases, not fighters), 11 team/faction verdict packets awaiting Cody (Ten Commandments/Espada, Guardians/Conquest, Frieren/Infinity Castle, Sukuna/institution, Knull version locks, fresh duos, 3 assembly sidecars), 60+ named fighters. Fused Zamasu, Jiren, Ryomen Sukuna, and Conquest registered 2026-12-26 by Cody verdict at candidate grade, not canon (opponent-neutral dossiers, issue/episode-located evidence, primary panels still owed). Primary-evidence census: only 5 of 43 registered fighters have a primary panel/scene row (10 of 265 evidence rows); calibration queue continued thinnest-first with 18 secondary rows, no primary claim, and Battle Beast Nth-metal composition flagged unverified; scores stay uncalibrated until primary extraction plus a reviewed adjudication set. Nobody self-promotes into the arena.",
+    note: "43 is the registered matrix, not the whole Box. Tier-2 Guyver I, Blue Beetle, Ulquiorra, Shanks, the Thing, and standard native-mace Battle Beast registered 2026-12-26 at truthful candidate grade — chapter/issue-located secondary evidence, vulnerabilities and version locks recorded, primary panels still owed, picker shows research state. Wider corpus: 12 Drive reports, 32 recovered requests across 9 families (team factions and Knull version conflicts triaged, not registered), 39 candidate casefiles (15 baseline, 24 sensitivity/counterfactual variants — cases, not fighters), 11 team/faction verdict packets awaiting Cody (Ten Commandments/Espada, Guardians/Conquest, Frieren/Infinity Castle, Sukuna/institution, Knull version locks, fresh duos, 3 assembly sidecars), 60+ named fighters. Fused Zamasu, Jiren, Ryomen Sukuna, and Conquest registered 2026-12-26 by Cody verdict at candidate grade, not canon (opponent-neutral dossiers, issue/episode-located evidence, primary panels still owed). Team-member extraction 2026-12-26: Fern, Stark, Kokushibo, Doma, Nakime, Kaigaku and Yami Sukehiro extracted opponent-neutral and awaiting Cody verdict, unregistered with numeric ratings deliberately null; Frieren/Infinity Castle named rosters now have member dossiers, background demons are not a fighter, Guardians/Ten Commandments/Espada members still owed, no team coefficient. Primary-evidence census: only 5 of 43 registered fighters have a primary panel/scene row (10 of 318 evidence rows across 50 dossier fighters); calibration queue continued thinnest-first with 21 more secondary rows for the seven thinnest registered fighters, no primary claim, panels not inspected; scores stay uncalibrated until primary extraction plus a reviewed adjudication set. Nobody self-promotes into the arena.",
   },
   kicker: "An interactive fight room · Savage Crown leads, this is the argument pit",
   intro:
