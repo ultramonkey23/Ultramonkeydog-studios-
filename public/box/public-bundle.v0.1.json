@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "d7c6d49d4da96fa701b11e4b9714640030ee2aac08d5f1707efe9b1d692c91ed",
+  "bundle_sha256": "353e707acb618d0915c5c7699d9e09342e3d03dea4671800322ff6101ad5740c",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -915,128 +915,7 @@
   ],
   "corpus": {
     "authority": "CANDIDATE_CENSUS_ONLY_NO_PROMOTION",
-    "awaiting_registration": [
-      {
-        "character_id": "DOMA",
-        "defense_count": 1,
-        "display_name": "Doma (Upper Rank Two)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "DEMON-SLAYER-MANGA-DOMA-INFINITY-CASTLE-PRE-POISON",
-        "vulnerability_count": 3
-      },
-      {
-        "character_id": "FERN",
-        "defense_count": 1,
-        "display_name": "Fern",
-        "evidence_count": 5,
-        "evidence_types": {
-          "secondary": 5
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "FRIEREN-MANGA-V14-FERN-STANDARD",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "KAIGAKU",
-        "defense_count": 1,
-        "display_name": "Kaigaku (Upper Rank Six)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)",
-          "thin mechanisms: 2"
-        ],
-        "mechanism_count": 2,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "DEMON-SLAYER-MANGA-KAIGAKU-INFINITY-CASTLE-144-146",
-        "vulnerability_count": 3
-      },
-      {
-        "character_id": "KOKUSHIBO",
-        "defense_count": 1,
-        "display_name": "Kokushibo (Upper Rank One)",
-        "evidence_count": 5,
-        "evidence_types": {
-          "secondary": 5
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "DEMON-SLAYER-MANGA-KOKUSHIBO-INFINITY-CASTLE-165-176",
-        "vulnerability_count": 3
-      },
-      {
-        "character_id": "NAKIME",
-        "defense_count": 1,
-        "display_name": "Nakime (Upper Rank Four)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "DEMON-SLAYER-MANGA-NAKIME-INFINITY-CASTLE-164-181",
-        "vulnerability_count": 3
-      },
-      {
-        "character_id": "STARK",
-        "defense_count": 1,
-        "display_name": "Stark",
-        "evidence_count": 5,
-        "evidence_types": {
-          "secondary": 5
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "FRIEREN-MANGA-V14-STARK-STANDARD",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "YAMI",
-        "defense_count": 1,
-        "display_name": "Yami Sukehiro",
-        "evidence_count": 5,
-        "evidence_types": {
-          "secondary": 5
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 4,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BC-MANGA-YAMI-374-376-V1",
-        "vulnerability_count": 2
-      }
-    ],
+    "awaiting_registration": [],
     "candidate_casefiles": [
       {
         "evidence_count": 16,
@@ -1641,23 +1520,23 @@
     ],
     "counts": {
       "assembly_sidecars": 3,
-      "awaiting_registration": 7,
+      "awaiting_registration": 0,
       "awaiting_with_primary_evidence": 0,
       "candidate_casefiles": 39,
       "candidate_casefiles_baseline": 15,
       "candidate_casefiles_sensitivity": 24,
       "candidate_requests_total": 39,
       "dossier_fighters": 50,
-      "evidence_rows_total": 318,
+      "evidence_rows_total": 336,
       "historical_needs_fresh_redo": 5,
       "historical_reports": 12,
       "primary_evidence_rows": 10,
       "ready_for_cody_verdict": 0,
       "recovered_candidate_requests": 32,
       "recovered_families": 9,
-      "registered_matrix_fighters": 43,
+      "registered_matrix_fighters": 50,
       "registered_with_primary_evidence": 5,
-      "registered_without_primary_evidence": 38,
+      "registered_without_primary_evidence": 45,
       "team_faction_packets": 11,
       "tier2_candidates": 0
     },
@@ -1769,13 +1648,13 @@
     "law": "Candidates cannot self-promote. Registration is a deliberate human-reviewed feat commit; this queue prepares Cody's verdict and promotes nothing.",
     "primary_evidence_census": {
       "all_dossier_fighters": {
-        "evidence_rows": 318,
+        "evidence_rows": 336,
         "evidence_types": {
           "official_summary": 65,
           "primary": 10,
-          "secondary": 243
+          "secondary": 261
         },
-        "facet_coverage_mean": 0.596,
+        "facet_coverage_mean": 0.736,
         "fighters": 50,
         "primary_rows": 10,
         "with_primary": 5,
@@ -1784,15 +1663,13 @@
       },
       "authority": "CALIBRATION_DEBT_CENSUS_ONLY_NO_CALIBRATION_CLAIM",
       "awaiting_registration": {
-        "evidence_rows": 32,
-        "evidence_types": {
-          "secondary": 32
-        },
+        "evidence_rows": 0,
+        "evidence_types": {},
         "facet_coverage_mean": 0.0,
-        "fighters": 7,
+        "fighters": 0,
         "primary_rows": 0,
         "with_primary": 0,
-        "without_primary": 7,
+        "without_primary": 0,
         "without_vulnerability": 0
       },
       "blockers": [
@@ -1804,73 +1681,81 @@
       "law": "Scores are uncalibrated analyst priors. Calibration requires primary panel/scene evidence per fighter plus a reviewed adjudication set; neither exists yet, so no score, margin or win outlook may be presented as calibrated.",
       "primary_extraction_queue": [
         {
-          "character_id": "BEN-TENNYSON-OV",
-          "display_name": "Ben Tennyson (Omniverse, no Alien X)",
-          "evidence_count": 5,
+          "character_id": "DOMA",
+          "display_name": "Doma (Upper Rank Two)",
+          "evidence_count": 4,
           "evidence_types": {
-            "secondary": 5
-          },
-          "registered": true,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BEN10-OMNIVERSE-16-END-SERIES-NO-ALIEN-X"
-        },
-        {
-          "character_id": "DEMON-KING-MELIODAS-POSSESSED",
-          "display_name": "Demon King (Meliodas vessel)",
-          "evidence_count": 5,
-          "evidence_types": {
-            "secondary": 5
-          },
-          "registered": true,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "NNT-MANGA-CH300-305-DK-POSSESSED-MELIODAS"
-        },
-        {
-          "character_id": "FRIEREN",
-          "display_name": "Frieren",
-          "evidence_count": 5,
-          "evidence_types": {
-            "official_summary": 2,
-            "secondary": 3
-          },
-          "registered": true,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "FRIEREN-MANGA-V14-STANDARD"
-        },
-        {
-          "character_id": "ICHIGO-TYBW",
-          "display_name": "Ichigo Kurosaki (TYBW)",
-          "evidence_count": 5,
-          "evidence_types": {
-            "secondary": 5
-          },
-          "registered": true,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-CH676-684-TRUE-ZANGETSU"
-        },
-        {
-          "character_id": "JACK-HANMA",
-          "display_name": "Jack Hanma",
-          "evidence_count": 5,
-          "evidence_types": {
-            "official_summary": 3,
-            "secondary": 2
-          },
-          "registered": true,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BAKI-RAHEN-JACK-PRE-HANAYAMA-V5"
-        },
-        {
-          "character_id": "SAURON",
-          "display_name": "Sauron",
-          "evidence_count": 5,
-          "evidence_types": {
-            "official_summary": 1,
             "secondary": 4
           },
           "registered": true,
           "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SAURON-PJ-LAST-ALLIANCE-RINGED-ARMORED"
+          "version_id": "DEMON-SLAYER-MANGA-DOMA-INFINITY-CASTLE-PRE-POISON"
+        },
+        {
+          "character_id": "KAIGAKU",
+          "display_name": "Kaigaku (Upper Rank Six)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "DEMON-SLAYER-MANGA-KAIGAKU-INFINITY-CASTLE-144-146"
+        },
+        {
+          "character_id": "NAKIME",
+          "display_name": "Nakime (Upper Rank Four)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "DEMON-SLAYER-MANGA-NAKIME-INFINITY-CASTLE-164-181"
+        },
+        {
+          "character_id": "FERN",
+          "display_name": "Fern",
+          "evidence_count": 5,
+          "evidence_types": {
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "FRIEREN-MANGA-V14-FERN-STANDARD"
+        },
+        {
+          "character_id": "KOKUSHIBO",
+          "display_name": "Kokushibo (Upper Rank One)",
+          "evidence_count": 5,
+          "evidence_types": {
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "DEMON-SLAYER-MANGA-KOKUSHIBO-INFINITY-CASTLE-165-176"
+        },
+        {
+          "character_id": "STARK",
+          "display_name": "Stark",
+          "evidence_count": 5,
+          "evidence_types": {
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "FRIEREN-MANGA-V14-STARK-STANDARD"
+        },
+        {
+          "character_id": "YAMI",
+          "display_name": "Yami Sukehiro",
+          "evidence_count": 5,
+          "evidence_types": {
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BC-MANGA-YAMI-374-376-V1"
         },
         {
           "character_id": "BATTLE-BEAST-NTH-MACE",
@@ -1963,6 +1848,18 @@
           "registered": true,
           "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
           "version_id": "REZE-MANGA-BOMB-GIRL-ARC-HEALTHY"
+        },
+        {
+          "character_id": "SAURON",
+          "display_name": "Sauron",
+          "evidence_count": 6,
+          "evidence_types": {
+            "official_summary": 1,
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SAURON-PJ-LAST-ALLIANCE-RINGED-ARMORED"
         },
         {
           "character_id": "BANG-MA",
@@ -2136,6 +2033,28 @@
           "version_id": "ULQUIORRA-MANGA-SEGUNDA-ETAPA-HEALTHY"
         },
         {
+          "character_id": "BEN-TENNYSON-OV",
+          "display_name": "Ben Tennyson (Omniverse, no Alien X)",
+          "evidence_count": 8,
+          "evidence_types": {
+            "secondary": 8
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BEN10-OMNIVERSE-16-END-SERIES-NO-ALIEN-X"
+        },
+        {
+          "character_id": "DEMON-KING-MELIODAS-POSSESSED",
+          "display_name": "Demon King (Meliodas vessel)",
+          "evidence_count": 8,
+          "evidence_types": {
+            "secondary": 8
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "NNT-MANGA-CH300-305-DK-POSSESSED-MELIODAS"
+        },
+        {
           "character_id": "ETRIGAN",
           "display_name": "Etrigan the Demon",
           "evidence_count": 8,
@@ -2148,6 +2067,18 @@
           "version_id": "ETRIGAN-POST-CRISIS-1987-STANDARD-SUMMONED"
         },
         {
+          "character_id": "FRIEREN",
+          "display_name": "Frieren",
+          "evidence_count": 8,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 6
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "FRIEREN-MANGA-V14-STANDARD"
+        },
+        {
           "character_id": "GUYVER-I",
           "display_name": "Guyver I",
           "evidence_count": 8,
@@ -2157,6 +2088,29 @@
           "registered": true,
           "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
           "version_id": "SHO-MANGA-BASE-THROUGH-CH129"
+        },
+        {
+          "character_id": "ICHIGO-TYBW",
+          "display_name": "Ichigo Kurosaki (TYBW)",
+          "evidence_count": 8,
+          "evidence_types": {
+            "secondary": 8
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-CH676-684-TRUE-ZANGETSU"
+        },
+        {
+          "character_id": "JACK-HANMA",
+          "display_name": "Jack Hanma",
+          "evidence_count": 8,
+          "evidence_types": {
+            "official_summary": 3,
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BAKI-RAHEN-JACK-PRE-HANAYAMA-V5"
         },
         {
           "character_id": "KNULL",
@@ -2241,97 +2195,20 @@
           "registered": true,
           "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
           "version_id": "BATTLE-BEAST-INVINCIBLE-HEALTHY-NATIVE-MACE-2026-11"
-        },
-        {
-          "character_id": "DOMA",
-          "display_name": "Doma (Upper Rank Two)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "DEMON-SLAYER-MANGA-DOMA-INFINITY-CASTLE-PRE-POISON"
-        },
-        {
-          "character_id": "KAIGAKU",
-          "display_name": "Kaigaku (Upper Rank Six)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "DEMON-SLAYER-MANGA-KAIGAKU-INFINITY-CASTLE-144-146"
-        },
-        {
-          "character_id": "NAKIME",
-          "display_name": "Nakime (Upper Rank Four)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "DEMON-SLAYER-MANGA-NAKIME-INFINITY-CASTLE-164-181"
-        },
-        {
-          "character_id": "FERN",
-          "display_name": "Fern",
-          "evidence_count": 5,
-          "evidence_types": {
-            "secondary": 5
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "FRIEREN-MANGA-V14-FERN-STANDARD"
-        },
-        {
-          "character_id": "KOKUSHIBO",
-          "display_name": "Kokushibo (Upper Rank One)",
-          "evidence_count": 5,
-          "evidence_types": {
-            "secondary": 5
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "DEMON-SLAYER-MANGA-KOKUSHIBO-INFINITY-CASTLE-165-176"
-        },
-        {
-          "character_id": "STARK",
-          "display_name": "Stark",
-          "evidence_count": 5,
-          "evidence_types": {
-            "secondary": 5
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "FRIEREN-MANGA-V14-STARK-STANDARD"
-        },
-        {
-          "character_id": "YAMI",
-          "display_name": "Yami Sukehiro",
-          "evidence_count": 5,
-          "evidence_types": {
-            "secondary": 5
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BC-MANGA-YAMI-374-376-V1"
         }
       ],
       "registered": {
-        "evidence_rows": 286,
+        "evidence_rows": 336,
         "evidence_types": {
           "official_summary": 65,
           "primary": 10,
-          "secondary": 211
+          "secondary": 261
         },
-        "facet_coverage_mean": 0.693,
-        "fighters": 43,
+        "facet_coverage_mean": 0.736,
+        "fighters": 50,
         "primary_rows": 10,
         "with_primary": 5,
-        "without_primary": 38,
+        "without_primary": 45,
         "without_vulnerability": 11
       }
     },
@@ -2369,7 +2246,7 @@
       {
         "matchup_family": "Frieren's party vs. Infinity Castle",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: Frieren, Fern and Stark, Muzan and Infinity Castle faction \u2014 extract individual member dossiers,  Fern/Stark and Kokushibo/Doma/Nakime/Kaigaku member dossiers extracted opponent-neutral 2026-12-26, unregistered awaiting Cody verdict (Frieren/Muzan/Akaza already registered); background demons are not a fighter, quorum and Nakime castle-as-surface are Cody rulings. then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
+        "triage": "TEAM_FACTION: Frieren, Fern and Stark, Muzan and Infinity Castle faction \u2014 extract individual member dossiers,  Fern/Stark and Kokushibo/Doma/Nakime/Kaigaku member dossiers registered candidate-grade by Cody verdict 2026-12-26 (Frieren/Muzan/Akaza already registered); background demons are not a fighter, quorum and Nakime castle-as-surface remain Cody rulings for team composition. then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 3
       },
       {
@@ -2875,17 +2752,17 @@
     ]
   },
   "counts": {
-    "awaiting_registration": 7,
+    "awaiting_registration": 0,
     "battles": 3,
     "contracts": 22,
     "dossier_fighters": 50,
     "recovered_candidate_requests": 32,
     "replays": 13,
-    "roster": 43
+    "roster": 50
   },
-  "generated_at": "2026-12-27T03:07:41Z",
+  "generated_at": "2026-12-27T03:26:10Z",
   "owner": "box-o-battles",
-  "owner_commit": "d7e857b54ebb0a84e78cc4fc05b9627338b2dd70",
+  "owner_commit": "f8b2812f7b550ca5962190ab64a4d6c187782383",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
@@ -2923,7 +2800,7 @@
             "zoltraak"
           ]
         },
-        "simulation_id": "GENERIC-FRIEREN-VS-ENDEAVOR:4f4b8051916c:simulation:a03361f954de",
+        "simulation_id": "GENERIC-FRIEREN-VS-ENDEAVOR:501b7a53eabf:simulation:85500079bb94",
         "source_battle_id": "BOB-0001-FRIEREN-ENDEAVOR",
         "winner": "Frieren",
         "winner_changed": false
@@ -2952,7 +2829,7 @@
             "dragonfire"
           ]
         },
-        "simulation_id": "GENERIC-KONG-VS-SMAUG:3809002bb0eb:simulation:7f96c96cdb4d",
+        "simulation_id": "GENERIC-KONG-VS-SMAUG:28c84f3298f7:simulation:a9bbec62825a",
         "source_battle_id": "BOB-0002-MONSTERVERSE-KONG-SMAUG",
         "winner": "MonsterVerse Kong",
         "winner_changed": false
@@ -2982,7 +2859,7 @@
             "lightsaber"
           ]
         },
-        "simulation_id": "GENERIC-VADER-VS-SAURON:04d1e5939bf9:simulation:fdbb3534540d",
+        "simulation_id": "GENERIC-VADER-VS-SAURON:1694e13d1e16:simulation:882aa6b67f48",
         "source_battle_id": "BOB-0003-DARTH-VADER-MOVIE-SAURON",
         "winner": "Darth Vader",
         "winner_changed": false
@@ -3130,7 +3007,7 @@
             "ice_sword"
           ]
         },
-        "simulation_id": "GENERIC-FRIEREN-VS-NIGHT-KING:bcbf37b6f729:simulation:d79c6f44fe02",
+        "simulation_id": "GENERIC-FRIEREN-VS-NIGHT-KING:810b93f6888e:simulation:0ef498676845",
         "source_battle_id": null,
         "winner": "Frieren",
         "winner_changed": false
@@ -3219,7 +3096,7 @@
             "vice_grip"
           ]
         },
-        "simulation_id": "GENERIC-JACK-HANMA-VS-KAORU-HANAYAMA:cf23e1573de3:simulation:a9476b052516",
+        "simulation_id": "GENERIC-JACK-HANMA-VS-KAORU-HANAYAMA:9616a6dc836d:simulation:b9d5638f7efe",
         "source_battle_id": null,
         "winner": "Jack Hanma",
         "winner_changed": false
@@ -3366,7 +3243,7 @@
       "character_id": "BEN-TENNYSON-OV",
       "defense_count": 1,
       "display_name": "Ben Tennyson (Omniverse, no Alien X)",
-      "evidence_count": 5,
+      "evidence_count": 8,
       "mechanism_count": 3,
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
@@ -3423,11 +3300,22 @@
       "character_id": "DEMON-KING-MELIODAS-POSSESSED",
       "defense_count": 1,
       "display_name": "Demon King (Meliodas vessel)",
-      "evidence_count": 5,
+      "evidence_count": 8,
       "mechanism_count": 2,
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
       "version_id": "NNT-MANGA-CH300-305-DK-POSSESSED-MELIODAS",
+      "vulnerability_count": 3
+    },
+    {
+      "character_id": "DOMA",
+      "defense_count": 1,
+      "display_name": "Doma (Upper Rank Two)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "DEMON-SLAYER-MANGA-DOMA-INFINITY-CASTLE-PRE-POISON",
       "vulnerability_count": 3
     },
     {
@@ -3470,10 +3358,21 @@
       "vulnerability_count": 3
     },
     {
+      "character_id": "FERN",
+      "defense_count": 1,
+      "display_name": "Fern",
+      "evidence_count": 5,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "FRIEREN-MANGA-V14-FERN-STANDARD",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "FRIEREN",
       "defense_count": 1,
       "display_name": "Frieren",
-      "evidence_count": 5,
+      "evidence_count": 8,
       "mechanism_count": 3,
       "research_state": "LEGACY_DERIVED_CANDIDATE",
       "source_battle_ids": [
@@ -3519,7 +3418,7 @@
       "character_id": "ICHIGO-TYBW",
       "defense_count": 1,
       "display_name": "Ichigo Kurosaki (TYBW)",
-      "evidence_count": 5,
+      "evidence_count": 8,
       "mechanism_count": 2,
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
@@ -3530,7 +3429,7 @@
       "character_id": "JACK-HANMA",
       "defense_count": 1,
       "display_name": "Jack Hanma",
-      "evidence_count": 5,
+      "evidence_count": 8,
       "mechanism_count": 3,
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
@@ -3546,6 +3445,17 @@
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
       "version_id": "DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER",
+      "vulnerability_count": 3
+    },
+    {
+      "character_id": "KAIGAKU",
+      "defense_count": 1,
+      "display_name": "Kaigaku (Upper Rank Six)",
+      "evidence_count": 4,
+      "mechanism_count": 2,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "DEMON-SLAYER-MANGA-KAIGAKU-INFINITY-CASTLE-144-146",
       "vulnerability_count": 3
     },
     {
@@ -3581,6 +3491,17 @@
         "BOB-0013-KNULL-VS-BATMAN-WHO-LAUGHS"
       ],
       "version_id": "KNULL-EARTH-616-KING-IN-BLACK-INTRINSIC-NO-ALL-BLACK",
+      "vulnerability_count": 3
+    },
+    {
+      "character_id": "KOKUSHIBO",
+      "defense_count": 1,
+      "display_name": "Kokushibo (Upper Rank One)",
+      "evidence_count": 5,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "DEMON-SLAYER-MANGA-KOKUSHIBO-INFINITY-CASTLE-165-176",
       "vulnerability_count": 3
     },
     {
@@ -3645,6 +3566,17 @@
       "vulnerability_count": 2
     },
     {
+      "character_id": "NAKIME",
+      "defense_count": 1,
+      "display_name": "Nakime (Upper Rank Four)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "DEMON-SLAYER-MANGA-NAKIME-INFINITY-CASTLE-164-181",
+      "vulnerability_count": 3
+    },
+    {
       "character_id": "REZE",
       "defense_count": 1,
       "display_name": "Reze",
@@ -3672,7 +3604,7 @@
       "character_id": "SAURON",
       "defense_count": 2,
       "display_name": "Sauron",
-      "evidence_count": 5,
+      "evidence_count": 6,
       "mechanism_count": 3,
       "research_state": "LEGACY_DERIVED_CANDIDATE",
       "source_battle_ids": [
@@ -3718,7 +3650,7 @@
       "character_id": "SMAUG",
       "defense_count": 2,
       "display_name": "Smaug",
-      "evidence_count": 5,
+      "evidence_count": 7,
       "mechanism_count": 2,
       "research_state": "LEGACY_DERIVED_CANDIDATE",
       "source_battle_ids": [
@@ -3726,6 +3658,17 @@
       ],
       "version_id": "SMAUG-PETER-JACKSON-FILM-FULL-HEALTH",
       "vulnerability_count": 1
+    },
+    {
+      "character_id": "STARK",
+      "defense_count": 1,
+      "display_name": "Stark",
+      "evidence_count": 5,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "FRIEREN-MANGA-V14-STARK-STANDARD",
+      "vulnerability_count": 2
     },
     {
       "character_id": "SUNG-JINWOO-S1-END",
@@ -3800,6 +3743,17 @@
       "source_battle_ids": [],
       "version_id": "ULQUIORRA-MANGA-SEGUNDA-ETAPA-HEALTHY",
       "vulnerability_count": 3
+    },
+    {
+      "character_id": "YAMI",
+      "defense_count": 1,
+      "display_name": "Yami Sukehiro",
+      "evidence_count": 5,
+      "mechanism_count": 4,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BC-MANGA-YAMI-374-376-V1",
+      "vulnerability_count": 2
     }
   ],
   "schema_version": "arbiter.public-bundle.v0.1"
