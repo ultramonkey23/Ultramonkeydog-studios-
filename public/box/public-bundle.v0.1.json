@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "3a177acba40c1285c0c92e27103011ec6e4aba7cf92ed0f70e0d319d975992ff",
+  "bundle_sha256": "b0572d33bdc2a2fcb92602d850e5443537ef7572fdf849992f2efc33d524a803",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -915,7 +915,78 @@
   ],
   "corpus": {
     "authority": "CANDIDATE_CENSUS_ONLY_NO_PROMOTION",
-    "awaiting_registration": [],
+    "awaiting_registration": [
+      {
+        "character_id": "CONQUEST-IMAGE-COMIC",
+        "defense_count": 3,
+        "display_name": "Conquest (Invincible comics)",
+        "evidence_count": 6,
+        "evidence_types": {
+          "secondary": 6
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "mechanism_count": 3,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72",
+        "vulnerability_count": 4
+      },
+      {
+        "character_id": "FUSED-ZAMASU-DBS-ANIME",
+        "defense_count": 3,
+        "display_name": "Fused Zamasu (DBS anime)",
+        "evidence_count": 7,
+        "evidence_types": {
+          "official_summary": 2,
+          "secondary": 5
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "mechanism_count": 4,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "DBS-ANIME-EP64-67-POTARA-MERGED",
+        "vulnerability_count": 3
+      },
+      {
+        "character_id": "JIREN-DBS-ANIME-TOP-PEAK",
+        "defense_count": 2,
+        "display_name": "Jiren (Tournament of Power peak)",
+        "evidence_count": 6,
+        "evidence_types": {
+          "official_summary": 2,
+          "secondary": 4
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "mechanism_count": 3,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER",
+        "vulnerability_count": 3
+      },
+      {
+        "character_id": "SUKUNA-HEIAN-20",
+        "defense_count": 3,
+        "display_name": "Ryomen Sukuna (20-finger Heian)",
+        "evidence_count": 7,
+        "evidence_types": {
+          "secondary": 7
+        },
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "mechanism_count": 4,
+        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
+        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
+        "version_id": "JJK-MANGA-HEIAN-INCARNATE-FULL-POWER",
+        "vulnerability_count": 3
+      }
+    ],
     "candidate_casefiles": [
       {
         "evidence_count": 16,
@@ -1536,18 +1607,23 @@
     ],
     "counts": {
       "assembly_sidecars": 3,
-      "awaiting_registration": 0,
+      "awaiting_registration": 4,
+      "awaiting_with_primary_evidence": 0,
       "candidate_casefiles": 39,
       "candidate_casefiles_baseline": 15,
       "candidate_casefiles_sensitivity": 24,
       "candidate_requests_total": 39,
-      "dossier_fighters": 39,
+      "dossier_fighters": 43,
+      "evidence_rows_total": 247,
       "historical_needs_fresh_redo": 5,
       "historical_reports": 12,
+      "primary_evidence_rows": 10,
       "ready_for_cody_verdict": 0,
       "recovered_candidate_requests": 32,
       "recovered_families": 9,
       "registered_matrix_fighters": 39,
+      "registered_with_primary_evidence": 5,
+      "registered_without_primary_evidence": 34,
       "team_faction_packets": 11,
       "tier2_candidates": 0
     },
@@ -1657,29 +1733,521 @@
       }
     ],
     "law": "Candidates cannot self-promote. Registration is a deliberate human-reviewed feat commit; this queue prepares Cody's verdict and promotes nothing.",
+    "primary_evidence_census": {
+      "all_dossier_fighters": {
+        "evidence_rows": 247,
+        "evidence_types": {
+          "official_summary": 65,
+          "primary": 10,
+          "secondary": 172
+        },
+        "facet_coverage_mean": 0.693,
+        "fighters": 43,
+        "primary_rows": 10,
+        "with_primary": 5,
+        "without_primary": 38,
+        "without_vulnerability": 11
+      },
+      "authority": "CALIBRATION_DEBT_CENSUS_ONLY_NO_CALIBRATION_CLAIM",
+      "awaiting_registration": {
+        "evidence_rows": 26,
+        "evidence_types": {
+          "official_summary": 4,
+          "secondary": 22
+        },
+        "facet_coverage_mean": 0.875,
+        "fighters": 4,
+        "primary_rows": 0,
+        "with_primary": 0,
+        "without_primary": 4,
+        "without_vulnerability": 0
+      },
+      "blockers": [
+        "no reviewed adjudication set to calibrate against",
+        "primary panel/scene evidence owed for every fighter without a primary row",
+        "math_tuning dual-run is candidate-only and cannot self-promote to calibration authority"
+      ],
+      "calibration_state": "UNCALIBRATED_NO_REVIEWED_ADJUDICATION_SET",
+      "law": "Scores are uncalibrated analyst priors. Calibration requires primary panel/scene evidence per fighter plus a reviewed adjudication set; neither exists yet, so no score, margin or win outlook may be presented as calibrated.",
+      "primary_extraction_queue": [
+        {
+          "character_id": "BATTLE-BEAST-NTH-MACE",
+          "display_name": "Battle Beast with Hawkman's Mace",
+          "evidence_count": 3,
+          "evidence_types": {
+            "official_summary": 1,
+            "secondary": 2
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BATTLE-BEAST-INVINCIBLE-COMIC-HEALTHY-NTH-MACE"
+        },
+        {
+          "character_id": "ESCANOR",
+          "display_name": "Escanor",
+          "evidence_count": 3,
+          "evidence_types": {
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "ESCANOR-MANGA-ENDGAME-THE-ONE-RHITTA"
+        },
+        {
+          "character_id": "MUMM-RA",
+          "display_name": "Mumm-Ra",
+          "evidence_count": 3,
+          "evidence_types": {
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "MUMM-RA-1985-POST-LIVES-EVER-LIVING"
+        },
+        {
+          "character_id": "REZE",
+          "display_name": "Reze",
+          "evidence_count": 3,
+          "evidence_types": {
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "REZE-MANGA-BOMB-GIRL-ARC-HEALTHY"
+        },
+        {
+          "character_id": "BANG-MA",
+          "display_name": "Silver Fang (Bang)",
+          "evidence_count": 3,
+          "evidence_types": {
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "OPM-MANGA-MONSTER-ASSOCIATION-BANG"
+        },
+        {
+          "character_id": "NIGHT-KING",
+          "display_name": "The Night King",
+          "evidence_count": 3,
+          "evidence_types": {
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "NIGHT-KING-HBO-S8-SOLO"
+        },
+        {
+          "character_id": "AANG",
+          "display_name": "Aang",
+          "evidence_count": 4,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 2
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "AANG-ATLA-FINALE-AVATAR-STATE"
+        },
+        {
+          "character_id": "AKAZA",
+          "display_name": "Akaza",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "AKAZA-INFINITY-CASTLE-PEAK-BEFORE-SURRENDER"
+        },
+        {
+          "character_id": "ALLMIGHT-USJ",
+          "display_name": "All Might (USJ era)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "MHA-USJ-ALLMIGHT-INJURED-OFA"
+        },
+        {
+          "character_id": "ENDEAVOR",
+          "display_name": "Endeavor",
+          "evidence_count": 4,
+          "evidence_types": {
+            "official_summary": 1,
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "ENDEAVOR-PEAK-HEALTHY-STANDARD"
+        },
+        {
+          "character_id": "HAL-JORDAN-GL",
+          "display_name": "Green Lantern (Hal Jordan)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "DC-MAINLINE-HAL-STANDARD-GREEN-RING"
+        },
+        {
+          "character_id": "KAORU-HANAYAMA",
+          "display_name": "Kaoru Hanayama",
+          "evidence_count": 4,
+          "evidence_types": {
+            "official_summary": 1,
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BAKI-RAHEN-HANAYAMA-PRE-JACK-V5"
+        },
+        {
+          "character_id": "KENPACHI-ZARAKI",
+          "display_name": "Kenpachi Zaraki",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-TYBW-BANKAI-669-670-V1"
+        },
+        {
+          "character_id": "BEN-TENNYSON-OV",
+          "display_name": "Ben Tennyson (Omniverse, no Alien X)",
+          "evidence_count": 5,
+          "evidence_types": {
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BEN10-OMNIVERSE-16-END-SERIES-NO-ALIEN-X"
+        },
+        {
+          "character_id": "DEMON-KING-MELIODAS-POSSESSED",
+          "display_name": "Demon King (Meliodas vessel)",
+          "evidence_count": 5,
+          "evidence_types": {
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "NNT-MANGA-CH300-305-DK-POSSESSED-MELIODAS"
+        },
+        {
+          "character_id": "FRIEREN",
+          "display_name": "Frieren",
+          "evidence_count": 5,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "FRIEREN-MANGA-V14-STANDARD"
+        },
+        {
+          "character_id": "ICHIGO-TYBW",
+          "display_name": "Ichigo Kurosaki (TYBW)",
+          "evidence_count": 5,
+          "evidence_types": {
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-CH676-684-TRUE-ZANGETSU"
+        },
+        {
+          "character_id": "JACK-HANMA",
+          "display_name": "Jack Hanma",
+          "evidence_count": 5,
+          "evidence_types": {
+            "official_summary": 3,
+            "secondary": 2
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BAKI-RAHEN-JACK-PRE-HANAYAMA-V5"
+        },
+        {
+          "character_id": "SAURON",
+          "display_name": "Sauron",
+          "evidence_count": 5,
+          "evidence_types": {
+            "official_summary": 1,
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SAURON-PJ-LAST-ALLIANCE-RINGED-ARMORED"
+        },
+        {
+          "character_id": "LUCIFERO",
+          "display_name": "Lucifero",
+          "evidence_count": 6,
+          "evidence_types": {
+            "official_summary": 1,
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BC-SPADE-LUCIFERO-HALF-MANIFEST-317-329-V1"
+        },
+        {
+          "character_id": "MUZAN",
+          "display_name": "Muzan Kibutsuji",
+          "evidence_count": 6,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "MUZAN-MANGA-PRIME-UNPOISONED-COMBAT"
+        },
+        {
+          "character_id": "SUNG-JINWOO-S1-END",
+          "display_name": "Sung Jin-Woo",
+          "evidence_count": 6,
+          "evidence_types": {
+            "official_summary": 3,
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SUNG-JINWOO-ANIME-S1-END-NO-SUMMONS-V1"
+        },
+        {
+          "character_id": "ASTA",
+          "display_name": "Asta (manga finale)",
+          "evidence_count": 7,
+          "evidence_types": {
+            "secondary": 7
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BC-MANGA-FINAL-ASTA-387-391-V1"
+        },
+        {
+          "character_id": "BLUE-BEETLE-JAIME",
+          "display_name": "Blue Beetle",
+          "evidence_count": 7,
+          "evidence_types": {
+            "official_summary": 3,
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "JAIME-NEW-EARTH-THROUGH-BB25"
+        },
+        {
+          "character_id": "ULQUIORRA",
+          "display_name": "Ulquiorra Cifer",
+          "evidence_count": 7,
+          "evidence_types": {
+            "secondary": 7
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "ULQUIORRA-MANGA-SEGUNDA-ETAPA-HEALTHY"
+        },
+        {
+          "character_id": "ETRIGAN",
+          "display_name": "Etrigan the Demon",
+          "evidence_count": 8,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 6
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "ETRIGAN-POST-CRISIS-1987-STANDARD-SUMMONED"
+        },
+        {
+          "character_id": "GUYVER-I",
+          "display_name": "Guyver I",
+          "evidence_count": 8,
+          "evidence_types": {
+            "secondary": 8
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SHO-MANGA-BASE-THROUGH-CH129"
+        },
+        {
+          "character_id": "KNULL",
+          "display_name": "Knull",
+          "evidence_count": 8,
+          "evidence_types": {
+            "official_summary": 5,
+            "secondary": 3
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "KNULL-EARTH-616-KING-IN-BLACK-INTRINSIC-NO-ALL-BLACK"
+        },
+        {
+          "character_id": "MELIODAS-AWAKENED",
+          "display_name": "Meliodas (awakened true magic)",
+          "evidence_count": 9,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 7
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "NNT-MANGA-SELF-AWAKENED-PRE-SACRIFICE-332-V1"
+        },
+        {
+          "character_id": "SHANKS",
+          "display_name": "Shanks",
+          "evidence_count": 9,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 7
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SHANKS-MANGA-ADULT-THROUGH-1079"
+        },
+        {
+          "character_id": "THRAGG",
+          "display_name": "Thragg",
+          "evidence_count": 9,
+          "evidence_types": {
+            "official_summary": 5,
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "THRAGG-INVINCIBLE-COMIC-PEAK-STANDARD-SOLO"
+        },
+        {
+          "character_id": "BATMAN-WHO-LAUGHS",
+          "display_name": "The Batman Who Laughs",
+          "evidence_count": 10,
+          "evidence_types": {
+            "official_summary": 5,
+            "secondary": 5
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BATMAN-WHO-LAUGHS-BASE-STANDARD-GEAR-NO-PREP"
+        },
+        {
+          "character_id": "THING-616-STD",
+          "display_name": "The Thing (Ben Grimm)",
+          "evidence_count": 10,
+          "evidence_types": {
+            "official_summary": 4,
+            "secondary": 6
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "THING-EARTH-616-ROCKY-BASE-2026-11"
+        },
+        {
+          "character_id": "BATTLE-BEAST-INV-STD",
+          "display_name": "Battle Beast (Thokk, native mace)",
+          "evidence_count": 12,
+          "evidence_types": {
+            "official_summary": 6,
+            "secondary": 6
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BATTLE-BEAST-INVINCIBLE-HEALTHY-NATIVE-MACE-2026-11"
+        },
+        {
+          "character_id": "CONQUEST-IMAGE-COMIC",
+          "display_name": "Conquest (Invincible comics)",
+          "evidence_count": 6,
+          "evidence_types": {
+            "secondary": 6
+          },
+          "registered": false,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72"
+        },
+        {
+          "character_id": "JIREN-DBS-ANIME-TOP-PEAK",
+          "display_name": "Jiren (Tournament of Power peak)",
+          "evidence_count": 6,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 4
+          },
+          "registered": false,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER"
+        },
+        {
+          "character_id": "FUSED-ZAMASU-DBS-ANIME",
+          "display_name": "Fused Zamasu (DBS anime)",
+          "evidence_count": 7,
+          "evidence_types": {
+            "official_summary": 2,
+            "secondary": 5
+          },
+          "registered": false,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "DBS-ANIME-EP64-67-POTARA-MERGED"
+        },
+        {
+          "character_id": "SUKUNA-HEIAN-20",
+          "display_name": "Ryomen Sukuna (20-finger Heian)",
+          "evidence_count": 7,
+          "evidence_types": {
+            "secondary": 7
+          },
+          "registered": false,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "JJK-MANGA-HEIAN-INCARNATE-FULL-POWER"
+        }
+      ],
+      "registered": {
+        "evidence_rows": 221,
+        "evidence_types": {
+          "official_summary": 61,
+          "primary": 10,
+          "secondary": 150
+        },
+        "facet_coverage_mean": 0.674,
+        "fighters": 39,
+        "primary_rows": 10,
+        "with_primary": 5,
+        "without_primary": 34,
+        "without_vulnerability": 11
+      }
+    },
     "recovered_families": [
       {
         "matchup_family": "Knull vs. Fused Zamasu",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal (KNULL-KING-IN-BLACK-616-FULL), opposite registered intrinsic/no-All-Black lock; unregistered blocks KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL, FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED need opponent-neutral dossiers and a Cody version decision; assumed routes stay counterfactual sensitivity cases",
+        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal (KNULL-KING-IN-BLACK-616-FULL), opposite registered intrinsic/no-All-Black lock; unregistered blocks KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL, FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED opponent-neutral dossiers extracted 2026-12-26 for Fused Zamasu/Jiren (unregistered, awaiting verdict); full-arsenal Knull dossier still needs a Cody version decision before extraction/registration; assumed routes stay counterfactual sensitivity cases",
         "variants": 5
       },
       {
         "matchup_family": "Ten Commandments vs. Espada",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: Ten Commandments, Espada \u2014 extract individual member dossiers, then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
+        "triage": "TEAM_FACTION: Ten Commandments, Espada \u2014 extract individual member dossiers,  then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 5
       },
       {
         "matchup_family": "Guardians of the Galaxy vs. Conquest",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: Guardians of the Galaxy Vol.3 post-credits team, Conquest (Invincible comics), Extended Vol.3 movie ensemble with Adam (hypothetical) \u2014 extract individual member dossiers, then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
+        "triage": "TEAM_FACTION: Guardians of the Galaxy Vol.3 post-credits team, Conquest (Invincible comics), Extended Vol.3 movie ensemble with Adam (hypothetical) \u2014 extract individual member dossiers,  Conquest solo dossier extracted 2026-12-26 (unregistered); Guardians member dossiers still owed. then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 4
       },
       {
         "matchup_family": "Knull vs. Jiren",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal (KNULL-KING-IN-BLACK-616-FULL), opposite registered intrinsic/no-All-Black lock; unregistered blocks KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL, JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER need opponent-neutral dossiers and a Cody version decision; assumed routes stay counterfactual sensitivity cases",
+        "triage": "VERSION_LOCK_CONFLICT: recovered Knull is full-arsenal (KNULL-KING-IN-BLACK-616-FULL), opposite registered intrinsic/no-All-Black lock; unregistered blocks KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL, JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER opponent-neutral dossiers extracted 2026-12-26 for Fused Zamasu/Jiren (unregistered, awaiting verdict); full-arsenal Knull dossier still needs a Cody version decision before extraction/registration; assumed routes stay counterfactual sensitivity cases",
         "variants": 4
       },
       {
@@ -1691,7 +2259,7 @@
       {
         "matchup_family": "Frieren's party vs. Infinity Castle",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: Frieren, Fern and Stark, Muzan and Infinity Castle faction \u2014 extract individual member dossiers, then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
+        "triage": "TEAM_FACTION: Frieren, Fern and Stark, Muzan and Infinity Castle faction \u2014 extract individual member dossiers,  then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 3
       },
       {
@@ -1703,7 +2271,7 @@
       {
         "matchup_family": "Sukuna vs. U.S. military",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "CHARACTER_VS_INSTITUTION: 20-Finger Sukuna, U.S. military \u2014 Sukuna solo dossier is extractable, U.S. military is a scenario/force-structure problem, not fighter registration; access-granted variant stays counterfactual",
+        "triage": "CHARACTER_VS_INSTITUTION: 20-Finger Sukuna, U.S. military \u2014 Sukuna solo dossier extracted 2026-12-26 (unregistered, awaiting Cody verdict), U.S. military is a scenario/force-structure problem, not fighter registration; access-granted variant stays counterfactual",
         "variants": 3
       },
       {
@@ -2201,17 +2769,17 @@
     ]
   },
   "counts": {
-    "awaiting_registration": 0,
+    "awaiting_registration": 4,
     "battles": 3,
     "contracts": 22,
-    "dossier_fighters": 39,
+    "dossier_fighters": 43,
     "recovered_candidate_requests": 32,
     "replays": 13,
     "roster": 39
   },
-  "generated_at": "2026-12-27T00:25:30Z",
+  "generated_at": "2026-12-27T00:44:40Z",
   "owner": "box-o-battles",
-  "owner_commit": "281d4b6c6f72b53b160fda138213affd40bc90f7",
+  "owner_commit": "a3fc9c4066d60f4ff3f245d6563d2633b2999f43",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",

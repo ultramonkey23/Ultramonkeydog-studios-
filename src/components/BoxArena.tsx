@@ -141,6 +141,12 @@ type PublicBundle = {
       candidate_casefiles: number; candidate_casefiles_baseline: number;
       candidate_casefiles_sensitivity: number; team_faction_packets: number };
     awaiting_registration: CorpusAwaiting[];
+    primary_evidence_census?: {
+      calibration_state: string; law: string;
+      registered: { fighters: number; with_primary: number; without_primary: number;
+        evidence_rows: number; primary_rows: number };
+      awaiting_registration: { fighters: number; with_primary: number };
+    };
     recovered_families: CorpusFamily[];
     candidate_casefiles?: CorpusCasefile[];
     team_faction_packets?: CorpusPacket[];
@@ -777,6 +783,16 @@ export default function BoxArena() {
             The wider Box — {corpus.counts.dossier_fighters} dossier fighters, {corpus.counts.awaiting_registration} awaiting registration
           </h4>
           <p className="mt-2 text-sm leading-6 text-zinc-400">{corpus.law}</p>
+          {corpus.primary_evidence_census && (
+            <p className="mt-2 text-xs leading-5 text-zinc-500">
+              Primary-evidence census: {corpus.primary_evidence_census.registered.with_primary} of{" "}
+              {corpus.primary_evidence_census.registered.fighters} registered fighters have a primary
+              panel/scene row ({corpus.primary_evidence_census.registered.primary_rows} of{" "}
+              {corpus.primary_evidence_census.registered.evidence_rows} evidence rows);{" "}
+              {corpus.primary_evidence_census.registered.without_primary} owe extraction.{" "}
+              {corpus.primary_evidence_census.law}
+            </p>
+          )}
           <div className="mt-3 grid gap-3 sm:grid-cols-2">
             {corpus.awaiting_registration.map((f) => (
               <article key={f.character_id} className="rounded-lg border border-white/10 p-3">

@@ -59,7 +59,7 @@ export const BOX_FRONT_DOOR = {
   // October matrix can never silently present as the current engine again.
   pin: {
     ownerCommit: "cc334113388589908a4090071eb379f604b0ace4",
-    bundleOwnerCommit: "281d4b6c6f72b53b160fda138213affd40bc90f7",
+    bundleOwnerCommit: "a3fc9c4066d60f4ff3f245d6563d2633b2999f43",
     fighters: 39,
     pairings: 741,
     arenas: 3,
@@ -75,12 +75,12 @@ export const BOX_FRONT_DOOR = {
   // self-promote; ChatGPT-history recovery may add more.
   corpus: {
     registeredMatrixFighters: 39,
-    dossierFighters: 39,
-    awaitingRegistration: [],
+    dossierFighters: 43,
+    awaitingRegistration: ["Fused Zamasu", "Jiren", "Ryomen Sukuna", "Conquest"],
     driveReports: 12,
     recoveredRequests: 32,
     candidateBattles: 5,
-    note: "39 is the registered matrix, not the whole Box. Tier-2 Guyver I, Blue Beetle, Ulquiorra, Shanks, the Thing, and standard native-mace Battle Beast registered 2026-12-26 at truthful candidate grade — chapter/issue-located secondary evidence, vulnerabilities and version locks recorded, primary panels still owed, picker shows research state. Wider corpus: 12 Drive reports, 32 recovered requests across 9 families (team factions and Knull version conflicts triaged, not registered), 39 candidate casefiles (15 baseline, 24 sensitivity/counterfactual variants — cases, not fighters), 11 team/faction verdict packets awaiting Cody (Ten Commandments/Espada, Guardians/Conquest, Frieren/Infinity Castle, Sukuna/institution, Knull version locks, fresh duos, 3 assembly sidecars), 60+ named fighters. Nobody self-promotes into the arena.",
+    note: "39 is the registered matrix, not the whole Box. Tier-2 Guyver I, Blue Beetle, Ulquiorra, Shanks, the Thing, and standard native-mace Battle Beast registered 2026-12-26 at truthful candidate grade — chapter/issue-located secondary evidence, vulnerabilities and version locks recorded, primary panels still owed, picker shows research state. Wider corpus: 12 Drive reports, 32 recovered requests across 9 families (team factions and Knull version conflicts triaged, not registered), 39 candidate casefiles (15 baseline, 24 sensitivity/counterfactual variants — cases, not fighters), 11 team/faction verdict packets awaiting Cody (Ten Commandments/Espada, Guardians/Conquest, Frieren/Infinity Castle, Sukuna/institution, Knull version locks, fresh duos, 3 assembly sidecars), 60+ named fighters. Extracted 2026-12-26, awaiting Cody verdict and NOT in the arena: Fused Zamasu, Jiren, Ryomen Sukuna, Conquest (opponent-neutral dossiers, issue/episode-located evidence, primary panels still owed). Primary-evidence census: only 5 of 39 registered fighters have a primary panel/scene row (10 of 221 evidence rows); scores stay uncalibrated until primary extraction plus a reviewed adjudication set. Nobody self-promotes into the arena.",
   },
   kicker: "An interactive fight room · Savage Crown leads, this is the argument pit",
   intro:
