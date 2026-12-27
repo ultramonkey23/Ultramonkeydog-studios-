@@ -192,16 +192,23 @@ function Picker({
   onChange: (key: string) => void;
 }) {
   const chosen = roster.find((entry) => entry.dossier_key === value);
+  const [query, setQuery] = useState("");
+  const visible = roster.filter((entry) =>
+    entry.display_name.toLowerCase().includes(query.trim().toLowerCase()) ||
+    entry.dossier_key === value);
   return (
     <div className="flex-1 rounded-xl border border-white/10 bg-black/35 p-4">
-      <p className="font-mono text-[9px] font-black uppercase tracking-[0.16em] text-zinc-500">{label}</p>
+      <p className="font-mono text-[10px] font-black uppercase tracking-[0.16em] text-zinc-400">{label}</p>
+      <input value={query} onChange={(e) => setQuery(e.target.value)}
+        placeholder={`Search ${roster.length} fighters…`} aria-label={`Search ${label}`}
+        className="mt-2 w-full rounded border border-white/10 bg-zinc-950 px-3 py-2 text-sm text-white outline-none focus:border-amber-400/60" />
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
         aria-label={label}
         className="mt-3 w-full rounded border border-white/15 bg-zinc-950 px-3 py-2 font-display text-lg font-black uppercase text-white outline-none focus:border-amber-400/60"
       >
-        {roster.map((entry) => (
+        {visible.map((entry) => (
           <option key={entry.dossier_key} value={entry.dossier_key} disabled={entry.dossier_key === exclude}>
             {entry.display_name}
           </option>
@@ -227,6 +234,12 @@ function Picker({
             <span>
               <b className="text-red-300">{chosen.vulnerability_count}</b> weaknesses
             </span>
+          </div>
+          <div className="mt-3" title="Evidence depth, not power">
+            <div className="h-1.5 overflow-hidden rounded-full bg-zinc-900">
+              <div className="h-full bg-teal-400/70" style={{ width: `${Math.min(100, chosen.evidence_count * 10)}%` }} />
+            </div>
+            <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.1em] text-zinc-600">evidence depth — not power</p>
           </div>
           {chosen.mechanisms.length > 0 && (
             <div className="mt-3 flex flex-wrap gap-1.5">
@@ -391,6 +404,73 @@ function RouteCard({ route }: { route: Route }) {
         })}
       </div>
     </article>
+  );
+}
+
+/**
+ * Roster explorer: 69 fighters is a census, not a dropdown. Search, sort by
+ * evidence depth, and tap a card into either corner. Every number is a
+ * matrix field; evidence depth is explicitly not a power ranking.
+ */
+function RosterExplorer({ roster, a, b, onPick }: {
+  roster: Fighter[]; a: string; b: string;
+  onPick: (key: string, corner: "a" | "b") => void;
+}) {
+  const [query, setQuery] = useState("");
+  const [sort, setSort] = useState<"name" | "evidence" | "mechanisms">("name");
+  const [corner, setCorner] = useState<"a" | "b">("a");
+  const rows = roster
+    .filter((e) => e.display_name.toLowerCase().includes(query.trim().toLowerCase()))
+    .slice()
+    .sort((x, y) => sort === "name" ? x.display_name.localeCompare(y.display_name)
+      : sort === "evidence" ? y.evidence_count - x.evidence_count
+      : y.mechanism_count - x.mechanism_count);
+  return (
+    <section className="mt-6 rounded-xl border border-white/10 bg-black/30 p-4">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h4 className="font-display text-lg font-black uppercase text-white">
+          The roster · {roster.length} candidate fighters
+        </h4>
+        <div className="flex flex-wrap gap-2">
+          {(["a", "b"] as const).map((c) => (
+            <button key={c} type="button" onClick={() => setCorner(c)}
+              className={`rounded border px-3 py-1.5 font-mono text-[10px] font-black uppercase ${corner === c ? "border-amber-400/60 bg-amber-400/10 text-amber-200" : "border-white/10 text-zinc-400"}`}>
+              Tap into {c === "a" ? "first" : "second"} corner
+            </button>
+          ))}
+          <select value={sort} onChange={(e) => setSort(e.target.value as typeof sort)}
+            aria-label="Sort roster" className="rounded border border-white/10 bg-zinc-950 px-2 py-1.5 text-xs text-zinc-300">
+            <option value="name">Name</option><option value="evidence">Evidence depth</option>
+            <option value="mechanisms">Mechanisms</option>
+          </select>
+        </div>
+      </div>
+      <input value={query} onChange={(e) => setQuery(e.target.value)}
+        placeholder="Search the roster…" aria-label="Search roster"
+        className="mt-3 w-full rounded border border-white/10 bg-zinc-950 px-3 py-2 text-sm text-white outline-none focus:border-amber-400/60" />
+      <p className="mt-2 text-xs text-zinc-500">Candidate-grade, not canon. Bars show evidence depth, never power.</p>
+      <div className="mt-3 grid max-h-96 gap-2 overflow-y-auto pr-1 sm:grid-cols-2 lg:grid-cols-3">
+        {rows.map((e) => {
+          const active = e.dossier_key === a || e.dossier_key === b;
+          return (
+            <button key={e.dossier_key} type="button" onClick={() => onPick(e.dossier_key, corner)}
+              className={`rounded-lg border p-3 text-left transition-colors ${active ? "border-amber-400/60 bg-amber-400/10" : "border-white/10 bg-zinc-950/60 hover:border-white/25"}`}>
+              <span className="flex items-center justify-between gap-2">
+                <b className="text-sm text-white">{e.display_name}</b>
+                {active && <span className="font-mono text-[9px] font-black uppercase text-amber-300">{e.dossier_key === a ? "First" : "Second"}</span>}
+              </span>
+              <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-zinc-900">
+                <span className="block h-full bg-teal-400/70" style={{ width: `${Math.min(100, e.evidence_count * 10)}%` }} />
+              </span>
+              <span className="mt-2 block font-mono text-[10px] text-zinc-500">
+                {e.evidence_count} evidence · {e.mechanism_count} mechanisms · {e.vulnerability_count} weaknesses
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      {rows.length === 0 && <p className="mt-3 text-sm text-zinc-500">No fighter matches that search.</p>}
+    </section>
   );
 }
 
@@ -559,6 +639,11 @@ export default function BoxArena() {
         <Picker label="Second fighter" roster={matrix.roster} value={b} exclude={a} onChange={setB} />
       </div>
 
+      {new Set(Object.values(arenaWinners).map((w) => w.winner)).size > 1 && (
+        <p className="mt-4 inline-block rounded border border-red-400/40 bg-red-400/10 px-3 py-1.5 font-mono text-[10px] font-black uppercase tracking-[0.12em] text-red-200">
+          Arena flips this fight — distance changes the winner
+        </p>
+      )}
       <div className="mt-4 flex flex-wrap gap-2">
         {matrix.arenas.map((entry) => {
           const active = entry.arena_id === arena;
@@ -588,63 +673,6 @@ export default function BoxArena() {
           );
         })}
       </div>
-
-      {calibration && (
-        <section className="mt-5 rounded-xl border border-blue-400/25 bg-blue-400/5 p-4">
-          <p className="font-mono text-[9px] font-black uppercase tracking-[0.14em] text-blue-200">
-            How often this approach agrees with earlier calls · {calibration.arena_id.replaceAll("_", " ")}
-          </p>
-          <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs text-zinc-300">
-            <span>
-              <b className="text-teal-300">
-                {calibration.agreements}/{calibration.measured_pairs}
-              </b>{" "}
-              same winner
-            </span>
-            <span>
-              <b className="text-red-300">{calibration.reversals}</b> reversal{calibration.reversals === 1 ? "" : "s"}
-            </span>
-            <span>
-              <b className="text-amber-300">
-                {calibration.margin_matches}/{calibration.measured_pairs}
-              </b>{" "}
-              same kind of win
-            </span>
-          </div>
-          <p className="mt-3 text-xs leading-5 text-zinc-400">
-            <strong className="text-blue-100">This checks whether the reasoning holds up against past calls. It does not make a winner certain.</strong>{" "}
-            {calibration.caveat}
-          </p>
-        </section>
-      )}
-
-
-      {comicCardLineage && (
-        <section className="mt-5 rounded-xl border border-violet-400/25 bg-violet-400/5 p-4">
-          <p className="font-mono text-[9px] font-black uppercase tracking-[0.14em] text-violet-200">
-            A past fight, revisited
-          </p>
-          <p className="mt-2 text-xs leading-5 text-zinc-300">{comicCardLineage.relationship}</p>
-          <div className="mt-3 grid gap-3 sm:grid-cols-2">
-            <div className="rounded border border-white/10 bg-black/25 p-3">
-              <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-zinc-500">Original call</p>
-              <p className="mt-1 font-mono text-xs text-zinc-300">
-                {comicCardLineage.card.status} · {comicCardLineage.card.math_spine_version ?? "unknown math"}
-              </p>
-            </div>
-            <div className="rounded border border-white/10 bg-black/25 p-3">
-              <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-zinc-500">Latest revisit</p>
-              <p className="mt-1 font-mono text-xs text-zinc-300">
-                {comicCardLineage.current_request.status} · {comicCardLineage.current_request.winner ?? "no winner"}
-                {comicCardLineage.current_request.margin ? ` · ${comicCardLineage.current_request.margin}` : ""}
-              </p>
-              <p className="mt-1 text-[11px] leading-4 text-zinc-500">
-                {comicCardLineage.current_request.math_spine_version ?? "No replay metadata"} · {comicCardLineage.current_request.calibration ?? "uncalibrated"}
-              </p>
-            </div>
-          </div>
-        </section>
-      )}
 
       {resolved ? (
         <div className="mt-5 space-y-4">
@@ -776,6 +804,69 @@ export default function BoxArena() {
       ) : (
         <p className="mt-5 text-sm text-zinc-500">No resolved matchup for that pairing.</p>
       )}
+
+      {calibration && (
+        <section className="mt-5 rounded-xl border border-blue-400/25 bg-blue-400/5 p-4">
+          <p className="font-mono text-[9px] font-black uppercase tracking-[0.14em] text-blue-200">
+            How often this approach agrees with earlier calls · {calibration.arena_id.replaceAll("_", " ")}
+          </p>
+          <div className="mt-3 flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs text-zinc-300">
+            <span>
+              <b className="text-teal-300">
+                {calibration.agreements}/{calibration.measured_pairs}
+              </b>{" "}
+              same winner
+            </span>
+            <span>
+              <b className="text-red-300">{calibration.reversals}</b> reversal{calibration.reversals === 1 ? "" : "s"}
+            </span>
+            <span>
+              <b className="text-amber-300">
+                {calibration.margin_matches}/{calibration.measured_pairs}
+              </b>{" "}
+              same kind of win
+            </span>
+          </div>
+          <p className="mt-3 text-xs leading-5 text-zinc-400">
+            <strong className="text-blue-100">This checks whether the reasoning holds up against past calls. It does not make a winner certain.</strong>{" "}
+            {calibration.caveat}
+          </p>
+        </section>
+      )}
+
+
+      {comicCardLineage && (
+        <section className="mt-5 rounded-xl border border-violet-400/25 bg-violet-400/5 p-4">
+          <p className="font-mono text-[9px] font-black uppercase tracking-[0.14em] text-violet-200">
+            A past fight, revisited
+          </p>
+          <p className="mt-2 text-xs leading-5 text-zinc-300">{comicCardLineage.relationship}</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            <div className="rounded border border-white/10 bg-black/25 p-3">
+              <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-zinc-500">Original call</p>
+              <p className="mt-1 font-mono text-xs text-zinc-300">
+                {comicCardLineage.card.status} · {comicCardLineage.card.math_spine_version ?? "unknown math"}
+              </p>
+            </div>
+            <div className="rounded border border-white/10 bg-black/25 p-3">
+              <p className="font-mono text-[9px] uppercase tracking-[0.1em] text-zinc-500">Latest revisit</p>
+              <p className="mt-1 font-mono text-xs text-zinc-300">
+                {comicCardLineage.current_request.status} · {comicCardLineage.current_request.winner ?? "no winner"}
+                {comicCardLineage.current_request.margin ? ` · ${comicCardLineage.current_request.margin}` : ""}
+              </p>
+              <p className="mt-1 text-[11px] leading-4 text-zinc-500">
+                {comicCardLineage.current_request.math_spine_version ?? "No replay metadata"} · {comicCardLineage.current_request.calibration ?? "uncalibrated"}
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
+
+      <RosterExplorer roster={matrix.roster} a={a} b={b}
+        onPick={(key, corner) => {
+          if (corner === "a") { if (key === b) setB(a); setA(key); }
+          else { if (key === a) setA(b); setB(key); }
+        }} />
 
       {corpus && (
         <section className="mt-6 rounded-xl border border-amber-400/20 bg-black/30 p-4">

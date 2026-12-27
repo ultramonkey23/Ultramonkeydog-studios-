@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "97f9f39825cbfeae387fc0233ee933cfde583adc3deaace7bff4995ac06f99ab",
+  "bundle_sha256": "0ab388f557f210c8b1f60d41a05c835a2286618d3b2161bddbc5f17864e6a16c",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -915,331 +915,7 @@
   ],
   "corpus": {
     "authority": "CANDIDATE_CENSUS_ONLY_NO_PROMOTION",
-    "awaiting_registration": [
-      {
-        "character_id": "AARONIERO",
-        "defense_count": 1,
-        "display_name": "Aaroniero Arruruerie (Noveno)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-AARONIERO-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "BARAGGAN",
-        "defense_count": 1,
-        "display_name": "Baraggan Louisenbairn (Segunda)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-BARAGGAN-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "COYOTE-STARRK",
-        "defense_count": 1,
-        "display_name": "Coyote Starrk & Lilynette (Primera)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-STARRK-LILYNETTE-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "DERIERI",
-        "defense_count": 1,
-        "display_name": "Derieri (Purity)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-DERIERI-PURITY-SERVING",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "DROLE",
-        "defense_count": 1,
-        "display_name": "Drole (Patience)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-DROLE-PATIENCE-SERVING",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "ESTAROSSA",
-        "defense_count": 1,
-        "display_name": "Estarossa (Love only)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-ESTAROSSA-LOVE-ONLY",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "FRAUDRIN",
-        "defense_count": 1,
-        "display_name": "Fraudrin (Selflessness representative)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-FRAUDRIN-SELFLESSNESS-REPRESENTATIVE",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "GALAND",
-        "defense_count": 1,
-        "display_name": "Galand (Truth)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-GALAND-TRUTH-SERVING",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "GLOXINIA",
-        "defense_count": 1,
-        "display_name": "Gloxinia (Repose)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-GLOXINIA-REPOSE-SERVING",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "GRAYROAD",
-        "defense_count": 1,
-        "display_name": "Grayroad (Pacifism)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-GRAYROAD-PACIFISM-SERVING",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "GRIMMJOW",
-        "defense_count": 1,
-        "display_name": "Grimmjow Jaegerjaquez (Sexta)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-GRIMMJOW-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "MELASCULA",
-        "defense_count": 1,
-        "display_name": "Melascula (Faith)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-MELASCULA-FAITH-PRE-CHAOS",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "MONSPEET",
-        "defense_count": 1,
-        "display_name": "Monspeet (Reticence)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-MONSPEET-RETICENCE-SERVING",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "NNOITRA",
-        "defense_count": 1,
-        "display_name": "Nnoitra Gilga (Quinto)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-NNOITRA-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "SZAYELAPORRO",
-        "defense_count": 1,
-        "display_name": "Szayelaporro Granz (Octava)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-SZAYELAPORRO-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "TIER-HARRIBEL",
-        "defense_count": 1,
-        "display_name": "Tier Harribel (Tres)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-HARRIBEL-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "YAMMY",
-        "defense_count": 1,
-        "display_name": "Yammy Llargo (Decimo/Cero)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-YAMMY-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "ZELDRIS",
-        "defense_count": 1,
-        "display_name": "Zeldris (Piety)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "SDS-MANGA-ZELDRIS-PIETY-SERVING",
-        "vulnerability_count": 2
-      },
-      {
-        "character_id": "ZOMMARI",
-        "defense_count": 1,
-        "display_name": "Zommari Rureaux (Septima)",
-        "evidence_count": 4,
-        "evidence_types": {
-          "secondary": 4
-        },
-        "gaps": [
-          "no primary-source evidence row (panel/scene extraction owed)"
-        ],
-        "mechanism_count": 3,
-        "promotion_path": "Cody verdict -> registry feat commit -> regenerate matrix/bundle -> Studios pin update",
-        "queue_state": "AWAITING_VERDICT_EVIDENCE_GAPS",
-        "version_id": "BLEACH-MANGA-ZOMMARI-ARRANCAR-ARC",
-        "vulnerability_count": 2
-      }
-    ],
+    "awaiting_registration": [],
     "candidate_casefiles": [
       {
         "evidence_count": 16,
@@ -1844,7 +1520,7 @@
     ],
     "counts": {
       "assembly_sidecars": 3,
-      "awaiting_registration": 19,
+      "awaiting_registration": 0,
       "awaiting_with_primary_evidence": 0,
       "candidate_casefiles": 39,
       "candidate_casefiles_baseline": 15,
@@ -1858,9 +1534,9 @@
       "ready_for_cody_verdict": 0,
       "recovered_candidate_requests": 32,
       "recovered_families": 9,
-      "registered_matrix_fighters": 50,
+      "registered_matrix_fighters": 69,
       "registered_with_primary_evidence": 5,
-      "registered_without_primary_evidence": 45,
+      "registered_without_primary_evidence": 64,
       "team_faction_packets": 11,
       "tier2_candidates": 0
     },
@@ -1987,15 +1663,13 @@
       },
       "authority": "CALIBRATION_DEBT_CENSUS_ONLY_NO_CALIBRATION_CLAIM",
       "awaiting_registration": {
-        "evidence_rows": 76,
-        "evidence_types": {
-          "secondary": 76
-        },
-        "facet_coverage_mean": 1.0,
-        "fighters": 19,
+        "evidence_rows": 0,
+        "evidence_types": {},
+        "facet_coverage_mean": 0.0,
+        "fighters": 0,
         "primary_rows": 0,
         "with_primary": 0,
-        "without_primary": 19,
+        "without_primary": 0,
         "without_vulnerability": 0
       },
       "blockers": [
@@ -2006,6 +1680,215 @@
       "calibration_state": "UNCALIBRATED_NO_REVIEWED_ADJUDICATION_SET",
       "law": "Scores are uncalibrated analyst priors. Calibration requires primary panel/scene evidence per fighter plus a reviewed adjudication set; neither exists yet, so no score, margin or win outlook may be presented as calibrated.",
       "primary_extraction_queue": [
+        {
+          "character_id": "AARONIERO",
+          "display_name": "Aaroniero Arruruerie (Noveno)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-AARONIERO-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "BARAGGAN",
+          "display_name": "Baraggan Louisenbairn (Segunda)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-BARAGGAN-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "COYOTE-STARRK",
+          "display_name": "Coyote Starrk & Lilynette (Primera)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-STARRK-LILYNETTE-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "DERIERI",
+          "display_name": "Derieri (Purity)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-DERIERI-PURITY-SERVING"
+        },
+        {
+          "character_id": "DROLE",
+          "display_name": "Drole (Patience)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-DROLE-PATIENCE-SERVING"
+        },
+        {
+          "character_id": "ESTAROSSA",
+          "display_name": "Estarossa (Love only)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-ESTAROSSA-LOVE-ONLY"
+        },
+        {
+          "character_id": "FRAUDRIN",
+          "display_name": "Fraudrin (Selflessness representative)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-FRAUDRIN-SELFLESSNESS-REPRESENTATIVE"
+        },
+        {
+          "character_id": "GALAND",
+          "display_name": "Galand (Truth)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-GALAND-TRUTH-SERVING"
+        },
+        {
+          "character_id": "GLOXINIA",
+          "display_name": "Gloxinia (Repose)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-GLOXINIA-REPOSE-SERVING"
+        },
+        {
+          "character_id": "GRAYROAD",
+          "display_name": "Grayroad (Pacifism)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-GRAYROAD-PACIFISM-SERVING"
+        },
+        {
+          "character_id": "GRIMMJOW",
+          "display_name": "Grimmjow Jaegerjaquez (Sexta)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-GRIMMJOW-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "MELASCULA",
+          "display_name": "Melascula (Faith)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-MELASCULA-FAITH-PRE-CHAOS"
+        },
+        {
+          "character_id": "MONSPEET",
+          "display_name": "Monspeet (Reticence)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-MONSPEET-RETICENCE-SERVING"
+        },
+        {
+          "character_id": "NNOITRA",
+          "display_name": "Nnoitra Gilga (Quinto)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-NNOITRA-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "SZAYELAPORRO",
+          "display_name": "Szayelaporro Granz (Octava)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-SZAYELAPORRO-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "TIER-HARRIBEL",
+          "display_name": "Tier Harribel (Tres)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-HARRIBEL-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "YAMMY",
+          "display_name": "Yammy Llargo (Decimo/Cero)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-YAMMY-ARRANCAR-ARC"
+        },
+        {
+          "character_id": "ZELDRIS",
+          "display_name": "Zeldris (Piety)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "SDS-MANGA-ZELDRIS-PIETY-SERVING"
+        },
+        {
+          "character_id": "ZOMMARI",
+          "display_name": "Zommari Rureaux (Septima)",
+          "evidence_count": 4,
+          "evidence_types": {
+            "secondary": 4
+          },
+          "registered": true,
+          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
+          "version_id": "BLEACH-MANGA-ZOMMARI-ARRANCAR-ARC"
+        },
         {
           "character_id": "FERN",
           "display_name": "Fern",
@@ -2521,229 +2404,20 @@
           "registered": true,
           "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
           "version_id": "BATTLE-BEAST-INVINCIBLE-HEALTHY-NATIVE-MACE-2026-11"
-        },
-        {
-          "character_id": "AARONIERO",
-          "display_name": "Aaroniero Arruruerie (Noveno)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-AARONIERO-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "BARAGGAN",
-          "display_name": "Baraggan Louisenbairn (Segunda)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-BARAGGAN-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "COYOTE-STARRK",
-          "display_name": "Coyote Starrk & Lilynette (Primera)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-STARRK-LILYNETTE-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "DERIERI",
-          "display_name": "Derieri (Purity)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-DERIERI-PURITY-SERVING"
-        },
-        {
-          "character_id": "DROLE",
-          "display_name": "Drole (Patience)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-DROLE-PATIENCE-SERVING"
-        },
-        {
-          "character_id": "ESTAROSSA",
-          "display_name": "Estarossa (Love only)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-ESTAROSSA-LOVE-ONLY"
-        },
-        {
-          "character_id": "FRAUDRIN",
-          "display_name": "Fraudrin (Selflessness representative)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-FRAUDRIN-SELFLESSNESS-REPRESENTATIVE"
-        },
-        {
-          "character_id": "GALAND",
-          "display_name": "Galand (Truth)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-GALAND-TRUTH-SERVING"
-        },
-        {
-          "character_id": "GLOXINIA",
-          "display_name": "Gloxinia (Repose)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-GLOXINIA-REPOSE-SERVING"
-        },
-        {
-          "character_id": "GRAYROAD",
-          "display_name": "Grayroad (Pacifism)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-GRAYROAD-PACIFISM-SERVING"
-        },
-        {
-          "character_id": "GRIMMJOW",
-          "display_name": "Grimmjow Jaegerjaquez (Sexta)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-GRIMMJOW-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "MELASCULA",
-          "display_name": "Melascula (Faith)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-MELASCULA-FAITH-PRE-CHAOS"
-        },
-        {
-          "character_id": "MONSPEET",
-          "display_name": "Monspeet (Reticence)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-MONSPEET-RETICENCE-SERVING"
-        },
-        {
-          "character_id": "NNOITRA",
-          "display_name": "Nnoitra Gilga (Quinto)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-NNOITRA-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "SZAYELAPORRO",
-          "display_name": "Szayelaporro Granz (Octava)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-SZAYELAPORRO-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "TIER-HARRIBEL",
-          "display_name": "Tier Harribel (Tres)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-HARRIBEL-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "YAMMY",
-          "display_name": "Yammy Llargo (Decimo/Cero)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-YAMMY-ARRANCAR-ARC"
-        },
-        {
-          "character_id": "ZELDRIS",
-          "display_name": "Zeldris (Piety)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "SDS-MANGA-ZELDRIS-PIETY-SERVING"
-        },
-        {
-          "character_id": "ZOMMARI",
-          "display_name": "Zommari Rureaux (Septima)",
-          "evidence_count": 4,
-          "evidence_types": {
-            "secondary": 4
-          },
-          "registered": false,
-          "task": "extract primary panel/scene evidence rows at exact version lock, or Cody waiver on record",
-          "version_id": "BLEACH-MANGA-ZOMMARI-ARRANCAR-ARC"
         }
       ],
       "registered": {
-        "evidence_rows": 342,
+        "evidence_rows": 418,
         "evidence_types": {
           "official_summary": 65,
           "primary": 10,
-          "secondary": 267
+          "secondary": 343
         },
-        "facet_coverage_mean": 0.736,
-        "fighters": 50,
+        "facet_coverage_mean": 0.809,
+        "fighters": 69,
         "primary_rows": 10,
         "with_primary": 5,
-        "without_primary": 45,
+        "without_primary": 64,
         "without_vulnerability": 11
       }
     },
@@ -2757,7 +2431,7 @@
       {
         "matchup_family": "Ten Commandments vs. Espada",
         "queue_state": "RECOVERED_CANDIDATE_NOT_REVIEWED",
-        "triage": "TEAM_FACTION: Ten Commandments, Espada \u2014 extract individual member dossiers,  All 10 Ten Commandments members plus 9 Espada members extracted opponent-neutral 2026-12-26 and awaiting Cody verdict (Ulquiorra already registered); nobody self-promotes, curse/hax substrate and simultaneous-deployment quorum remain Cody rulings. then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
+        "triage": "TEAM_FACTION: Ten Commandments, Espada \u2014 extract individual member dossiers,  All 10 Ten Commandments members plus 9 Espada members extracted opponent-neutral 2026-12-26 and registered candidate-grade by Cody verdict 2026-12-26 (Ulquiorra already registered); nobody self-promotes to canon, curse/hax substrate and simultaneous-deployment quorum remain Cody rulings. then compose with route-assembly machinery (roles/quorum/affine resource windows); not single registry entries, rule toggles are sensitivity cases, no team power coefficient invented",
         "variants": 5
       },
       {
@@ -3287,17 +2961,17 @@
     ]
   },
   "counts": {
-    "awaiting_registration": 19,
+    "awaiting_registration": 0,
     "battles": 3,
     "contracts": 22,
     "dossier_fighters": 69,
     "recovered_candidate_requests": 32,
     "replays": 13,
-    "roster": 50
+    "roster": 69
   },
-  "generated_at": "2026-12-27T03:43:42Z",
+  "generated_at": "2026-12-27T04:40:36Z",
   "owner": "box-o-battles",
-  "owner_commit": "1463cdb6a98d90b10db20fea0d19044f6ca9bed7",
+  "owner_commit": "07a7d7a28e8ed45909b0fa772c5a404cbf95177d",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",
@@ -3716,6 +3390,17 @@
       "vulnerability_count": 1
     },
     {
+      "character_id": "AARONIERO",
+      "defense_count": 1,
+      "display_name": "Aaroniero Arruruerie (Noveno)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-AARONIERO-ARRANCAR-ARC",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "AKAZA",
       "defense_count": 1,
       "display_name": "Akaza",
@@ -3749,6 +3434,17 @@
       "source_battle_ids": [],
       "version_id": "BC-MANGA-FINAL-ASTA-387-391-V1",
       "vulnerability_count": 0
+    },
+    {
+      "character_id": "BARAGGAN",
+      "defense_count": 1,
+      "display_name": "Baraggan Louisenbairn (Segunda)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-BARAGGAN-ARRANCAR-ARC",
+      "vulnerability_count": 2
     },
     {
       "character_id": "BATTLE-BEAST-INV-STD",
@@ -3819,6 +3515,17 @@
       "vulnerability_count": 4
     },
     {
+      "character_id": "COYOTE-STARRK",
+      "defense_count": 1,
+      "display_name": "Coyote Starrk & Lilynette (Primera)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-STARRK-LILYNETTE-ARRANCAR-ARC",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "VADER",
       "defense_count": 2,
       "display_name": "Darth Vader",
@@ -3843,6 +3550,17 @@
       "vulnerability_count": 3
     },
     {
+      "character_id": "DERIERI",
+      "defense_count": 1,
+      "display_name": "Derieri (Purity)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-DERIERI-PURITY-SERVING",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "DOMA",
       "defense_count": 1,
       "display_name": "Doma (Upper Rank Two)",
@@ -3852,6 +3570,17 @@
       "source_battle_ids": [],
       "version_id": "DEMON-SLAYER-MANGA-DOMA-INFINITY-CASTLE-PRE-POISON",
       "vulnerability_count": 3
+    },
+    {
+      "character_id": "DROLE",
+      "defense_count": 1,
+      "display_name": "Drole (Patience)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-DROLE-PATIENCE-SERVING",
+      "vulnerability_count": 2
     },
     {
       "character_id": "ENDEAVOR",
@@ -3880,6 +3609,17 @@
       "vulnerability_count": 1
     },
     {
+      "character_id": "ESTAROSSA",
+      "defense_count": 1,
+      "display_name": "Estarossa (Love only)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-ESTAROSSA-LOVE-ONLY",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "ETRIGAN",
       "defense_count": 1,
       "display_name": "Etrigan the Demon",
@@ -3901,6 +3641,17 @@
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
       "version_id": "FRIEREN-MANGA-V14-FERN-STANDARD",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "FRAUDRIN",
+      "defense_count": 1,
+      "display_name": "Fraudrin (Selflessness representative)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-FRAUDRIN-SELFLESSNESS-REPRESENTATIVE",
       "vulnerability_count": 2
     },
     {
@@ -3928,6 +3679,39 @@
       "vulnerability_count": 3
     },
     {
+      "character_id": "GALAND",
+      "defense_count": 1,
+      "display_name": "Galand (Truth)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-GALAND-TRUTH-SERVING",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "GLOXINIA",
+      "defense_count": 1,
+      "display_name": "Gloxinia (Repose)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-GLOXINIA-REPOSE-SERVING",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "GRAYROAD",
+      "defense_count": 1,
+      "display_name": "Grayroad (Pacifism)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-GRAYROAD-PACIFISM-SERVING",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "HAL-JORDAN-GL",
       "defense_count": 1,
       "display_name": "Green Lantern (Hal Jordan)",
@@ -3936,6 +3720,17 @@
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
       "version_id": "DC-MAINLINE-HAL-STANDARD-GREEN-RING",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "GRIMMJOW",
+      "defense_count": 1,
+      "display_name": "Grimmjow Jaegerjaquez (Sexta)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-GRIMMJOW-ARRANCAR-ARC",
       "vulnerability_count": 2
     },
     {
@@ -4051,6 +3846,17 @@
       "vulnerability_count": 0
     },
     {
+      "character_id": "MELASCULA",
+      "defense_count": 1,
+      "display_name": "Melascula (Faith)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-MELASCULA-FAITH-PRE-CHAOS",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "MELIODAS-AWAKENED",
       "defense_count": 2,
       "display_name": "Meliodas (awakened true magic)",
@@ -4060,6 +3866,17 @@
       "source_battle_ids": [],
       "version_id": "NNT-MANGA-SELF-AWAKENED-PRE-SACRIFICE-332-V1",
       "vulnerability_count": 0
+    },
+    {
+      "character_id": "MONSPEET",
+      "defense_count": 1,
+      "display_name": "Monspeet (Reticence)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-MONSPEET-RETICENCE-SERVING",
+      "vulnerability_count": 2
     },
     {
       "character_id": "KONG",
@@ -4110,6 +3927,17 @@
       "source_battle_ids": [],
       "version_id": "DEMON-SLAYER-MANGA-NAKIME-INFINITY-CASTLE-164-181",
       "vulnerability_count": 3
+    },
+    {
+      "character_id": "NNOITRA",
+      "defense_count": 1,
+      "display_name": "Nnoitra Gilga (Quinto)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-NNOITRA-ARRANCAR-ARC",
+      "vulnerability_count": 2
     },
     {
       "character_id": "REZE",
@@ -4219,6 +4047,17 @@
       "vulnerability_count": 0
     },
     {
+      "character_id": "SZAYELAPORRO",
+      "defense_count": 1,
+      "display_name": "Szayelaporro Granz (Octava)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-SZAYELAPORRO-ARRANCAR-ARC",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "BATMAN-WHO-LAUGHS",
       "defense_count": 1,
       "display_name": "The Batman Who Laughs",
@@ -4269,6 +4108,17 @@
       "vulnerability_count": 3
     },
     {
+      "character_id": "TIER-HARRIBEL",
+      "defense_count": 1,
+      "display_name": "Tier Harribel (Tres)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-HARRIBEL-ARRANCAR-ARC",
+      "vulnerability_count": 2
+    },
+    {
       "character_id": "ULQUIORRA",
       "defense_count": 3,
       "display_name": "Ulquiorra Cifer",
@@ -4288,6 +4138,39 @@
       "research_state": "WEB_RESEARCHED_CANDIDATE",
       "source_battle_ids": [],
       "version_id": "BC-MANGA-YAMI-374-376-V1",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "YAMMY",
+      "defense_count": 1,
+      "display_name": "Yammy Llargo (Decimo/Cero)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-YAMMY-ARRANCAR-ARC",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "ZELDRIS",
+      "defense_count": 1,
+      "display_name": "Zeldris (Piety)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "SDS-MANGA-ZELDRIS-PIETY-SERVING",
+      "vulnerability_count": 2
+    },
+    {
+      "character_id": "ZOMMARI",
+      "defense_count": 1,
+      "display_name": "Zommari Rureaux (Septima)",
+      "evidence_count": 4,
+      "mechanism_count": 3,
+      "research_state": "WEB_RESEARCHED_CANDIDATE",
+      "source_battle_ids": [],
+      "version_id": "BLEACH-MANGA-ZOMMARI-ARRANCAR-ARC",
       "vulnerability_count": 2
     }
   ],
