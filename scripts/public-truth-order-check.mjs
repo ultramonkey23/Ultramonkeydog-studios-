@@ -231,6 +231,9 @@ try {
   if (!bundle.corpus || bundle.corpus.counts?.awaiting_registration !== 0 || bundle.corpus.awaiting_registration?.length !== 0 || bundle.corpus.counts?.registered_matrix_fighters !== 39 || bundle.corpus.counts?.tier2_candidates !== 0) failures.push("Box bundle corpus block missing/stale: awaiting fighters must ship from review-queue owner");
   if (!bundle.comic_card_lineage?.current_request?.available) failures.push("Box bundle comic_card_lineage dropped by regeneration");
   if (bundle.corpus?.counts?.recovered_candidate_requests !== 32) failures.push("Box bundle recovered corpus count drifted from review-queue owner");
+  if (bundle.corpus?.counts?.candidate_casefiles !== 39 || bundle.corpus?.candidate_casefiles?.length !== 39) failures.push("Box bundle candidate casefiles missing/stale: 39 casefiles must ship from review-queue owner");
+  if (bundle.corpus?.counts?.team_faction_packets !== 11 || bundle.corpus?.team_faction_packets?.length !== 11) failures.push("Box bundle team/faction verdict packets missing/stale: 11 packets must ship from review-queue owner");
+  if (!(bundle.corpus?.team_faction_packets || []).every((packet) => packet.cody_questions?.length >= 2)) failures.push("Box team/faction packet lost Cody verdict questions");
   if (!pinMatch) failures.push("BOX_FRONT_DOOR.pin.ownerCommit missing from data owner");
   else {
     if (matrix.owner_commit !== pinMatch[1]) failures.push("Box matrix owner_commit " + matrix.owner_commit + " != pin " + pinMatch[1]);

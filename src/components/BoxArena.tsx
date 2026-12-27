@@ -121,15 +121,29 @@ type CorpusAwaiting = {
   evidence_count: number; mechanism_count: number; gaps: string[]; queue_state: string;
 };
 type CorpusFamily = { matchup_family: string; variants: number; queue_state: string };
+type CorpusPacket = {
+  family: string; queue_state: string; variants: number;
+  baseline_variants: number; sensitivity_variants: number;
+  evidence_rows_total: number; routes_total: number;
+  cody_questions: string[]; extraction_tasks: string[];
+};
+type CorpusCasefile = {
+  request_id: string; title: string; queue_state: string;
+  sensitivity_or_counterfactual: boolean; evidence_count: number; route_count: number;
+};
 type PublicBundle = {
   comic_card_lineage?: ComicCardLineage;
   corpus?: {
     authority: string; law: string;
     counts: { dossier_fighters: number; registered_matrix_fighters: number;
       awaiting_registration: number; recovered_candidate_requests: number;
-      recovered_families: number; historical_needs_fresh_redo: number };
+      recovered_families: number; historical_needs_fresh_redo: number;
+      candidate_casefiles: number; candidate_casefiles_baseline: number;
+      candidate_casefiles_sensitivity: number; team_faction_packets: number };
     awaiting_registration: CorpusAwaiting[];
     recovered_families: CorpusFamily[];
+    candidate_casefiles?: CorpusCasefile[];
+    team_faction_packets?: CorpusPacket[];
   };
 };
 
@@ -781,6 +795,32 @@ export default function BoxArena() {
             Variants are sensitivity cases, not fighters. {corpus.counts.historical_needs_fresh_redo} historical
             reports still need a fresh redo.
           </p>
+          {corpus.team_faction_packets && (
+            <>
+              <p className="mt-4 text-xs leading-5 text-zinc-400">
+                Candidate casefiles: {corpus.counts.candidate_casefiles} input variants
+                ({corpus.counts.candidate_casefiles_baseline} baseline,{" "}
+                {corpus.counts.candidate_casefiles_sensitivity} sensitivity/counterfactual) — cases, not fighters,
+                not unique battles. Team/faction verdict packets: {corpus.counts.team_faction_packets} awaiting
+                Cody verdict; packets promote nothing and score no winner.
+              </p>
+              <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                {corpus.team_faction_packets.map((packet) => (
+                  <article key={packet.family} className="rounded-lg border border-white/10 p-3">
+                    <p className="font-bold text-white">{packet.family}</p>
+                    <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.1em] text-amber-300">
+                      {packet.queue_state.replaceAll("_", " ")} · {packet.variants} variant(s)
+                      ({packet.baseline_variants} baseline / {packet.sensitivity_variants} sensitivity)
+                    </p>
+                    <p className="mt-1 text-xs leading-5 text-zinc-400">
+                      {packet.evidence_rows_total} evidence rows · {packet.routes_total} routes.{" "}
+                      {packet.cody_questions[0]}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </>
+          )}
         </section>
       )}
 

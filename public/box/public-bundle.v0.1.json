@@ -142,7 +142,7 @@
       "winner": "Battle Beast"
     }
   ],
-  "bundle_sha256": "8f45a06113f59c5dd3db11c9cd9f543b70adcfd1c8167e1f4db3241844986563",
+  "bundle_sha256": "3a177acba40c1285c0c92e27103011ec6e4aba7cf92ed0f70e0d319d975992ff",
   "comic_card": {
     "$schema": "../../schemas/arbiter-card-comic-hud-v0.3.schema.json",
     "card": {
@@ -916,8 +916,630 @@
   "corpus": {
     "authority": "CANDIDATE_CENSUS_ONLY_NO_PROMOTION",
     "awaiting_registration": [],
+    "candidate_casefiles": [
+      {
+        "evidence_count": 16,
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": null,
+        "queue_state": "BASELINE_REGISTERED_SIDES",
+        "request_id": "BOB-ASTA-VS-MELIODAS-AWAKENED",
+        "route_count": 7,
+        "scenario_id": "ASTA-MELIODAS-NEUTRAL-20M-INCAP",
+        "sensitivity_or_counterfactual": false,
+        "source": "fresh_research",
+        "title": "Asta (manga finale) vs. Meliodas (awakened true magic)"
+      },
+      {
+        "evidence_count": 14,
+        "gaps": [
+          "Asta & Yami is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Byakuya & Yoruichi is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": null,
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "REQUEST-ASTA-YAMI-VS-BYAKUYA-YORUICHI-FUNCTIONAL-TEAM-PARTIAL-INTERCEPTION",
+        "route_count": 4,
+        "scenario_id": "NEUTRAL-30M-PEAK-PREACTIVATED-CANDIDATE-PARTIAL-INTERCEPTION",
+        "sensitivity_or_counterfactual": false,
+        "source": "fresh_research",
+        "title": "Asta & Yami vs. Byakuya & Yoruichi"
+      },
+      {
+        "evidence_count": 9,
+        "gaps": [
+          "Baruka (BARUKA@BARUKA-ANIME-S2-RED-GATE-EP14) is not registered at this exact version",
+          "Kumoko (KUMOKO@KUMOKO-ANIME-S1-PAST-TIMELINE-ARACHNE-EP24) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": null,
+        "queue_state": "BASELINE_UNREGISTERED_SIDES",
+        "request_id": "BOB-HATCH-20261210-BARUKA-VS-KUMOKO-V1",
+        "route_count": 5,
+        "scenario_id": "NEUTRAL-40M-NO-PREP",
+        "sensitivity_or_counterfactual": false,
+        "source": "fresh_research",
+        "title": "Baruka vs. Kumoko"
+      },
+      {
+        "evidence_count": 14,
+        "gaps": [
+          "Frieren's party is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Hiccup and Toothless is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry"
+        ],
+        "matchup_family": null,
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-HATCH-20261213-FRIEREN-PARTY-VS-NIGHT-FURY-V2",
+        "route_count": 7,
+        "scenario_id": "VALLEY-100M-AIRBORNE-NO-RESTRAINT",
+        "sensitivity_or_counterfactual": false,
+        "source": "fresh_research",
+        "title": "Frieren's party vs. Hiccup and Toothless"
+      },
+      {
+        "evidence_count": 9,
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": null,
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-JACK-HANMA-VS-HANAYAMA-RAHEN",
+        "route_count": 4,
+        "scenario_id": "RAHEN-NEUTRAL-3M-INCAP",
+        "sensitivity_or_counterfactual": true,
+        "source": "fresh_research",
+        "title": "Jack Hanma vs. Kaoru Hanayama"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": null,
+        "queue_state": "BASELINE_REGISTERED_SIDES",
+        "request_id": "BOB-KENPACHI-VS-LUCIFERO",
+        "route_count": 4,
+        "scenario_id": "TYBW-SPADE-NEUTRAL-20M-INCAP",
+        "sensitivity_or_counterfactual": false,
+        "source": "fresh_research",
+        "title": "Kenpachi Zaraki vs. Lucifero"
+      },
+      {
+        "evidence_count": 6,
+        "gaps": [],
+        "matchup_family": "All Might vs. Silver Fang",
+        "queue_state": "BASELINE_REGISTERED_SIDES",
+        "request_id": "BOB-CANDIDATE-ALLMIGHT-USJ-VS-BANG-MA-35M",
+        "route_count": 4,
+        "scenario_id": "RUINED-ARENA-35M",
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "All Might (USJ era) vs. Silver Fang (Bang)"
+      },
+      {
+        "evidence_count": 14,
+        "gaps": [
+          "Frieren, Fern and Stark is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Muzan and Infinity Castle faction is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Frieren's party vs. Infinity Castle",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-FRIEREN-TRIO-INFORMED-VS-INFINITY-CASTLE-20261128-DAYLIGHT-ACCESS-ASSUMED",
+        "route_count": 9,
+        "scenario_id": "DAYLIGHT-ACCESS-COUNTERFACTUAL-NOT-BASELINE",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Frieren, Fern and Stark vs. Muzan and Infinity Castle faction"
+      },
+      {
+        "evidence_count": 14,
+        "gaps": [
+          "Frieren, Fern and Stark is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Muzan and Infinity Castle faction is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Frieren's party vs. Infinity Castle",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-FRIEREN-TRIO-INFORMED-VS-INFINITY-CASTLE-20261128",
+        "route_count": 9,
+        "scenario_id": "CASTLE-RAID-INFORMED-WEAKNESSES-NO-GEAR",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Frieren, Fern and Stark vs. Muzan and Infinity Castle faction"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "Frieren, Fern and Stark is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Muzan and Infinity Castle faction is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": "Frieren's party vs. Infinity Castle",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-FRIEREN-TRIO-VS-INFINITY-CASTLE-20261128",
+        "route_count": 6,
+        "scenario_id": "CASTLE-RAID-ALL-DEMONS",
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "Frieren, Fern and Stark vs. Muzan and Infinity Castle faction"
+      },
+      {
+        "evidence_count": 6,
+        "gaps": [
+          "Prime All Might (inferred candidate) (ALLMIGHT-USJ@MHA-PRIME-ALLMIGHT-INFERRED) is not registered at this exact version",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "All Might vs. Silver Fang",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-CANDIDATE-PRIME-ALLMIGHT-VS-BANG-35M-SENSITIVITY",
+        "route_count": 4,
+        "scenario_id": "RUINED-ARENA-35M",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Prime All Might (inferred candidate) vs. Silver Fang (Bang)"
+      },
+      {
+        "evidence_count": 15,
+        "gaps": [
+          "Ten Commandments is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Espada is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Ten Commandments vs. Espada",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-TEN-COMMANDMENTS-VS-ESPADA-20261109-CURSES",
+        "route_count": 16,
+        "scenario_id": "NEUTRAL-100M-10V10-ALL-FORMS",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Ten Commandments vs. Espada"
+      },
+      {
+        "evidence_count": 15,
+        "gaps": [
+          "Ten Commandments is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Espada is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Ten Commandments vs. Espada",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-TEN-COMMANDMENTS-VS-ESPADA-20261109-HAX-BOTH",
+        "route_count": 16,
+        "scenario_id": "NEUTRAL-100M-10V10-ALL-FORMS",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Ten Commandments vs. Espada"
+      },
+      {
+        "evidence_count": 15,
+        "gaps": [
+          "Ten Commandments is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Espada is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Ten Commandments vs. Espada",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-TEN-COMMANDMENTS-VS-ESPADA-20261109-LOVE-OFF",
+        "route_count": 16,
+        "scenario_id": "NEUTRAL-100M-10V10-ALL-FORMS",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Ten Commandments vs. Espada"
+      },
+      {
+        "evidence_count": 15,
+        "gaps": [
+          "Ten Commandments is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Espada is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Ten Commandments vs. Espada",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-TEN-COMMANDMENTS-VS-ESPADA-20261109-NO-HAX",
+        "route_count": 16,
+        "scenario_id": "NEUTRAL-100M-10V10-ALL-FORMS",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Ten Commandments vs. Espada"
+      },
+      {
+        "evidence_count": 15,
+        "gaps": [
+          "Ten Commandments is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Espada is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Ten Commandments vs. Espada",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-CANDIDATE-TEN-COMMANDMENTS-VS-ESPADA-20261109-PHYSICAL",
+        "route_count": 16,
+        "scenario_id": "NEUTRAL-100M-10V10-ALL-FORMS",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Ten Commandments vs. Espada"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Demon King Meliodas vs. Ichigo",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-DK-MELIODAS-POSSESSED-VS-ICHIGO-TYBW-20261128-PERMANENT-SOUL-ERASURE-SENSITIVITY",
+        "route_count": 6,
+        "scenario_id": "RUINED-COURTYARD-40M-INCARATION",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Ichigo Kurosaki (TYBW true powers) vs. Demon King (Meliodas vessel)"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Demon King Meliodas vs. Ichigo",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-DK-MELIODAS-POSSESSED-VS-ICHIGO-TYBW-20261128-RULER-EQUIVALENCE-SENSITIVITY",
+        "route_count": 6,
+        "scenario_id": "RUINED-COURTYARD-40M-INCARATION",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Ichigo Kurosaki (TYBW true powers) vs. Demon King (Meliodas vessel)"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [],
+        "matchup_family": "Demon King Meliodas vs. Ichigo",
+        "queue_state": "BASELINE_REGISTERED_SIDES",
+        "request_id": "BOB-RESEARCH-DK-MELIODAS-POSSESSED-VS-ICHIGO-TYBW-20261128",
+        "route_count": 6,
+        "scenario_id": "RUINED-COURTYARD-40M-INCARATION",
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "Ichigo Kurosaki (TYBW true powers) vs. Demon King (Meliodas vessel)"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Hal Jordan vs. Ben 10",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-HAL-BEN-CLOCKWORK-ACCESS-WINDOW-SENSITIVITY",
+        "route_count": 5,
+        "scenario_id": "EVACUATED-COASTAL-PLAZA-100M",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Green Lantern (Hal Jordan) vs. Ben Tennyson (Omniverse, no Alien X)"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Hal Jordan vs. Ben 10",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-HAL-BEN-RING-PRESSURE-FIRST-SENSITIVITY",
+        "route_count": 5,
+        "scenario_id": "EVACUATED-COASTAL-PLAZA-100M",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Green Lantern (Hal Jordan) vs. Ben Tennyson (Omniverse, no Alien X)"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [],
+        "matchup_family": "Hal Jordan vs. Ben 10",
+        "queue_state": "BASELINE_REGISTERED_SIDES",
+        "request_id": "BOB-RESEARCH-HAL-JORDAN-VS-OMNIVERSE-BEN-NO-ALIEN-X-20261128",
+        "route_count": 5,
+        "scenario_id": "EVACUATED-COASTAL-PLAZA-100M",
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "Green Lantern (Hal Jordan) vs. Ben Tennyson (Omniverse, no Alien X)"
+      },
+      {
+        "evidence_count": 9,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL) is not registered at this exact version",
+          "Jiren (Tournament of Power peak) (JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": "Knull vs. Jiren",
+        "queue_state": "BASELINE_UNREGISTERED_SIDES",
+        "request_id": "BOB-RESEARCH-KNULL-JIREN-BODY-2026",
+        "route_count": 7,
+        "scenario_id": "BOB-RESEARCH-KNULL-JIREN-BODY-2026-RUINED-PLANET",
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Jiren (Tournament of Power peak)"
+      },
+      {
+        "evidence_count": 9,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL) is not registered at this exact version",
+          "Jiren (Tournament of Power peak) (JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Knull vs. Jiren",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-KNULL-JIREN-PERSISTENCE-GATE",
+        "route_count": 7,
+        "scenario_id": "BOB-RESEARCH-KNULL-JIREN-PERSISTENCE-GATE",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Jiren (Tournament of Power peak)"
+      },
+      {
+        "evidence_count": 9,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL) is not registered at this exact version",
+          "Jiren (Tournament of Power peak) (JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Knull vs. Jiren",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-KNULL-JIREN-SPIRIT-ERASURE",
+        "route_count": 7,
+        "scenario_id": "BOB-RESEARCH-KNULL-JIREN-SPIRIT-ERASURE",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Jiren (Tournament of Power peak)"
+      },
+      {
+        "evidence_count": 9,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL) is not registered at this exact version",
+          "Jiren (Tournament of Power peak) (JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Knull vs. Jiren",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-KNULL-JIREN-SWORD-BRIDGE",
+        "route_count": 7,
+        "scenario_id": "BOB-RESEARCH-KNULL-JIREN-SWORD-BRIDGE",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Jiren (Tournament of Power peak)"
+      },
+      {
+        "evidence_count": 11,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL) is not registered at this exact version",
+          "Merged Zamasu (DBS anime) (FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Knull vs. Fused Zamasu",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-ALLBLACK-SPIRIT-ERASURE-ASSUMED",
+        "route_count": 6,
+        "scenario_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-ALLBLACK-SPIRIT-ERASURE-ASSUMED",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Merged Zamasu (DBS anime)"
+      },
+      {
+        "evidence_count": 11,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL) is not registered at this exact version",
+          "Merged Zamasu (DBS anime) (FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": "Knull vs. Fused Zamasu",
+        "queue_state": "BASELINE_UNREGISTERED_SIDES",
+        "request_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-CORPOREAL-20261128",
+        "route_count": 6,
+        "scenario_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-CORPOREAL-20261128-RUINED-PLANET",
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Merged Zamasu (DBS anime)"
+      },
+      {
+        "evidence_count": 11,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL) is not registered at this exact version",
+          "Merged Zamasu (DBS anime) (FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Knull vs. Fused Zamasu",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-CORRELATED-ROUTES",
+        "route_count": 6,
+        "scenario_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-CORRELATED-ROUTES",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Merged Zamasu (DBS anime)"
+      },
+      {
+        "evidence_count": 11,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL) is not registered at this exact version",
+          "Merged Zamasu (DBS anime) (FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Knull vs. Fused Zamasu",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-ENTITY-20261128",
+        "route_count": 6,
+        "scenario_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-ENTITY-20261128-RUINED-PLANET",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Merged Zamasu (DBS anime)"
+      },
+      {
+        "evidence_count": 11,
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL) is not registered at this exact version",
+          "Merged Zamasu (DBS anime) (FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Knull vs. Fused Zamasu",
+        "queue_state": "SENSITIVITY_CASE",
+        "request_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-GODKI-KNULL-FINISH-ASSUMED",
+        "route_count": 6,
+        "scenario_id": "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-GODKI-KNULL-FINISH-ASSUMED",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Knull (King in Black, full arsenal) vs. Merged Zamasu (DBS anime)"
+      },
+      {
+        "evidence_count": 16,
+        "gaps": [
+          "Extended Vol.3 movie ensemble with Adam (hypothetical) is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Conquest (Invincible comics) (CONQUEST-IMAGE-COMIC@INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Guardians of the Galaxy vs. Conquest",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-RESEARCH-MCU-GOTG3-POSTCREDITS-VS-COMICS-CONQUEST-20261128-FULL-FILM-ENSEMBLE-WITH-MANTIS",
+        "route_count": 8,
+        "scenario_id": "ALIEN-DOCKS-80M-NO-PREP",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Extended Vol.3 movie ensemble with Adam (hypothetical) vs. Conquest (Invincible comics)"
+      },
+      {
+        "evidence_count": 13,
+        "gaps": [
+          "Guardians of the Galaxy Vol.3 post-credits team is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Conquest (Invincible comics) (CONQUEST-IMAGE-COMIC@INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Guardians of the Galaxy vs. Conquest",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-RESEARCH-MCU-GOTG3-POSTCREDITS-VS-COMICS-CONQUEST-20261128-ROCKET-PREPARED-SONIC",
+        "route_count": 7,
+        "scenario_id": "ALIEN-DOCKS-80M-NO-PREP",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Guardians of the Galaxy Vol.3 post-credits team vs. Conquest (Invincible comics)"
+      },
+      {
+        "evidence_count": 13,
+        "gaps": [
+          "Guardians of the Galaxy Vol.3 post-credits team is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Conquest (Invincible comics) (CONQUEST-IMAGE-COMIC@INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Guardians of the Galaxy vs. Conquest",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-RESEARCH-MCU-GOTG3-POSTCREDITS-VS-COMICS-CONQUEST-20261128-TK-AND-ADAM-PROVEN",
+        "route_count": 7,
+        "scenario_id": "ALIEN-DOCKS-80M-NO-PREP",
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "Guardians of the Galaxy Vol.3 post-credits team vs. Conquest (Invincible comics)"
+      },
+      {
+        "evidence_count": 13,
+        "gaps": [
+          "Guardians of the Galaxy Vol.3 post-credits team is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Conquest (Invincible comics) (CONQUEST-IMAGE-COMIC@INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": "Guardians of the Galaxy vs. Conquest",
+        "queue_state": "TEAM_FACTION_CASE",
+        "request_id": "BOB-RESEARCH-MCU-GOTG3-POSTCREDITS-VS-COMICS-CONQUEST-20261128",
+        "route_count": 7,
+        "scenario_id": "ALIEN-DOCKS-80M-NO-PREP",
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "Guardians of the Galaxy Vol.3 post-credits team vs. Conquest (Invincible comics)"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "20-Finger Sukuna (SUKUNA-HEIAN-20@JJK-MANGA-HEIAN-INCARNATE-FULL-POWER) is not registered at this exact version",
+          "U.S. military is an institution/force-structure scenario, not a registrable fighter",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "matchup_family": "Sukuna vs. U.S. military",
+        "queue_state": "INSTITUTION_CASE",
+        "request_id": "BOB-RESEARCH-SUKUNA-US-2026-ACCESS-GRANTED-SENSITIVITY",
+        "route_count": 4,
+        "scenario_id": null,
+        "sensitivity_or_counterfactual": true,
+        "source": "recovered_library",
+        "title": "20-Finger Sukuna vs. U.S. military"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "20-Finger Sukuna (SUKUNA-HEIAN-20@JJK-MANGA-HEIAN-INCARNATE-FULL-POWER) is not registered at this exact version",
+          "U.S. military is an institution/force-structure scenario, not a registrable fighter",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "thin route surface: 2 routes"
+        ],
+        "matchup_family": "Sukuna vs. U.S. military",
+        "queue_state": "INSTITUTION_CASE",
+        "request_id": "BOB-RESEARCH-SUKUNA-US-2026-LOCAL",
+        "route_count": 2,
+        "scenario_id": null,
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "20-Finger Sukuna vs. U.S. military"
+      },
+      {
+        "evidence_count": 10,
+        "gaps": [
+          "20-Finger Sukuna (SUKUNA-HEIAN-20@JJK-MANGA-HEIAN-INCARNATE-FULL-POWER) is not registered at this exact version",
+          "U.S. military is an institution/force-structure scenario, not a registrable fighter",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": "Sukuna vs. U.S. military",
+        "queue_state": "INSTITUTION_CASE",
+        "request_id": "BOB-RESEARCH-SUKUNA-US-2026-STRATEGIC",
+        "route_count": 4,
+        "scenario_id": null,
+        "sensitivity_or_counterfactual": false,
+        "source": "recovered_library",
+        "title": "20-Finger Sukuna vs. U.S. military"
+      },
+      {
+        "evidence_count": 8,
+        "gaps": [
+          "Voltron (VOLTRON@VOLTRON-LD-S7-PRE-ATLAS-STANDARD) is not registered at this exact version",
+          "Answerer (ANSWERER@ANSWERER-ACFA-CH4-NORMAL) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "matchup_family": null,
+        "queue_state": "BASELINE_UNREGISTERED_SIDES",
+        "request_id": "BOB-HATCH-20261210-VOLTRON-VS-ANSWERER-V1",
+        "route_count": 5,
+        "scenario_id": "NEUTRAL-AERIAL-2000M-NO-PREP",
+        "sensitivity_or_counterfactual": false,
+        "source": "fresh_research",
+        "title": "Voltron vs. Answerer"
+      }
+    ],
     "counts": {
+      "assembly_sidecars": 3,
       "awaiting_registration": 0,
+      "candidate_casefiles": 39,
+      "candidate_casefiles_baseline": 15,
+      "candidate_casefiles_sensitivity": 24,
       "candidate_requests_total": 39,
       "dossier_fighters": 39,
       "historical_needs_fresh_redo": 5,
@@ -926,6 +1548,7 @@
       "recovered_candidate_requests": 32,
       "recovered_families": 9,
       "registered_matrix_fighters": 39,
+      "team_faction_packets": 11,
       "tier2_candidates": 0
     },
     "historical_reports": [
@@ -1090,7 +1713,492 @@
         "variants": 2
       }
     ],
-    "schema_version": "arbiter.review-queue.v1"
+    "schema_version": "arbiter.review-queue.v1",
+    "team_faction_packets": [
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Lock roster/version for each side exactly as written, or change it?",
+          "Which variant is baseline and which stay sensitivity/counterfactual?",
+          "Permanent-defeat definition and quorum: who must fall for the team to lose?",
+          "Roles/timing: simultaneous, sequential windows, or canon coordination only?"
+        ],
+        "evidence_rows_total": 14,
+        "extraction_tasks": [
+          "Asta & Yami: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows",
+          "Byakuya & Yoruichi: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows"
+        ],
+        "family": "Asta & Yami vs. Byakuya & Yoruichi",
+        "gaps": [
+          "Asta & Yami is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Byakuya & Yoruichi is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 4,
+        "scenario_ids": [
+          "NEUTRAL-30M-PEAK-PREACTIVATED-CANDIDATE-PARTIAL-INTERCEPTION"
+        ],
+        "sensitivity_variants": 0,
+        "sides": [
+          {
+            "combatant_id": "BLACK-BULL-DUO",
+            "institution": false,
+            "name": "Asta & Yami",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "ASTA-391-YAMI-374-376"
+          },
+          {
+            "combatant_id": "SOUL-REAPER-DUO",
+            "institution": false,
+            "name": "Byakuya & Yoruichi",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "BYAKUYA-TYBW-YORUICHI-TYBW"
+          }
+        ],
+        "variants": 1
+      },
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Lock roster/version for each side exactly as written, or change it?",
+          "Which variant is baseline and which stay sensitivity/counterfactual?",
+          "Permanent-defeat definition and quorum: who must fall for the team to lose?",
+          "Roles/timing: simultaneous, sequential windows, or canon coordination only?"
+        ],
+        "evidence_rows_total": 14,
+        "extraction_tasks": [
+          "Frieren's party: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows",
+          "Hiccup and Toothless: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows"
+        ],
+        "family": "Frieren's party vs. Hiccup and Toothless",
+        "gaps": [
+          "Frieren's party is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Hiccup and Toothless is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 7,
+        "scenario_ids": [
+          "VALLEY-100M-AIRBORNE-NO-RESTRAINT"
+        ],
+        "sensitivity_variants": 0,
+        "sides": [
+          {
+            "combatant_id": "FRIEREN-PARTY",
+            "institution": false,
+            "name": "Frieren's party",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "FRIEREN-FERN-STARK-MANGA-V14"
+          },
+          {
+            "combatant_id": "HICCUP-TOOTHLESS",
+            "institution": false,
+            "name": "Hiccup and Toothless",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "HTTYD-ANIMATED-TRILOGY-HIDDEN-WORLD"
+          }
+        ],
+        "variants": 1
+      },
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Uninformed castle raid is baseline; informed-weaknesses and daylight-access stay counterfactual?",
+          "Infinity Castle roster: Muzan/Kokushibo/Doma/Akaza/Nakime/Kaigaku plus background demons \u2014 background count and quorum?",
+          "Permanent defeat inside Nakime spatial control: what counts when the castle itself is a combatant surface?",
+          "No Nichirin/no sunlight baseline: causal weakness matching, not generic magic-equals-sunlight?"
+        ],
+        "evidence_rows_total": 38,
+        "extraction_tasks": [
+          "Frieren, Fern and Stark: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows",
+          "Muzan and Infinity Castle faction: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows"
+        ],
+        "family": "Frieren's party vs. Infinity Castle",
+        "gaps": [
+          "Frieren, Fern and Stark is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Muzan and Infinity Castle faction is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 24,
+        "scenario_ids": [
+          "CASTLE-RAID-ALL-DEMONS",
+          "CASTLE-RAID-INFORMED-WEAKNESSES-NO-GEAR",
+          "DAYLIGHT-ACCESS-COUNTERFACTUAL-NOT-BASELINE"
+        ],
+        "sensitivity_variants": 2,
+        "sides": [
+          {
+            "combatant_id": "FRIEREN_PARTY",
+            "institution": false,
+            "name": "Frieren, Fern and Stark",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "GOLDEN-LAND-ARC-TRIO"
+          },
+          {
+            "combatant_id": "INFINITY_CASTLE",
+            "institution": false,
+            "name": "Muzan and Infinity Castle faction",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "INFINITY-CASTLE-START-ROSTER"
+          }
+        ],
+        "variants": 3
+      },
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Post-credits roster (Rocket/Groot/Adam/Kraglin/Cosmo/Phyla, Blurp non-fighter): lock?",
+          "Extended ensemble with hypothetical Adam stays sensitivity-only, never baseline?",
+          "Rocket prepared sonic device: prep is excluded from baseline, so sensitivity-only?",
+          "Conquest issue-range lock 61-72 and prosthetic-arm version: lock?"
+        ],
+        "evidence_rows_total": 55,
+        "extraction_tasks": [
+          "Extended Vol.3 movie ensemble with Adam (hypothetical): extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows",
+          "Conquest (Invincible comics): opponent-neutral solo dossier at exact version INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72",
+          "Guardians of the Galaxy Vol.3 post-credits team: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows"
+        ],
+        "family": "Guardians of the Galaxy vs. Conquest",
+        "gaps": [
+          "Conquest (Invincible comics) (CONQUEST-IMAGE-COMIC@INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72) is not registered at this exact version",
+          "Extended Vol.3 movie ensemble with Adam (hypothetical) is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Guardians of the Galaxy Vol.3 post-credits team is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 29,
+        "scenario_ids": [
+          "ALIEN-DOCKS-80M-NO-PREP"
+        ],
+        "sensitivity_variants": 3,
+        "sides": [
+          {
+            "combatant_id": "CONQUEST-IMAGE-COMIC",
+            "institution": false,
+            "name": "Conquest (Invincible comics)",
+            "registered_exact_version": false,
+            "team_or_faction": false,
+            "version_id": "INVINCIBLE-IMAGE-COMICS-CONQUEST-ISSUES-61-72"
+          },
+          {
+            "combatant_id": "GUARDIANS-MCU-VOL3-POSTCREDITS",
+            "institution": false,
+            "name": "Guardians of the Galaxy Vol.3 post-credits team",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "MCU-GOTG3-2023-POSTCREDITS-ROSTER"
+          },
+          {
+            "combatant_id": "GUARDIANS-MCU-VOL3-POSTCREDITS",
+            "institution": false,
+            "name": "Extended Vol.3 movie ensemble with Adam (hypothetical)",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "MCU-GOTG3-EXTENDED-CAST-PLUS-ADAM-HYPOTHETICAL"
+          }
+        ],
+        "variants": 4
+      },
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Register full-arsenal Knull as a separate exact version, distinct from intrinsic/no-All-Black?",
+          "Corporeal incapacitation vs entity erasure: which permanent-defeat definition is baseline?",
+          "Assumed All-Black/god-ki finish bridges stay counterfactual, never baseline evidence?"
+        ],
+        "evidence_rows_total": 55,
+        "extraction_tasks": [
+          "Knull (King in Black, full arsenal): opponent-neutral solo dossier at exact version MARVEL-EARTH616-KINGINBLACK-2020-FULL",
+          "Merged Zamasu (DBS anime): opponent-neutral solo dossier at exact version DBS-ANIME-EP64-67-POTARA-MERGED"
+        ],
+        "family": "Knull vs. Fused Zamasu",
+        "gaps": [
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-EARTH616-KINGINBLACK-2020-FULL) is not registered at this exact version",
+          "Merged Zamasu (DBS anime) (FUSED-ZAMASU-DBS-ANIME@DBS-ANIME-EP64-67-POTARA-MERGED) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 30,
+        "scenario_ids": [
+          "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-ALLBLACK-SPIRIT-ERASURE-ASSUMED",
+          "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-CORPOREAL-20261128-RUINED-PLANET",
+          "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-CORRELATED-ROUTES",
+          "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-ENTITY-20261128-RUINED-PLANET",
+          "BOB-RESEARCH-KNULL-VS-FUSED-ZAMASU-GODKI-KNULL-FINISH-ASSUMED"
+        ],
+        "sensitivity_variants": 4,
+        "sides": [
+          {
+            "combatant_id": "FUSED-ZAMASU-DBS-ANIME",
+            "institution": false,
+            "name": "Merged Zamasu (DBS anime)",
+            "registered_exact_version": false,
+            "team_or_faction": false,
+            "version_id": "DBS-ANIME-EP64-67-POTARA-MERGED"
+          },
+          {
+            "combatant_id": "KNULL-KING-IN-BLACK-616-FULL",
+            "institution": false,
+            "name": "Knull (King in Black, full arsenal)",
+            "registered_exact_version": false,
+            "team_or_faction": false,
+            "version_id": "MARVEL-EARTH616-KINGINBLACK-2020-FULL"
+          }
+        ],
+        "variants": 5
+      },
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Register full-arsenal Knull as a separate exact version, distinct from intrinsic/no-All-Black?",
+          "Body, persistence-gate, spirit-erasure, sword-bridge: which is baseline, which sensitivity?",
+          "Jiren Tournament-of-Power peak lock: confirm exact version before dossier extraction?"
+        ],
+        "evidence_rows_total": 36,
+        "extraction_tasks": [
+          "Knull (King in Black, full arsenal): opponent-neutral solo dossier at exact version MARVEL-616-KING-IN-BLACK-2020-FULL",
+          "Jiren (Tournament of Power peak): opponent-neutral solo dossier at exact version DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER"
+        ],
+        "family": "Knull vs. Jiren",
+        "gaps": [
+          "Jiren (Tournament of Power peak) (JIREN-DBS-ANIME-TOP-PEAK@DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER) is not registered at this exact version",
+          "Knull (King in Black, full arsenal) (KNULL-KING-IN-BLACK-616-FULL@MARVEL-616-KING-IN-BLACK-2020-FULL) is not registered at this exact version",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 28,
+        "scenario_ids": [
+          "BOB-RESEARCH-KNULL-JIREN-BODY-2026-RUINED-PLANET",
+          "BOB-RESEARCH-KNULL-JIREN-PERSISTENCE-GATE",
+          "BOB-RESEARCH-KNULL-JIREN-SPIRIT-ERASURE",
+          "BOB-RESEARCH-KNULL-JIREN-SWORD-BRIDGE"
+        ],
+        "sensitivity_variants": 3,
+        "sides": [
+          {
+            "combatant_id": "JIREN-DBS-ANIME-TOP-PEAK",
+            "institution": false,
+            "name": "Jiren (Tournament of Power peak)",
+            "registered_exact_version": false,
+            "team_or_faction": false,
+            "version_id": "DRAGON-BALL-SUPER-ANIME-EP130-FULL-POWER"
+          },
+          {
+            "combatant_id": "KNULL-KING-IN-BLACK-616-FULL",
+            "institution": false,
+            "name": "Knull (King in Black, full arsenal)",
+            "registered_exact_version": false,
+            "team_or_faction": false,
+            "version_id": "MARVEL-616-KING-IN-BLACK-2020-FULL"
+          }
+        ],
+        "variants": 4
+      },
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 2,
+        "cody_questions": [
+          "Victory scope: local formation rout, strategic nation-scale defeat, or access-granted sensitivity only?",
+          "Institution is scenario/force structure, never a registry fighter: confirm?"
+        ],
+        "evidence_rows_total": 30,
+        "extraction_tasks": [
+          "20-Finger Sukuna: opponent-neutral solo dossier at exact version JJK-MANGA-HEIAN-INCARNATE-FULL-POWER",
+          "U.S. military: force-structure scenario packet, not a dossier"
+        ],
+        "family": "Sukuna vs. U.S. military",
+        "gaps": [
+          "20-Finger Sukuna (SUKUNA-HEIAN-20@JJK-MANGA-HEIAN-INCARNATE-FULL-POWER) is not registered at this exact version",
+          "U.S. military is an institution/force-structure scenario, not a registrable fighter",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth",
+          "thin route surface: 2 routes"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 10,
+        "scenario_ids": [],
+        "sensitivity_variants": 1,
+        "sides": [
+          {
+            "combatant_id": "SUKUNA-HEIAN-20",
+            "institution": false,
+            "name": "20-Finger Sukuna",
+            "registered_exact_version": false,
+            "team_or_faction": false,
+            "version_id": "JJK-MANGA-HEIAN-INCARNATE-FULL-POWER"
+          },
+          {
+            "combatant_id": "US-ARMED-FORCES-2026",
+            "institution": true,
+            "name": "U.S. military",
+            "registered_exact_version": false,
+            "team_or_faction": false,
+            "version_id": "US-2026-FULL-FORCES"
+          }
+        ],
+        "variants": 3
+      },
+      {
+        "assembly_sidecars": [],
+        "baseline_variants": 0,
+        "cody_questions": [
+          "Accept simultaneous counterfactual-prime Ten Commandments deployment as the scenario, or split by era?",
+          "Estarossa Love-only (no Mael return) and Fraudrin as Selflessness representative: lock or change?",
+          "Which curse/rule toggle is baseline: curses-on, love-off, no-hax, hax-both, or physical?",
+          "Starrk+Lilynette as one member and Yammy rank-zero included: lock the Espada roster?"
+        ],
+        "evidence_rows_total": 75,
+        "extraction_tasks": [
+          "Ten Commandments: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows",
+          "Espada: extract opponent-neutral member dossiers from roster lock, then route-assembly roles/quorum/affine windows"
+        ],
+        "family": "Ten Commandments vs. Espada",
+        "gaps": [
+          "Espada is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "Ten Commandments is a team/faction block: extract member dossiers, compose via route-assembly, no single registry entry",
+          "no primary-source evidence row (panel/scene extraction owed)",
+          "sensitivity/counterfactual variant: quarantine from baseline, never promote as baseline truth"
+        ],
+        "promotion_path": "Cody verdict -> member/solo dossiers -> route-assembly sidecar -> registry feat commit for solo members only -> regenerate matrix/bundle -> Studios pin",
+        "queue_state": "AWAITING_CODY_VERDICT_PACKET",
+        "routes_total": 80,
+        "scenario_ids": [
+          "NEUTRAL-100M-10V10-ALL-FORMS"
+        ],
+        "sensitivity_variants": 5,
+        "sides": [
+          {
+            "combatant_id": "ESPADA",
+            "institution": false,
+            "name": "Espada",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "BLEACH-ARRANCAR-ARC-ORIGINAL-TEN-PEAK"
+          },
+          {
+            "combatant_id": "TEN-COMMANDMENTS",
+            "institution": false,
+            "name": "Ten Commandments",
+            "registered_exact_version": false,
+            "team_or_faction": true,
+            "version_id": "SDS-ORIGINAL-TEN-COUNTERFACTUAL-PRIME"
+          }
+        ],
+        "variants": 5
+      },
+      {
+        "assembly_sidecars": [
+          "data/assemblies/bob-0006-grimmjow-ulquiorra.v0.1.json"
+        ],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Historical redo with current engine/dossiers, or keep as structural control only?",
+          "Assembly roles/quorum/windows still match your intended team logic?"
+        ],
+        "evidence_rows_total": 0,
+        "extraction_tasks": [
+          "member GRIMMJOW: dossier/registration state check before historical redo",
+          "member ULQUIORRA: dossier/registration state check before historical redo"
+        ],
+        "family": "BOB-0006-GRIMMJOW-ULQUIORRA-VS-BANG",
+        "gaps": [
+          "Research-grounded two-member team control with reviewed temporal scope. No route conversion, team multiplier, coordination coefficient, probability, winner, margin, numeric timing, or authoritative dependency-group change is created by this file."
+        ],
+        "promotion_path": "Cody verdict -> fresh redo packet -> battle-index current run -> Studios casefile",
+        "queue_state": "ASSEMBLY_SIDECAR_PACKET",
+        "routes_total": 0,
+        "scenario_ids": [],
+        "sensitivity_variants": 0,
+        "sides": [],
+        "variants": 1
+      },
+      {
+        "assembly_sidecars": [
+          "data/assemblies/bob-0012-seven-deadly-sins.v0.1.json"
+        ],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Historical redo with current engine/dossiers, or keep as structural control only?",
+          "Assembly roles/quorum/windows still match your intended team logic?"
+        ],
+        "evidence_rows_total": 0,
+        "extraction_tasks": [
+          "member BAN: dossier/registration state check before historical redo",
+          "member DIANE: dossier/registration state check before historical redo",
+          "member ESCANOR: dossier/registration state check before historical redo",
+          "member GOWTHER: dossier/registration state check before historical redo",
+          "member KING: dossier/registration state check before historical redo",
+          "member MELIODAS: dossier/registration state check before historical redo",
+          "member MERLIN: dossier/registration state check before historical redo"
+        ],
+        "family": "BOB-0012-HYPERION-VS-SEVEN-DEADLY-SINS",
+        "gaps": [
+          "Research-grounded assembly structure with explicit reviewed temporal windows and structural route-network bracket for BOB-0012. No route conversion, team multiplier, probability, winner, margin, numeric timing, or calibrated concurrency coefficient is created by this file."
+        ],
+        "promotion_path": "Cody verdict -> fresh redo packet -> battle-index current run -> Studios casefile",
+        "queue_state": "ASSEMBLY_SIDECAR_PACKET",
+        "routes_total": 0,
+        "scenario_ids": [],
+        "sensitivity_variants": 0,
+        "sides": [],
+        "variants": 1
+      },
+      {
+        "assembly_sidecars": [
+          "data/assemblies/bob-0016-titan-team.v0.1.json"
+        ],
+        "baseline_variants": 1,
+        "cody_questions": [
+          "Historical redo with current engine/dossiers, or keep as structural control only?",
+          "Assembly roles/quorum/windows still match your intended team logic?"
+        ],
+        "evidence_rows_total": 0,
+        "extraction_tasks": [
+          "member DOCTOR-STRANGE: dossier/registration state check before historical redo",
+          "member DRAX: dossier/registration state check before historical redo",
+          "member IRON-MAN: dossier/registration state check before historical redo",
+          "member MANTIS: dossier/registration state check before historical redo",
+          "member NEBULA: dossier/registration state check before historical redo",
+          "member SPIDER-MAN: dossier/registration state check before historical redo",
+          "member STAR-LORD: dossier/registration state check before historical redo"
+        ],
+        "family": "BOB-0016-SUNG-JINWOO-S1-NO-SUMMONS-VS-TITAN-TEAM",
+        "gaps": [
+          "Research-grounded Titan-team role, quorum, critical-node and affine-consumption structure only. It creates no route conversion, team multiplier, probability, numeric timing, or verdict authority."
+        ],
+        "promotion_path": "Cody verdict -> fresh redo packet -> battle-index current run -> Studios casefile",
+        "queue_state": "ASSEMBLY_SIDECAR_PACKET",
+        "routes_total": 0,
+        "scenario_ids": [],
+        "sensitivity_variants": 0,
+        "sides": [],
+        "variants": 1
+      }
+    ]
   },
   "counts": {
     "awaiting_registration": 0,
@@ -1101,9 +2209,9 @@
     "replays": 13,
     "roster": 39
   },
-  "generated_at": "2026-12-26T22:52:42Z",
+  "generated_at": "2026-12-27T00:25:30Z",
   "owner": "box-o-battles",
-  "owner_commit": "cc334113388589908a4090071eb379f604b0ace4",
+  "owner_commit": "281d4b6c6f72b53b160fda138213affd40bc90f7",
   "presentation_rules": [
     "Every number here was computed in the Box repository. A consumer presents it; it does not recalculate it.",
     "Verdicts are UNCALIBRATED. Do not present any winner as settled.",

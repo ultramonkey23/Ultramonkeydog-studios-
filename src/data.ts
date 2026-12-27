@@ -59,7 +59,7 @@ export const BOX_FRONT_DOOR = {
   // October matrix can never silently present as the current engine again.
   pin: {
     ownerCommit: "cc334113388589908a4090071eb379f604b0ace4",
-    bundleOwnerCommit: "cc334113388589908a4090071eb379f604b0ace4",
+    bundleOwnerCommit: "281d4b6c6f72b53b160fda138213affd40bc90f7",
     fighters: 39,
     pairings: 741,
     arenas: 3,
@@ -80,7 +80,7 @@ export const BOX_FRONT_DOOR = {
     driveReports: 12,
     recoveredRequests: 32,
     candidateBattles: 5,
-    note: "39 is the registered matrix, not the whole Box. Tier-2 Guyver I, Blue Beetle, Ulquiorra, Shanks, the Thing, and standard native-mace Battle Beast registered 2026-12-26 at truthful candidate grade — chapter/issue-located secondary evidence, vulnerabilities and version locks recorded, primary panels still owed, picker shows research state. Wider corpus: 12 Drive reports, 32 recovered requests across 9 families (team factions and Knull version conflicts triaged, not registered), 60+ named fighters. Nobody self-promotes into the arena.",
+    note: "39 is the registered matrix, not the whole Box. Tier-2 Guyver I, Blue Beetle, Ulquiorra, Shanks, the Thing, and standard native-mace Battle Beast registered 2026-12-26 at truthful candidate grade — chapter/issue-located secondary evidence, vulnerabilities and version locks recorded, primary panels still owed, picker shows research state. Wider corpus: 12 Drive reports, 32 recovered requests across 9 families (team factions and Knull version conflicts triaged, not registered), 39 candidate casefiles (15 baseline, 24 sensitivity/counterfactual variants — cases, not fighters), 11 team/faction verdict packets awaiting Cody (Ten Commandments/Espada, Guardians/Conquest, Frieren/Infinity Castle, Sukuna/institution, Knull version locks, fresh duos, 3 assembly sidecars), 60+ named fighters. Nobody self-promotes into the arena.",
   },
   kicker: "An interactive fight room · Savage Crown leads, this is the argument pit",
   intro:
