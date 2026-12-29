@@ -139,6 +139,13 @@ for (const [route, file] of [["home", "index.html"], ["/savage-crown", "savage-c
   const html = read(file);
   check(`${route}: January tester funnel (14 days + subject)`, html.includes("14") && html.includes("%5BUMD%20STUDIO%5D%20Savage%20Crown%20tester%20interest"));
 }
+// Aggregate/freshness truth must reach every static funnel surface, not only
+// the JS front door: home static payload, project/follow pages, and llms.txt
+// render the same owner notes (uncounted-not-zero + stale-build label).
+for (const [route, file] of [["home", "index.html"], ["/savage-crown", "savage-crown/index.html"], ["/follow", "follow/index.html"], ["llms.txt", "llms.txt"]]) {
+  const html = read(file);
+  check(`${route}: tester aggregate + freshness notes`, html.includes("uncounted, not zero") && html.includes("Freshness, plainly:"));
+}
 
 // --- report --------------------------------------------------------------
 const failed = results.filter((result) => !result.ok);

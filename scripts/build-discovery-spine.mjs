@@ -1097,7 +1097,7 @@ function homeStaticBody(projects) {
     <h2>The main game right now &middot; In development</h2>
     <h3>SAVAGE CROWN. Die. Keep one graft.</h3>
     <p>You&rsquo;re a soul building a body out of grafts and whatever you absorb. When you die, the soul wakes in a new parallel reality carrying one graft from the life right before — not the whole body. Just enough to remember.</p>
-    <p>${esc(TESTER_FUNNEL.ask)}</p><p><a href="/savage-crown">See Savage Crown</a> &middot; <a href="${esc(testerMailto())}">Raise a hand for the January closed test</a> (interest, not a guaranteed spot; 14 days opted in) &middot; <a href="/dispatches/everything-has-its-place">Latest dispatch, Dec 26</a> &middot; <a href="/follow">Follow by RSS</a></p>
+    <p>${esc(TESTER_FUNNEL.ask)}</p><p><a href="/savage-crown">See Savage Crown</a> &middot; <a href="${esc(testerMailto())}">Raise a hand for the January closed test</a> (interest, not a guaranteed spot; 14 days opted in) &middot; <a href="/dispatches/everything-has-its-place">Latest dispatch, Dec 26</a> &middot; <a href="/follow">Follow by RSS</a></p><p>${esc(TESTER_FUNNEL.aggregateNote)}</p><p>${esc(TESTER_FUNNEL.freshnessNote)}</p>
     <ul>
       <li><a href="/what-we-fed">WHAT WE FED</a> — Bond with a creature. Or eat it. Live with the choice.</li>
       <li><a href="/ghengis-mon">GHENGIS MON</a> — Still here, still strange: warbands, devouring, armies that riot. Just not the front door right now.</li>
@@ -1192,7 +1192,7 @@ function llmsTxt(projects) {
 
 > Still at home making cool shit. Right now that's Savage Crown, a weird soul-and-grafts monster game: a soul builds a body from grafts and absorption, dies, and wakes in a new parallel reality carrying one graft from the life right before. Guitar, songs and the other worlds below it. Honest project records say what is proven and what is not.
 
-Savage Crown is the main game right now (2026-12-22); other projects are supporting proof, context, or archive unless Cody reopens them. Playable browser proof runs free at ${ORIGIN}/play. Each project page separates current evidence from unfinished work. January closed test: aiming for a Google Play closed test needing at least 12 testers opted in for 14 straight days, recruiting 16-20 Android players. Tester interest: mailto ${CONTACT} with subject "[UMD STUDIO] Savage Crown tester interest" — interest, not guaranteed access, demo, or date. Latest dispatch: ${ORIGIN}/dispatches/everything-has-its-place (2026-12-26).
+Savage Crown is the main game right now (2026-12-22); other projects are supporting proof, context, or archive unless Cody reopens them. Playable browser proof runs free at ${ORIGIN}/play. Each project page separates current evidence from unfinished work. January closed test: aiming for a Google Play closed test needing at least 12 testers opted in for 14 straight days, recruiting 16-20 Android players. Tester interest: mailto ${CONTACT} with subject "[UMD STUDIO] Savage Crown tester interest" — interest, not guaranteed access, demo, or date. Latest dispatch: ${ORIGIN}/dispatches/everything-has-its-place (2026-12-26). ${TESTER_FUNNEL.aggregateNote} ${TESTER_FUNNEL.freshnessNote}
 
 Key facts:
 
