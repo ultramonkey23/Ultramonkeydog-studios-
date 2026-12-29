@@ -270,6 +270,8 @@ export default function App() {
             </a>
             <p className="cover-live__note">{SAVAGE_TESTER_FUNNEL.boundary}</p>
             <p className="cover-live__note">{SAVAGE_TESTER_FUNNEL.footageNote}</p>
+            <p className="cover-live__note">{SAVAGE_TESTER_FUNNEL.aggregateNote}</p>
+            <p className="cover-live__note">{SAVAGE_TESTER_FUNNEL.freshnessNote}</p>
           </div>
           <div className="cover-current__routes" aria-label="What testing Savage Crown asks of you">
             <a className="cover-current__route" href="/savage-crown">

@@ -9,7 +9,9 @@ import { FundingNeed, ProductionRole, Project } from "./types";
  * Savage Crown January closed-test funnel — the one owner of this claim set.
  * App.tsx and scripts/build-discovery-spine.mjs both render from here so the
  * front door, /savage-crown, /follow, home static payload and llms.txt can
- * never drift into different asks. Interest is counted by the mailto subject;
+ * never drift into different asks. Interest arrives by the mailto subject
+ * and is counted in the private Lab cohort ledger; only the aggregate
+ * projection below is public.
  * nothing here promises a spot, a demo, or a date.
  */
 export const SAVAGE_TESTER_FUNNEL = {
@@ -27,6 +29,38 @@ export const SAVAGE_TESTER_FUNNEL = {
     "Raising a hand is interest, not a guaranteed spot, a public demo, or a release date. No mailing list: one email, counted by its subject line. Exact invite timing only exists when the January build is ready to hand to strangers.",
   footageNote:
     "No fake gameplay here. Captures sit in the bank until Cody accepts them and their provenance (device or emulator, build version) is labeled — unaccepted footage does not get promoted to sell the test.",
+  // Aggregate-only projection of the private Lab cohort ledger
+  // (umd_closed_test_cohort_aggregate_v1, labcore.public_media). Counts
+  // only — never names or addresses. The counting owner landed 2026-12-29;
+  // hands raised before that are uncounted, not zero, and this block must
+  // be refreshed from the ledger aggregate, never hand-inflated.
+  aggregate: {
+    schema: "umd_closed_test_cohort_aggregate_v1",
+    asOf: "2026-12-29",
+    countingSince: "2026-12-29",
+    requiredTesters: 12,
+    requiredDays: 14,
+    recruitLow: 16,
+    recruitHigh: 20,
+    targetStart: "2027-01-17",
+    latestStart: "2027-01-31",
+    countedInterested: 0,
+    countedOptedIn: 0,
+    countedCompleted: 0,
+  },
+  aggregateNote:
+    "Counting started Dec 29, so hands raised before that are uncounted, not zero. Counted so far: 0 interested, 0 opted in — the ask above is the real number that matters: 16–20 people who can stay for all 14 days.",
+  // Freshness truth: the build story below stops at the Dec 26 dispatch.
+  // The game kept moving; say so instead of letting v0.2.298 pose as current.
+  freshness: {
+    claimBuild: "v0.2.298",
+    claimAsOf: "2026-12-26",
+    latestKnownBuild: "v0.2.331",
+    latestKnownAsOf: "2026-12-28",
+    stale: true,
+  },
+  freshnessNote:
+    "Freshness, plainly: the build story on this page stops at v0.2.298 (Dec 26) and the game has moved since — v0.2.331 landed Dec 28. January testers get the newer build, not the one described below, and exact-current footage is still owed before any pretty claim.",
   mailtoBody: [
     "Hi Cody,",
     "",

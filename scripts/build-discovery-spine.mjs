@@ -31,7 +31,7 @@ const CONTACT = "haringcody@gmail.com";
 let TESTER_FUNNEL = null; // set from src/data.ts in main(); single claim owner
 let BOX_FRONT_DOOR = null; // same owner pattern for Box claims
 const testerMailto = () => `mailto:${CONTACT}?subject=${encodeURIComponent(TESTER_FUNNEL.subject)}&body=${encodeURIComponent(TESTER_FUNNEL.mailtoBody)}`;
-const testerBlock = () => `<h2>${esc(TESTER_FUNNEL.headline)}</h2><p>${esc(TESTER_FUNNEL.ask)}</p><ul>${TESTER_FUNNEL.commitments.map((item) => `<li>${esc(item)}</li>`).join("")}</ul><p><a class="cta" href="${esc(testerMailto())}">Raise a hand for January ↗</a><a class="cta cta--ghost" href="/follow">Follow by RSS</a></p><p class="contact-boundary">${esc(TESTER_FUNNEL.boundary)}</p><p class="limit">${esc(TESTER_FUNNEL.footageNote)}</p>`;
+const testerBlock = () => `<h2>${esc(TESTER_FUNNEL.headline)}</h2><p>${esc(TESTER_FUNNEL.ask)}</p><ul>${TESTER_FUNNEL.commitments.map((item) => `<li>${esc(item)}</li>`).join("")}</ul><p><a class="cta" href="${esc(testerMailto())}">Raise a hand for January ↗</a><a class="cta cta--ghost" href="/follow">Follow by RSS</a></p><p class="contact-boundary">${esc(TESTER_FUNNEL.boundary)}</p><p class="limit">${esc(TESTER_FUNNEL.footageNote)}</p><p class="limit">${esc(TESTER_FUNNEL.aggregateNote)}</p><p class="limit">${esc(TESTER_FUNNEL.freshnessNote)}</p>`;
 const ITCH = "https://monkeydog23.itch.io/";
 const GITHUB_PROFILE = "https://github.com/ultramonkey23";
 const SITE_VERIFICATION =

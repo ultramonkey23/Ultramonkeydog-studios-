@@ -301,6 +301,51 @@ try {
   failures.push("Box static-page guard unreadable: " + error.message);
 }
 
+// Savage tester funnel aggregate/freshness guard: the public projection of
+// the private Lab cohort ledger is counts-only with an as-of date, and a
+// build claim older than the latest known build must label itself stale.
+try {
+  const funnelStart = dataSource.indexOf("SAVAGE_TESTER_FUNNEL");
+  const funnelEnd = dataSource.indexOf("BOX_FRONT_DOOR", funnelStart);
+  const funnel = funnelStart === -1 || funnelEnd === -1
+    ? "" : dataSource.slice(funnelStart, funnelEnd);
+  if (!funnel.includes("umd_closed_test_cohort_aggregate_v1")) {
+    failures.push("Tester funnel lost cohort aggregate schema owner");
+  }
+  if (!/asOf: "\d{4}-\d{2}-\d{2}"/.test(funnel)) {
+    failures.push("Tester aggregate lost its as-of date");
+  }
+  if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(funnel)) {
+    failures.push("Tester funnel contains an email-shaped string: aggregate must stay counts-only");
+  }
+  const claim = funnel.match(/claimBuild: "([^"]+)"/)?.[1];
+  const latest = funnel.match(/latestKnownBuild: "([^"]+)"/)?.[1];
+  const stale = /stale: true/.test(funnel);
+  if (!claim || !latest) {
+    failures.push("Tester freshness block lost claim/latest build labels");
+  } else if (claim !== latest && !stale) {
+    failures.push(`Tester build claim ${claim} is older than latest known ${latest} but not labeled stale`);
+  }
+  for (const key of ["countedInterested", "countedOptedIn", "countedCompleted"]) {
+    if (!new RegExp(key + ": \\d+").test(funnel)) {
+      failures.push(`Tester aggregate lost ${key} count`);
+    }
+  }
+  for (const rendered of ["SAVAGE_TESTER_FUNNEL.aggregateNote", "SAVAGE_TESTER_FUNNEL.freshnessNote"]) {
+    if (!appSource.includes(rendered)) {
+      failures.push(`Front door stopped rendering ${rendered}`);
+    }
+  }
+  const spine = fs.readFileSync("scripts/build-discovery-spine.mjs", "utf8");
+  for (const rendered of ["TESTER_FUNNEL.aggregateNote", "TESTER_FUNNEL.freshnessNote"]) {
+    if (!spine.includes(rendered)) {
+      failures.push(`Discovery spine stopped rendering ${rendered}`);
+    }
+  }
+} catch (error) {
+  failures.push("Tester funnel guard unreadable: " + error.message);
+}
+
 if (failures.length > 0) {
   console.error(
     "Public truth order check failed:\n" +
