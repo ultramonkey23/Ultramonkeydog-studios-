@@ -92,7 +92,7 @@ export const BOX_FRONT_DOOR = {
   // matrix/bundle owner_commit or counts drift from these values, so a stale
   // October matrix can never silently present as the current engine again.
   pin: {
-    ownerCommit: "322eb86e8be39b91cb8e3286a91edca6126600c0",
+    ownerCommit: "7e088ecb798e0043bbbdf85d82539d07b3757f90",
     bundleOwnerCommit: "322eb86e8be39b91cb8e3286a91edca6126600c0",
     fighters: 69,
     pairings: 2346,

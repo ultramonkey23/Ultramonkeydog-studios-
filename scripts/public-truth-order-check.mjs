@@ -229,6 +229,8 @@ try {
   if (fs.existsSync(path.join(ROOT, "public/box/matchup-matrix.v0.2.json"))) failures.push("Box monolith matrix returned: shard v0.3 lazy-load regressed to 46MB first paint");
   const matrix = JSON.parse(fs.readFileSync(path.join(ROOT, "public/box/matrix-v0.3/manifest.json"), "utf8"));
   if (matrix.schema_version !== "arbiter.matchup-matrix.v0.3") failures.push("Box manifest schema drift: " + matrix.schema_version);
+  if (matrix.predeploy_gate?.verdict !== "PASS") failures.push("Box matrix predeploy_gate verdict is not PASS: ungated or gate-failed bundle must not ship");
+  if (matrix.owner_dirty !== false) failures.push("Box matrix owner_dirty is not false: dirty-tree export must not ship");
   if (!matrix.outlook_legend?.label?.includes("NOT CANON")) failures.push("Box outlook legend lost NOT CANON qualification");
   const { createHash } = await import("node:crypto").catch(() => ({}));
   const verifyPayload = (ref, what) => {
